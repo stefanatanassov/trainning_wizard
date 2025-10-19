@@ -1,0 +1,61 @@
+{
+  "workoutName": "Back - Hypertrophy Burn",
+  "sportType": {
+    "sportTypeId": 5
+  },
+  "workoutSegments": [
+    {
+      "segmentOrder": 0,
+      "workoutSteps": [
+        {
+          "stepOrder": 0,
+          "stepTypeId": 3,
+          "durationTypeId": 2,
+          "durationValue": 60,
+          "intensity": 1,
+          "description": "Warm-up Lat Pulldown"
+        },
+        {
+          "stepOrder": 1,
+          "stepTypeId": 3,
+          "durationTypeId": 2,
+          "durationValue": 90,
+          "intensity": 2,
+          "description": "Barbell Row - Moderate"
+        },
+        {
+          "stepOrder": 2,
+          "stepTypeId": 3,
+          "durationTypeId": 2,
+          "durationValue": 90,
+          "intensity": 3,
+          "description": "Barbell Row - Heavy"
+        },
+        {
+          "stepOrder": 3,
+          "stepTypeId": 3,
+          "durationTypeId": 2,
+          "durationValue": 60,
+          "intensity": 2,
+          "description": "Cable Row"
+        },
+        {
+          "stepOrder": 4,
+          "stepTypeId": 3,
+          "durationTypeId": 2,
+          "durationValue": 45,
+          "intensity": 1,
+          "description": "Straight Arm Pulldown"
+        },
+        {
+          "stepOrder": 5,
+          "stepTypeId": 3,
+          "durationTypeId": 2,
+          "durationValue": 60,
+          "intensity": 3,
+          "description": "Mountain Climbers"
+        }
+      ]
+    }
+  ]
+}

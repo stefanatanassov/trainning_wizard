@@ -1,0 +1,556 @@
+{
+  "playbookVersion": "0.4.0-2025-10-18",
+  "title": "Garmin Workout Composer Playbook",
+  "source": "Reverse-engineered via Connect web workflow; for private/local use only.",
+  "extensionAlignment": {
+    "name": "Garmin Auth Extractor & Workout Wizard",
+    "wizardSteps": [
+      "Auth",
+      "Load",
+      "Prompt",
+      "Post"
+    ],
+    "storageKeys": [
+      "authState",
+      "lastFetchedWorkout",
+      "lastSubmittedWorkout",
+      "lastWorkoutPrompt",
+      "userProfileId",
+      "lastSyncResult",
+      "lastSyncMeta"
+    ],
+    "rateLimitMs": 1000,
+    "hostPermissions": [
+      "https://connect.garmin.com/*"
+    ]
+  },
+  "auth": {
+    "host": "https://connect.garmin.com",
+    "cookies": "Use browser session cookies with credentials:'include'.",
+    "csrfHeader": "connect-csrf-token",
+    "csrfStrategies": [
+      "meta-tag",
+      "intercept-last-xhr-header"
+    ],
+    "requiredHeaders": [
+      "accept",
+      "content-type",
+      "connect-csrf-token",
+      "x-requested-with",
+      "origin",
+      "referer",
+      "user-agent"
+    ]
+  },
+  "endpoints": {
+    "createWorkout": {
+      "method": "POST",
+      "url": "https://connect.garmin.com/gc-api/workout-service/workout"
+    },
+    "getWorkout": {
+      "method": "GET",
+      "urlTemplate": "https://connect.garmin.com/gc-api/workout-service/workout/{id}?includeAudioNotes=true"
+    },
+    "updateWorkout": {
+      "method": "PUT",
+      "urlTemplate": "https://connect.garmin.com/gc-api/workout-service/workout/{id}"
+    }
+  },
+  "enums": {
+    "stepType": {
+      "warmup": 1,
+      "cooldown": 2,
+      "interval": 3,
+      "rest": 5,
+      "repeat": 6
+    },
+    "conditionType": {
+      "lap.button": 1,
+      "time": 2,
+      "iterations": 7,
+      "reps": 10
+    },
+    "targetType": {
+      "no.target": 1,
+      "heart.rate.zone": 4
+    },
+    "hrZones": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "uiRequirements": {
+    "warmupCooldownExerciseRequired": true,
+    "exerciseFields": [
+      "exerciseName",
+      "category"
+    ],
+    "weightUnit": {
+      "unitKey": [
+        "kilogram",
+        "pound"
+      ]
+    }
+  },
+  "schemas": {
+    "workoutJsonSchema": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object",
+      "required": [
+        "sportType",
+        "workoutName",
+        "workoutSegments"
+      ],
+      "properties": {
+        "sportType": {
+          "type": "object",
+          "required": [
+            "sportTypeId",
+            "sportTypeKey"
+          ],
+          "properties": {
+            "sportTypeId": {
+              "type": "integer"
+            },
+            "sportTypeKey": {
+              "type": "string"
+            }
+          }
+        },
+        "workoutName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "workoutSegments": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "segmentOrder",
+              "sportType",
+              "workoutSteps"
+            ],
+            "properties": {
+              "segmentOrder": {
+                "type": "integer"
+              },
+              "sportType": {
+                "type": "object"
+              },
+              "workoutSteps": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "stepType",
+                    "type"
+                  ],
+                  "properties": {
+                    "type": {
+                      "enum": [
+                        "ExecutableStepDTO",
+                        "RepeatGroupDTO"
+                      ]
+                    },
+                    "stepType": {
+                      "type": "object",
+                      "required": [
+                        "stepTypeKey"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "notes": [
+      "ExecutableStepDTO requires stepType + endCondition; RepeatGroupDTO requires numberOfIterations + endCondition=iterations.",
+      "time endConditionValue is seconds; reps is integer count.",
+      "heart.rate.zone target requires zoneNumber (1..5)."
+    ]
+  },
+  "dsl": {
+    "overview": "Model-friendly workout DSL that the extension converts to Garmin JSON.",
+    "densityRepeatExample": {
+      "name": "Pull Density 10x (EMOM-ish)",
+      "sport": "hiit",
+      "warmup": {
+        "timeSec": 300,
+        "exercise": {
+          "key": "_3_WAY_CALF_RAISE",
+          "category": "CALF_RAISE"
+        }
+      },
+      "block": {
+        "type": "repeat",
+        "iterations": 10,
+        "work": {
+          "mode": "reps",
+          "value": 8,
+          "exercise": {
+            "key": "_30_DEGREE_LAT_PULLDOWN",
+            "category": "PULL_UP"
+          },
+          "weightKg": 30,
+          "hrZone": 2
+        },
+        "rest": {
+          "timeSec": 60
+        }
+      },
+      "cooldown": {
+        "timeSec": 300,
+        "exercise": {
+          "key": "_3_WAY_CALF_RAISE",
+          "category": "CALF_RAISE"
+        }
+      }
+    },
+    "pyramidExample": {
+      "name": "Pull Pyramid 12-10-8-6-4",
+      "sport": "hiit",
+      "warmup": {
+        "timeSec": 300,
+        "exercise": {
+          "key": "_3_WAY_CALF_RAISE",
+          "category": "CALF_RAISE"
+        }
+      },
+      "block": {
+        "type": "linear",
+        "steps": [
+          {
+            "mode": "reps",
+            "value": 12,
+            "exercise": {
+              "key": "_30_DEGREE_LAT_PULLDOWN",
+              "category": "PULL_UP"
+            },
+            "weightKg": 25,
+            "hrZone": 2
+          },
+          {
+            "mode": "rest",
+            "timeSec": 90
+          },
+          {
+            "mode": "reps",
+            "value": 10,
+            "exercise": {
+              "key": "_30_DEGREE_LAT_PULLDOWN",
+              "category": "PULL_UP"
+            },
+            "weightKg": 30,
+            "hrZone": 2
+          },
+          {
+            "mode": "rest",
+            "timeSec": 90
+          },
+          {
+            "mode": "reps",
+            "value": 8,
+            "exercise": {
+              "key": "_30_DEGREE_LAT_PULLDOWN",
+              "category": "PULL_UP"
+            },
+            "weightKg": 35,
+            "hrZone": 2
+          },
+          {
+            "mode": "rest",
+            "timeSec": 90
+          },
+          {
+            "mode": "reps",
+            "value": 6,
+            "exercise": {
+              "key": "_30_DEGREE_LAT_PULLDOWN",
+              "category": "PULL_UP"
+            },
+            "weightKg": 40,
+            "hrZone": 2
+          },
+          {
+            "mode": "rest",
+            "timeSec": 90
+          },
+          {
+            "mode": "reps",
+            "value": 4,
+            "exercise": {
+              "key": "_30_DEGREE_LAT_PULLDOWN",
+              "category": "PULL_UP"
+            },
+            "weightKg": 45,
+            "hrZone": 2
+          }
+        ]
+      },
+      "cooldown": {
+        "timeSec": 300,
+        "exercise": {
+          "key": "_3_WAY_CALF_RAISE",
+          "category": "CALF_RAISE"
+        }
+      }
+    },
+    "tabataExample": {
+      "name": "Tabata Pulldown 8x 20/10",
+      "sport": "hiit",
+      "warmup": {
+        "timeSec": 300,
+        "exercise": {
+          "key": "_3_WAY_CALF_RAISE",
+          "category": "CALF_RAISE"
+        }
+      },
+      "block": {
+        "type": "repeat",
+        "iterations": 8,
+        "work": {
+          "mode": "time",
+          "value": 20,
+          "exercise": {
+            "key": "_30_DEGREE_LAT_PULLDOWN",
+            "category": "PULL_UP"
+          }
+        },
+        "rest": {
+          "timeSec": 10
+        }
+      },
+      "cooldown": {
+        "timeSec": 300,
+        "exercise": {
+          "key": "_3_WAY_CALF_RAISE",
+          "category": "CALF_RAISE"
+        }
+      }
+    },
+    "defaults": {
+      "sportType": {
+        "sportTypeId": 9,
+        "sportTypeKey": "hiit",
+        "displayOrder": 7
+      },
+      "benignExercise": {
+        "key": "_3_WAY_CALF_RAISE",
+        "category": "CALF_RAISE"
+      }
+    }
+  },
+  "rendererRules": [
+    "warmup.timeSec -> ExecutableStepDTO warmup with time endCondition",
+    "block.repeat.iterations -> RepeatGroupDTO.numberOfIterations with endCondition iterations",
+    "work.mode=reps -> conditionTypeKey 'reps' and endConditionValue=value",
+    "work.mode=time -> conditionTypeKey 'time' and endConditionValue=value",
+    "hrZone -> targetType heart.rate.zone + zoneNumber",
+    "weightKg -> weightValue + weightUnit.unitKey 'kilogram'",
+    "cooldown.timeSec -> ExecutableStepDTO cooldown with time"
+  ],
+  "validationGuards": [
+    "mustHaveName",
+    "mustHaveSportType",
+    "mustHaveAtLeastOneStep"
+  ],
+  "recipes": [
+    {
+      "id": "density10",
+      "title": "Pull Density 10x (EMOM-ish)",
+      "dsl": {
+        "name": "Pull Density 10x (EMOM-ish)",
+        "sport": "hiit",
+        "warmup": {
+          "timeSec": 300,
+          "exercise": {
+            "key": "_3_WAY_CALF_RAISE",
+            "category": "CALF_RAISE"
+          }
+        },
+        "block": {
+          "type": "repeat",
+          "iterations": 10,
+          "work": {
+            "mode": "reps",
+            "value": 8,
+            "exercise": {
+              "key": "_30_DEGREE_LAT_PULLDOWN",
+              "category": "PULL_UP"
+            },
+            "weightKg": 30,
+            "hrZone": 2
+          },
+          "rest": {
+            "timeSec": 60
+          }
+        },
+        "cooldown": {
+          "timeSec": 300,
+          "exercise": {
+            "key": "_3_WAY_CALF_RAISE",
+            "category": "CALF_RAISE"
+          }
+        }
+      }
+    },
+    {
+      "id": "pyramid_12_10_8_6_4",
+      "title": "Pull Pyramid 12-10-8-6-4",
+      "dsl": {
+        "name": "Pull Pyramid 12-10-8-6-4",
+        "sport": "hiit",
+        "warmup": {
+          "timeSec": 300,
+          "exercise": {
+            "key": "_3_WAY_CALF_RAISE",
+            "category": "CALF_RAISE"
+          }
+        },
+        "block": {
+          "type": "linear",
+          "steps": [
+            {
+              "mode": "reps",
+              "value": 12,
+              "exercise": {
+                "key": "_30_DEGREE_LAT_PULLDOWN",
+                "category": "PULL_UP"
+              },
+              "weightKg": 25,
+              "hrZone": 2
+            },
+            {
+              "mode": "rest",
+              "timeSec": 90
+            },
+            {
+              "mode": "reps",
+              "value": 10,
+              "exercise": {
+                "key": "_30_DEGREE_LAT_PULLDOWN",
+                "category": "PULL_UP"
+              },
+              "weightKg": 30,
+              "hrZone": 2
+            },
+            {
+              "mode": "rest",
+              "timeSec": 90
+            },
+            {
+              "mode": "reps",
+              "value": 8,
+              "exercise": {
+                "key": "_30_DEGREE_LAT_PULLDOWN",
+                "category": "PULL_UP"
+              },
+              "weightKg": 35,
+              "hrZone": 2
+            },
+            {
+              "mode": "rest",
+              "timeSec": 90
+            },
+            {
+              "mode": "reps",
+              "value": 6,
+              "exercise": {
+                "key": "_30_DEGREE_LAT_PULLDOWN",
+                "category": "PULL_UP"
+              },
+              "weightKg": 40,
+              "hrZone": 2
+            },
+            {
+              "mode": "rest",
+              "timeSec": 90
+            },
+            {
+              "mode": "reps",
+              "value": 4,
+              "exercise": {
+                "key": "_30_DEGREE_LAT_PULLDOWN",
+                "category": "PULL_UP"
+              },
+              "weightKg": 45,
+              "hrZone": 2
+            }
+          ]
+        },
+        "cooldown": {
+          "timeSec": 300,
+          "exercise": {
+            "key": "_3_WAY_CALF_RAISE",
+            "category": "CALF_RAISE"
+          }
+        }
+      }
+    },
+    {
+      "id": "tabata_8x_20_10",
+      "title": "Tabata Pulldown 8x 20/10",
+      "dsl": {
+        "name": "Tabata Pulldown 8x 20/10",
+        "sport": "hiit",
+        "warmup": {
+          "timeSec": 300,
+          "exercise": {
+            "key": "_3_WAY_CALF_RAISE",
+            "category": "CALF_RAISE"
+          }
+        },
+        "block": {
+          "type": "repeat",
+          "iterations": 8,
+          "work": {
+            "mode": "time",
+            "value": 20,
+            "exercise": {
+              "key": "_30_DEGREE_LAT_PULLDOWN",
+              "category": "PULL_UP"
+            }
+          },
+          "rest": {
+            "timeSec": 10
+          }
+        },
+        "cooldown": {
+          "timeSec": 300,
+          "exercise": {
+            "key": "_3_WAY_CALF_RAISE",
+            "category": "CALF_RAISE"
+          }
+        }
+      }
+    }
+  ],
+  "curlExamples": {
+    "create": "curl -sS 'https://connect.garmin.com/gc-api/workout-service/workout' -H 'accept: application/json' -H 'content-type: application/json' -H 'connect-csrf-token: <CSRF>' -H 'x-requested-with: XMLHttpRequest' -H 'origin: https://connect.garmin.com' -H 'referer: https://connect.garmin.com/modern/workouts' --data-binary @workout.json --cookie '<COOKIES>'",
+    "get": "curl -sS 'https://connect.garmin.com/gc-api/workout-service/workout/<ID>?includeAudioNotes=true' -H 'accept:*/*' -H 'connect-csrf-token: <CSRF>' --cookie '<COOKIES>'",
+    "update": "curl -sS -X PUT 'https://connect.garmin.com/gc-api/workout-service/workout/<ID>' -H 'content-type: application/json' -H 'connect-csrf-token: <CSRF>' --data-binary @workout.json --cookie '<COOKIES>'"
+  },
+  "troubleshooting": [
+    "401/blank: refresh Garmin session, re-harvest CSRF, retry.",
+    "PUT success but UI unchanged: Reload workout page; server has updated state.",
+    "WU/CD warning badges: assign benign exerciseName+category and keep no.target."
+  ],
+  "changelog": [
+    {
+      "date": "2025-10-18",
+      "version": "0.4.0",
+      "notes": [
+        "Consolidated endpoints/headers, enums, schemas, DSL, recipes.",
+        "Harvested 1527 unique exercises from snapshots (see exercise_catalog_full.json)."
+      ]
+    }
+  ]
+}

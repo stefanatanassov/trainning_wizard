@@ -1,0 +1,7637 @@
+[
+  {
+    "key": "AB_TWIST",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Ab Twist"
+  },
+  {
+    "key": "BACK_EXTENSION",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Back Extension"
+  },
+  {
+    "key": "BANDED_EXERCISES",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Exercises"
+  },
+  {
+    "key": "BICYCLE_CRUNCH",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Bicycle Crunch"
+  },
+  {
+    "key": "CALF_RAISES",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Calf Raises"
+  },
+  {
+    "key": "CLAM_SHELLS",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Clam Shells"
+  },
+  {
+    "key": "CURL",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Curl"
+  },
+  {
+    "key": "DEADBUG",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Deadbug"
+  },
+  {
+    "key": "DEADLIFT",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Deadlift"
+  },
+  {
+    "key": "DONKEY_KICK",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Donkey Kick"
+  },
+  {
+    "key": "EXTERNAL_ROTATION",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded External Rotation"
+  },
+  {
+    "key": "EXTERNAL_ROTATION_AT_90_DEGREE_ABDUCTION",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded External Rotation at 90-Degree Abduction"
+  },
+  {
+    "key": "FIRE_HYDRANT",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Fire Hydrant"
+  },
+  {
+    "key": "FLY",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Fly"
+  },
+  {
+    "key": "FRONT_RAISE",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Front Raise"
+  },
+  {
+    "key": "GLUTE_BRIDGE",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Glute Bridge"
+  },
+  {
+    "key": "HAMSTRING_CURLS",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Hamstring Curls"
+  },
+  {
+    "key": "HIGH_PLANK_LEG_LIFTS",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded High Plank Leg Lifts"
+  },
+  {
+    "key": "HIP_EXTENSION",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Hip Extension"
+  },
+  {
+    "key": "INTERNAL_ROTATION",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Internal Rotation"
+  },
+  {
+    "key": "JUMPING_JACK",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Jumping Jack"
+  },
+  {
+    "key": "KNEELING_CRUNCH",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Kneeling Crunch"
+  },
+  {
+    "key": "LATERAL_BAND_WALKS",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Lateral Band Walks"
+  },
+  {
+    "key": "LATERAL_RAISE",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Lateral Raise"
+  },
+  {
+    "key": "LATPULL",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Latpull"
+  },
+  {
+    "key": "LEG_ABDUCTION",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Leg Abduction"
+  },
+  {
+    "key": "LEG_ADDUCTION",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Leg Adduction"
+  },
+  {
+    "key": "LEG_EXTENSION",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Leg Extension"
+  },
+  {
+    "key": "LUNGE",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Lunge"
+  },
+  {
+    "key": "PLANK",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Plank"
+  },
+  {
+    "key": "PULL_APART",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Pull Apart"
+  },
+  {
+    "key": "PUSH_UPS",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Push-ups"
+  },
+  {
+    "key": "REVERSE_CRUNCH",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Reverse Crunch"
+  },
+  {
+    "key": "ROW",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Row"
+  },
+  {
+    "key": "SHOULDER_ABDUCTION",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Shoulder Abduction"
+  },
+  {
+    "key": "SHOULDER_EXTENSION",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Shoulder Extension"
+  },
+  {
+    "key": "SHOULDER_EXTERNAL_ROTATION",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Shoulder External Rotation"
+  },
+  {
+    "key": "SHOULDER_FLEXION_TO_90_DEGREES",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Shoulder Flexion to 90-Degrees"
+  },
+  {
+    "key": "SIDE_PLANK_LEG_LIFTS",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Side Plank Leg Lifts"
+  },
+  {
+    "key": "SQUAT",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Squat"
+  },
+  {
+    "key": "SQUAT_TO_PRESS",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Squat to Press"
+  },
+  {
+    "key": "TRICEP_EXTENSION",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Tricep Extension"
+  },
+  {
+    "key": "TRICEP_KICKBACK",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Tricep Kick-back"
+  },
+  {
+    "key": "UPRIGHT_ROW",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Upright Row"
+  },
+  {
+    "key": "WALL_CRAWL_WITH_EXTERNAL_ROTATION",
+    "category": "BANDED_EXERCISES",
+    "label": "Banded Wall Crawl with External Rotation"
+  },
+  {
+    "key": "ALTERNATING_FIGURE_EIGHT",
+    "category": "BATTLE_ROPE",
+    "label": "Battle Rope Alternating Figure Eight"
+  },
+  {
+    "key": "ALTERNATING_JUMP_WAVE",
+    "category": "BATTLE_ROPE",
+    "label": "Battle Rope Alternating Jump Wave"
+  },
+  {
+    "key": "ALTERNATING_KNEELING_TO_STANDING_WAVE",
+    "category": "BATTLE_ROPE",
+    "label": "Battle Rope Alternating Kneeling to Standing Wave"
+  },
+  {
+    "key": "ALTERNATING_LUNGE_WAVE",
+    "category": "BATTLE_ROPE",
+    "label": "Battle Rope Alternating Lunge Wave"
+  },
+  {
+    "key": "ALTERNATING_SQUAT_WAVE",
+    "category": "BATTLE_ROPE",
+    "label": "Battle Rope Alternating Squat Wave"
+  },
+  {
+    "key": "ALTERNATING_WAVE",
+    "category": "BATTLE_ROPE",
+    "label": "Battle Rope Alternating Wave"
+  },
+  {
+    "key": "ALTERNATING_WAVE_WITH_LATERAL_SHUFFLE",
+    "category": "BATTLE_ROPE",
+    "label": "Battle Rope Alternating Wave with Lateral Shuffle"
+  },
+  {
+    "key": "BATTLE_ROPE",
+    "category": "BATTLE_ROPE",
+    "label": "Battle Rope"
+  },
+  {
+    "key": "CLAP_WAVE",
+    "category": "BATTLE_ROPE",
+    "label": "Battle Rope Clap Wave"
+  },
+  {
+    "key": "DOUBLE_ARM_FIGURE_EIGHT",
+    "category": "BATTLE_ROPE",
+    "label": "Battle Rope Double-arm Figure Eight"
+  },
+  {
+    "key": "DOUBLE_ARM_SIDE_TO_SIDE_SNAKE",
+    "category": "BATTLE_ROPE",
+    "label": "Battle Rope Double Arm Side-to-Side Snake"
+  },
+  {
+    "key": "DOUBLE_ARM_SIDE_WAVE",
+    "category": "BATTLE_ROPE",
+    "label": "Battle Rope Double-arm Side Wave"
+  },
+  {
+    "key": "DOUBLE_ARM_SLAM",
+    "category": "BATTLE_ROPE",
+    "label": "Battle Rope Double-arm Slam"
+  },
+  {
+    "key": "DOUBLE_ARM_WAVE",
+    "category": "BATTLE_ROPE",
+    "label": "Battle Rope Double-arm Wave"
+  },
+  {
+    "key": "GRAPPLER_TOSS",
+    "category": "BATTLE_ROPE",
+    "label": "Battle Rope Grappler Toss"
+  },
+  {
+    "key": "HIP_TOSS",
+    "category": "BATTLE_ROPE",
+    "label": "Battle Rope Hip Toss"
+  },
+  {
+    "key": "INSIDE_CIRCLE",
+    "category": "BATTLE_ROPE",
+    "label": "Battle Rope Inside Circle"
+  },
+  {
+    "key": "IN_AND_OUT_WAVE",
+    "category": "BATTLE_ROPE",
+    "label": "Battle Rope In and Out Wave"
+  },
+  {
+    "key": "JUMPING_JACKS",
+    "category": "BATTLE_ROPE",
+    "label": "Battle Rope Jumping Jacks"
+  },
+  {
+    "key": "OUTSIDE_CIRCLE",
+    "category": "BATTLE_ROPE",
+    "label": "Battle Rope Outside Circle"
+  },
+  {
+    "key": "RAINBOW",
+    "category": "BATTLE_ROPE",
+    "label": "Battle Rope Rainbow"
+  },
+  {
+    "key": "SIDEWINDER",
+    "category": "BATTLE_ROPE",
+    "label": "Battle Rope Sidewinder"
+  },
+  {
+    "key": "SIDE_PLANK_WAVE",
+    "category": "BATTLE_ROPE",
+    "label": "Battle Rope Side Plank Wave"
+  },
+  {
+    "key": "SITTING_RUSSIAN_TWIST",
+    "category": "BATTLE_ROPE",
+    "label": "Battle Rope Sitting Russian Twist"
+  },
+  {
+    "key": "SNAKE_WAVE",
+    "category": "BATTLE_ROPE",
+    "label": "Battle Rope Snake Wave"
+  },
+  {
+    "key": "SPLIT_JACK",
+    "category": "BATTLE_ROPE",
+    "label": "Battle Rope Split Jack"
+  },
+  {
+    "key": "STAGE_COACH",
+    "category": "BATTLE_ROPE",
+    "label": "Battle Rope Stage Coach"
+  },
+  {
+    "key": "ULTIMATE_WARRIOR",
+    "category": "BATTLE_ROPE",
+    "label": "Battle Rope Ultimate Warrior"
+  },
+  {
+    "key": "UPPER_CUTS",
+    "category": "BATTLE_ROPE",
+    "label": "Battle Rope Upper Cuts"
+  },
+  {
+    "key": "ALTERNATING_DUMBBELL_CHEST_PRESS",
+    "category": "BENCH_PRESS",
+    "label": "Alternating Dumbbell Chest Press"
+  },
+  {
+    "key": "ALTERNATING_DUMBBELL_CHEST_PRESS_ON_SWISS_BALL",
+    "category": "BENCH_PRESS",
+    "label": "Alternating Dumbbell Chest Press on Swiss Ball"
+  },
+  {
+    "key": "BARBELL_BENCH_PRESS",
+    "category": "BENCH_PRESS",
+    "label": "Barbell Bench Press"
+  },
+  {
+    "key": "BARBELL_BOARD_BENCH_PRESS",
+    "category": "BENCH_PRESS",
+    "label": "Barbell Board Bench Press"
+  },
+  {
+    "key": "BARBELL_FLOOR_PRESS",
+    "category": "BENCH_PRESS",
+    "label": "Barbell Floor Press"
+  },
+  {
+    "key": "BENCH_PRESS",
+    "category": "BENCH_PRESS",
+    "label": "Bench Press"
+  },
+  {
+    "key": "CLOSE_GRIP_BARBELL_BENCH_PRESS",
+    "category": "BENCH_PRESS",
+    "label": "Close-grip Barbell Bench Press"
+  },
+  {
+    "key": "DECLINE_DUMBBELL_BENCH_PRESS",
+    "category": "BENCH_PRESS",
+    "label": "Decline Dumbbell Bench Press"
+  },
+  {
+    "key": "DUMBBELL_BENCH_PRESS",
+    "category": "BENCH_PRESS",
+    "label": "Dumbbell Bench Press"
+  },
+  {
+    "key": "DUMBBELL_FLOOR_PRESS",
+    "category": "BENCH_PRESS",
+    "label": "Dumbbell Floor Press"
+  },
+  {
+    "key": "INCLINE_BARBELL_BENCH_PRESS",
+    "category": "BENCH_PRESS",
+    "label": "Incline Barbell Bench Press"
+  },
+  {
+    "key": "INCLINE_DUMBBELL_BENCH_PRESS",
+    "category": "BENCH_PRESS",
+    "label": "Incline Dumbbell Bench Press"
+  },
+  {
+    "key": "INCLINE_SMITH_MACHINE_BENCH_PRESS",
+    "category": "BENCH_PRESS",
+    "label": "Incline Smith Machine Bench Press"
+  },
+  {
+    "key": "ISOMETRIC_BARBELL_BENCH_PRESS",
+    "category": "BENCH_PRESS",
+    "label": "Isometric Barbell Bench Press"
+  },
+  {
+    "key": "KETTLEBELL_CHEST_PRESS",
+    "category": "BENCH_PRESS",
+    "label": "Kettlebell Chest Press"
+  },
+  {
+    "key": "NEUTRAL_GRIP_DUMBBELL_BENCH_PRESS",
+    "category": "BENCH_PRESS",
+    "label": "Neutral-grip Dumbbell Bench Press"
+  },
+  {
+    "key": "NEUTRAL_GRIP_DUMBBELL_INCLINE_BENCH_PRESS",
+    "category": "BENCH_PRESS",
+    "label": "Neutral-grip Dumbbell Incline Bench Press"
+  },
+  {
+    "key": "ONE_ARM_FLOOR_PRESS",
+    "category": "BENCH_PRESS",
+    "label": "One-arm Floor Press"
+  },
+  {
+    "key": "PARTIAL_LOCKOUT",
+    "category": "BENCH_PRESS",
+    "label": "Partial Lockout"
+  },
+  {
+    "key": "REVERSE_GRIP_BARBELL_BENCH_PRESS",
+    "category": "BENCH_PRESS",
+    "label": "Reverse-grip Barbell Bench Press"
+  },
+  {
+    "key": "REVERSE_GRIP_INCLINE_BENCH_PRESS",
+    "category": "BENCH_PRESS",
+    "label": "Reverse-grip Incline Bench Press"
+  },
+  {
+    "key": "SINGLE_ARM_CABLE_CHEST_PRESS",
+    "category": "BENCH_PRESS",
+    "label": "Single-arm Cable Chest Press"
+  },
+  {
+    "key": "SINGLE_ARM_DUMBBELL_BENCH_PRESS",
+    "category": "BENCH_PRESS",
+    "label": "Single-arm Dumbbell Bench Press"
+  },
+  {
+    "key": "SMITH_MACHINE_BENCH_PRESS",
+    "category": "BENCH_PRESS",
+    "label": "Smith Machine Bench Press"
+  },
+  {
+    "key": "SWISS_BALL_DUMBBELL_CHEST_PRESS",
+    "category": "BENCH_PRESS",
+    "label": "Swiss Ball Dumbbell Chest Press"
+  },
+  {
+    "key": "TRIPLE_STOP_BARBELL_BENCH_PRESS",
+    "category": "BENCH_PRESS",
+    "label": "Triple-stop Barbell Bench Press"
+  },
+  {
+    "key": "WEIGHTED_ONE_ARM_FLOOR_PRESS",
+    "category": "BENCH_PRESS",
+    "label": "Weighted One-arm Floor Press"
+  },
+  {
+    "key": "WIDE_GRIP_BARBELL_BENCH_PRESS",
+    "category": "BENCH_PRESS",
+    "label": "Wide-grip Barbell Bench Press"
+  },
+  {
+    "key": "BIKE",
+    "category": "BIKE_OUTDOOR",
+    "label": "Bike"
+  },
+  {
+    "key": "BIKE_OUTDOOR",
+    "category": "BIKE_OUTDOOR",
+    "label": "Bike Outdoor"
+  },
+  {
+    "key": "CALF_RAISE",
+    "category": "CALF_RAISE",
+    "label": "Calf Raise"
+  },
+  {
+    "key": "DONKEY_CALF_RAISE",
+    "category": "CALF_RAISE",
+    "label": "Donkey Calf Raise"
+  },
+  {
+    "key": "SEATED_CALF_RAISE",
+    "category": "CALF_RAISE",
+    "label": "Seated Calf Raise"
+  },
+  {
+    "key": "SEATED_DUMBBELL_TOE_RAISE",
+    "category": "CALF_RAISE",
+    "label": "Seated Dumbbell Toe Raise"
+  },
+  {
+    "key": "SINGLE_LEG_BENT_KNEE_CALF_RAISE",
+    "category": "CALF_RAISE",
+    "label": "Single-leg Bent-knee Calf Raise"
+  },
+  {
+    "key": "SINGLE_LEG_DECLINE_PUSH_UP",
+    "category": "CALF_RAISE",
+    "label": "Single-leg Decline Push-up"
+  },
+  {
+    "key": "SINGLE_LEG_DONKEY_CALF_RAISE",
+    "category": "CALF_RAISE",
+    "label": "Single-leg Donkey Calf Raise"
+  },
+  {
+    "key": "SINGLE_LEG_HIP_RAISE_WITH_KNEE_HOLD",
+    "category": "CALF_RAISE",
+    "label": "Single-leg Hip Raise with Knee Hold"
+  },
+  {
+    "key": "SINGLE_LEG_STANDING_CALF_RAISE",
+    "category": "CALF_RAISE",
+    "label": "Single-leg Standing Calf Raise"
+  },
+  {
+    "key": "SINGLE_LEG_STANDING_DUMBBELL_CALF_RAISE",
+    "category": "CALF_RAISE",
+    "label": "Single-leg Standing Dumbbell Calf Raise"
+  },
+  {
+    "key": "STANDING_BARBELL_CALF_RAISE",
+    "category": "CALF_RAISE",
+    "label": "Standing Barbell Calf Raise"
+  },
+  {
+    "key": "STANDING_CALF_RAISE",
+    "category": "CALF_RAISE",
+    "label": "Standing Calf Raise"
+  },
+  {
+    "key": "STANDING_DUMBBELL_CALF_RAISE",
+    "category": "CALF_RAISE",
+    "label": "Standing Dumbbell Calf Raise"
+  },
+  {
+    "key": "WEIGHTED_DONKEY_CALF_RAISE",
+    "category": "CALF_RAISE",
+    "label": "Weighted Donkey Calf Raise"
+  },
+  {
+    "key": "WEIGHTED_SEATED_CALF_RAISE",
+    "category": "CALF_RAISE",
+    "label": "Weighted Seated Calf Raise"
+  },
+  {
+    "key": "WEIGHTED_SINGLE_LEG_BENT_KNEE_CALF_RAISE",
+    "category": "CALF_RAISE",
+    "label": "Weighted Single-leg Bent-knee Calf Raise"
+  },
+  {
+    "key": "WEIGHTED_SINGLE_LEG_DONKEY_CALF_RAISE",
+    "category": "CALF_RAISE",
+    "label": "Weighted Single-leg Donkey Calf Raise"
+  },
+  {
+    "key": "WEIGHTED_STANDING_CALF_RAISE",
+    "category": "CALF_RAISE",
+    "label": "Weighted Standing Calf Raise"
+  },
+  {
+    "key": "_3_WAY_CALF_RAISE",
+    "category": "CALF_RAISE",
+    "label": "3-way Calf Raise"
+  },
+  {
+    "key": "_3_WAY_SINGLE_LEG_CALF_RAISE",
+    "category": "CALF_RAISE",
+    "label": "3-way Single-leg Calf Raise"
+  },
+  {
+    "key": "_3_WAY_WEIGHTED_CALF_RAISE",
+    "category": "CALF_RAISE",
+    "label": "3-way Weighted Calf Raise"
+  },
+  {
+    "key": "_3_WAY_WEIGHTED_SINGLE_LEG_CALF_RAISE",
+    "category": "CALF_RAISE",
+    "label": "3-way Weighted Single-leg Calf Raise"
+  },
+  {
+    "key": "BOB_AND_WEAVE_CIRCLE",
+    "category": "CARDIO",
+    "label": "Bob and Weave Circle"
+  },
+  {
+    "key": "CARDIO",
+    "category": "CARDIO",
+    "label": "Cardio"
+  },
+  {
+    "key": "CARDIO_CORE_CRAWL",
+    "category": "CARDIO",
+    "label": "Cardio Core Crawl"
+  },
+  {
+    "key": "DOUBLE_UNDER",
+    "category": "CARDIO",
+    "label": "Double Under"
+  },
+  {
+    "key": "JUMPING_JACKS",
+    "category": "CARDIO",
+    "label": "Jumping Jacks"
+  },
+  {
+    "key": "JUMP_ROPE",
+    "category": "CARDIO",
+    "label": "Jump Rope"
+  },
+  {
+    "key": "JUMP_ROPE_CROSSOVER",
+    "category": "CARDIO",
+    "label": "Jump Rope Crossover"
+  },
+  {
+    "key": "JUMP_ROPE_JOG",
+    "category": "CARDIO",
+    "label": "Jump Rope Jog"
+  },
+  {
+    "key": "SKI_MOGULS",
+    "category": "CARDIO",
+    "label": "Ski Moguls"
+  },
+  {
+    "key": "SPLIT_JACKS",
+    "category": "CARDIO",
+    "label": "Split Jacks"
+  },
+  {
+    "key": "SQUAT_JACKS",
+    "category": "CARDIO",
+    "label": "Squat Jacks"
+  },
+  {
+    "key": "TRIPLE_UNDER",
+    "category": "CARDIO",
+    "label": "Triple Under"
+  },
+  {
+    "key": "WEIGHTED_BOB_AND_WEAVE_CIRCLE",
+    "category": "CARDIO",
+    "label": "Weighted Bob and Weave Circle"
+  },
+  {
+    "key": "WEIGHTED_CARDIO_CORE_CRAWL",
+    "category": "CARDIO",
+    "label": "Weighted Cardio Core Crawl"
+  },
+  {
+    "key": "WEIGHTED_DOUBLE_UNDER",
+    "category": "CARDIO",
+    "label": "Weighted Double Under"
+  },
+  {
+    "key": "WEIGHTED_JUMPING_JACKS",
+    "category": "CARDIO",
+    "label": "Weighted Jumping Jacks"
+  },
+  {
+    "key": "WEIGHTED_JUMP_ROPE",
+    "category": "CARDIO",
+    "label": "Weighted Jump Rope"
+  },
+  {
+    "key": "WEIGHTED_JUMP_ROPE_CROSSOVER",
+    "category": "CARDIO",
+    "label": "Weighted Jump Rope Crossover"
+  },
+  {
+    "key": "WEIGHTED_JUMP_ROPE_JOG",
+    "category": "CARDIO",
+    "label": "Weighted Jump Rope Jog"
+  },
+  {
+    "key": "WEIGHTED_SKI_MOGULS",
+    "category": "CARDIO",
+    "label": "Weighted Ski Moguls"
+  },
+  {
+    "key": "WEIGHTED_SPLIT_JACKS",
+    "category": "CARDIO",
+    "label": "Weighted Split Jacks"
+  },
+  {
+    "key": "WEIGHTED_SQUAT_JACKS",
+    "category": "CARDIO",
+    "label": "Weighted Squat Jacks"
+  },
+  {
+    "key": "WEIGHTED_TRIPLE_UNDER",
+    "category": "CARDIO",
+    "label": "Weighted Triple Under"
+  },
+  {
+    "key": "BAR_HOLDS",
+    "category": "CARRY",
+    "label": "Bar Holds"
+  },
+  {
+    "key": "CARRY",
+    "category": "CARRY",
+    "label": "Carry"
+  },
+  {
+    "key": "DUMBBELL_WAITER_CARRY",
+    "category": "CARRY",
+    "label": "Dumbbell Waiter Carry"
+  },
+  {
+    "key": "FARMERS_CARRY",
+    "category": "CARRY",
+    "label": "Farmer's Carry"
+  },
+  {
+    "key": "FARMERS_CARRY_ON_TOES",
+    "category": "CARRY",
+    "label": "Farmer's Carry on Toes"
+  },
+  {
+    "key": "FARMERS_CARRY_WALK_LUNGE",
+    "category": "CARRY",
+    "label": "Farmer's Carry Walk Lunge"
+  },
+  {
+    "key": "FARMERS_WALK",
+    "category": "CARRY",
+    "label": "Farmer's Walk"
+  },
+  {
+    "key": "FARMERS_WALK_ON_TOES",
+    "category": "CARRY",
+    "label": "Farmer's Walk on Toes"
+  },
+  {
+    "key": "HEX_DUMBBELL_HOLD",
+    "category": "CARRY",
+    "label": "Hex Dumbbell Hold"
+  },
+  {
+    "key": "OVERHEAD_CARRY",
+    "category": "CARRY",
+    "label": "Overhead Carry"
+  },
+  {
+    "key": "CABLE_PULL_THROUGH",
+    "category": "CHOP",
+    "label": "Cable Pull-through"
+  },
+  {
+    "key": "CABLE_ROTATIONAL_LIFT",
+    "category": "CHOP",
+    "label": "Cable Rotational Lift"
+  },
+  {
+    "key": "CABLE_WOODCHOP",
+    "category": "CHOP",
+    "label": "Cable Woodchop"
+  },
+  {
+    "key": "CHOP",
+    "category": "CHOP",
+    "label": "Chop"
+  },
+  {
+    "key": "CROSS_CHOP_TO_KNEE",
+    "category": "CHOP",
+    "label": "Cross Chop to Knee"
+  },
+  {
+    "key": "DUMBBELL_CHOP",
+    "category": "CHOP",
+    "label": "Dumbbell Chop"
+  },
+  {
+    "key": "HALF_KNEELING_ROTATION",
+    "category": "CHOP",
+    "label": "Half-kneeling Rotation"
+  },
+  {
+    "key": "HALF_KNEELING_ROTATIONAL_CHOP",
+    "category": "CHOP",
+    "label": "Half-kneeling Rotational Chop"
+  },
+  {
+    "key": "HALF_KNEELING_ROTATIONAL_REVERSE_CHOP",
+    "category": "CHOP",
+    "label": "Half-kneeling Rotational Reverse Chop"
+  },
+  {
+    "key": "HALF_KNEELING_STABILITY_CHOP",
+    "category": "CHOP",
+    "label": "Half-kneeling Stability Chop"
+  },
+  {
+    "key": "HALF_KNEELING_STABILITY_REVERSE_CHOP",
+    "category": "CHOP",
+    "label": "Half-kneeling Stability Reverse Chop"
+  },
+  {
+    "key": "KNEELING_ROTATIONAL_CHOP",
+    "category": "CHOP",
+    "label": "Kneeling Rotational Chop"
+  },
+  {
+    "key": "KNEELING_ROTATIONAL_REVERSE_CHOP",
+    "category": "CHOP",
+    "label": "Kneeling Rotational Reverse Chop"
+  },
+  {
+    "key": "KNEELING_STABILITY_CHOP",
+    "category": "CHOP",
+    "label": "Kneeling Stability Chop"
+  },
+  {
+    "key": "KNEELING_WOODCHOPPER",
+    "category": "CHOP",
+    "label": "Kneeling Woodchopper"
+  },
+  {
+    "key": "MEDICINE_BALL_WOOD_CHOPS",
+    "category": "CHOP",
+    "label": "Medicine Ball Wood Chops"
+  },
+  {
+    "key": "POWER_SQUAT_CHOPS",
+    "category": "CHOP",
+    "label": "Power Squat Chops"
+  },
+  {
+    "key": "STANDING_ROTATIONAL_CHOP",
+    "category": "CHOP",
+    "label": "Standing Rotational Chop"
+  },
+  {
+    "key": "STANDING_SPLIT_ROTATIONAL_CHOP",
+    "category": "CHOP",
+    "label": "Standing Split Rotational Chop"
+  },
+  {
+    "key": "STANDING_SPLIT_ROTATIONAL_REVERSE_CHOP",
+    "category": "CHOP",
+    "label": "Standing Split Rotational Reverse Chop"
+  },
+  {
+    "key": "STANDING_STABILITY_REVERSE_CHOP",
+    "category": "CHOP",
+    "label": "Standing Stability Reverse Chop"
+  },
+  {
+    "key": "WEIGHTED_CROSS_CHOP_TO_KNEE",
+    "category": "CHOP",
+    "label": "Weighted Cross Chop to Knee"
+  },
+  {
+    "key": "WEIGHTED_HALF_KNEELING_ROTATION",
+    "category": "CHOP",
+    "label": "Weighted Half-kneeling Rotation"
+  },
+  {
+    "key": "WEIGHTED_POWER_SQUAT_CHOPS",
+    "category": "CHOP",
+    "label": "Weighted Power Squat Chops"
+  },
+  {
+    "key": "ABS_JABS",
+    "category": "CORE",
+    "label": "Abs Jabs"
+  },
+  {
+    "key": "ALTERNATING_PLATE_REACH",
+    "category": "CORE",
+    "label": "Alternating Plate Reach"
+  },
+  {
+    "key": "ALTERNATING_SLIDE_OUT",
+    "category": "CORE",
+    "label": "Alternating Slide-out"
+  },
+  {
+    "key": "BARBELL_ROLLOUT",
+    "category": "CORE",
+    "label": "Barbell Roll-out"
+  },
+  {
+    "key": "BODY_BAR_OBLIQUE_TWIST",
+    "category": "CORE",
+    "label": "Body Bar Oblique Twist"
+  },
+  {
+    "key": "CABLE_CORE_PRESS",
+    "category": "CORE",
+    "label": "Cable Core Press"
+  },
+  {
+    "key": "CABLE_SIDE_BEND",
+    "category": "CORE",
+    "label": "Cable Side Bend"
+  },
+  {
+    "key": "CORE",
+    "category": "CORE",
+    "label": "Core"
+  },
+  {
+    "key": "CRESCENT_CIRCLE",
+    "category": "CORE",
+    "label": "Crescent Circle"
+  },
+  {
+    "key": "CYCLING_RUSSIAN_TWIST",
+    "category": "CORE",
+    "label": "Cycling Russian Twist"
+  },
+  {
+    "key": "ELEVATED_FEET_RUSSIAN_TWIST",
+    "category": "CORE",
+    "label": "Elevated-feet Russian Twist"
+  },
+  {
+    "key": "GHD_BACK_EXTENSIONS",
+    "category": "CORE",
+    "label": "GHD Back Extensions"
+  },
+  {
+    "key": "HALF_TURKISH_GET_UP",
+    "category": "CORE",
+    "label": "Half-Turkish Get-up"
+  },
+  {
+    "key": "HANGING_L_SIT",
+    "category": "CORE",
+    "label": "Hanging L Sit"
+  },
+  {
+    "key": "INCHWORM",
+    "category": "CORE",
+    "label": "Inchworm"
+  },
+  {
+    "key": "KETTLEBELL_WINDMILL",
+    "category": "CORE",
+    "label": "Kettlebell Windmill"
+  },
+  {
+    "key": "KNEELING_AB_WHEEL",
+    "category": "CORE",
+    "label": "Kneeling Ab Wheel"
+  },
+  {
+    "key": "L_SIT",
+    "category": "CORE",
+    "label": "L Sit"
+  },
+  {
+    "key": "MODIFIED_FRONT_LEVER",
+    "category": "CORE",
+    "label": "Modified Front Lever"
+  },
+  {
+    "key": "OPEN_KNEE_TUCKS",
+    "category": "CORE",
+    "label": "Open Knee Tucks"
+  },
+  {
+    "key": "OVERHEAD_WALK",
+    "category": "CORE",
+    "label": "Overhead Walk"
+  },
+  {
+    "key": "RING_L_SIT",
+    "category": "CORE",
+    "label": "Ring L Sit"
+  },
+  {
+    "key": "RUSSIAN_TWIST",
+    "category": "CORE",
+    "label": "Russian Twist"
+  },
+  {
+    "key": "SIDE_ABS_LEG_LIFT",
+    "category": "CORE",
+    "label": "Side Abs Leg Lift"
+  },
+  {
+    "key": "SIDE_BEND",
+    "category": "CORE",
+    "label": "Side Bend"
+  },
+  {
+    "key": "SWISS_BALL_JACKKNIFE",
+    "category": "CORE",
+    "label": "Swiss Ball Jackknife"
+  },
+  {
+    "key": "SWISS_BALL_PIKE",
+    "category": "CORE",
+    "label": "Swiss Ball Pike"
+  },
+  {
+    "key": "SWISS_BALL_ROLLOUT",
+    "category": "CORE",
+    "label": "Swiss Ball Roll-out"
+  },
+  {
+    "key": "TOES_TO_ELBOWS",
+    "category": "CORE",
+    "label": "Toes to Elbows"
+  },
+  {
+    "key": "TRIANGLE_HIP_PRESS",
+    "category": "CORE",
+    "label": "Triangle Hip Press"
+  },
+  {
+    "key": "TRX_SUSPENDED_JACKKNIFE",
+    "category": "CORE",
+    "label": "TRX Suspended Jackknife"
+  },
+  {
+    "key": "TURKISH_GET_UP",
+    "category": "CORE",
+    "label": "Turkish Get-up"
+  },
+  {
+    "key": "U_BOAT",
+    "category": "CORE",
+    "label": "U-Boat"
+  },
+  {
+    "key": "WEIGHTED_ABS_JABS",
+    "category": "CORE",
+    "label": "Weighted Abs Jabs"
+  },
+  {
+    "key": "WEIGHTED_ALTERNATING_SLIDE_OUT",
+    "category": "CORE",
+    "label": "Weighted Alternating Slide-out"
+  },
+  {
+    "key": "WEIGHTED_BARBELL_ROLLOUT",
+    "category": "CORE",
+    "label": "Weighted Barbell Roll-out"
+  },
+  {
+    "key": "WEIGHTED_CRESCENT_CIRCLE",
+    "category": "CORE",
+    "label": "Weighted Crescent Circle"
+  },
+  {
+    "key": "WEIGHTED_CYCLING_RUSSIAN_TWIST",
+    "category": "CORE",
+    "label": "Weighted Cycling Russian Twist"
+  },
+  {
+    "key": "WEIGHTED_ELEVATED_FEET_RUSSIAN_TWIST",
+    "category": "CORE",
+    "label": "Weighted Elevated-feet Russian Twist"
+  },
+  {
+    "key": "WEIGHTED_GHD_BACK_EXTENSIONS",
+    "category": "CORE",
+    "label": "Weighted GHD Back Extensions"
+  },
+  {
+    "key": "WEIGHTED_HANGING_L_SIT",
+    "category": "CORE",
+    "label": "Weighted Hanging L Sit"
+  },
+  {
+    "key": "WEIGHTED_KNEELING_AB_WHEEL",
+    "category": "CORE",
+    "label": "Weighted Kneeling Ab Wheel"
+  },
+  {
+    "key": "WEIGHTED_L_SIT",
+    "category": "CORE",
+    "label": "Weighted L Sit"
+  },
+  {
+    "key": "WEIGHTED_MODIFIED_FRONT_LEVER",
+    "category": "CORE",
+    "label": "Weighted Modified Front Lever"
+  },
+  {
+    "key": "WEIGHTED_OPEN_KNEE_TUCKS",
+    "category": "CORE",
+    "label": "Weighted Open Knee Tucks"
+  },
+  {
+    "key": "WEIGHTED_RING_L_SIT",
+    "category": "CORE",
+    "label": "Weighted Ring L Sit"
+  },
+  {
+    "key": "WEIGHTED_SIDE_ABS_LEG_LIFT",
+    "category": "CORE",
+    "label": "Weighted Side Abs Leg Lift"
+  },
+  {
+    "key": "WEIGHTED_SIDE_BEND",
+    "category": "CORE",
+    "label": "Weighted Side Bend"
+  },
+  {
+    "key": "WEIGHTED_SWISS_BALL_JACKKNIFE",
+    "category": "CORE",
+    "label": "Weighted Swiss Ball Jackknife"
+  },
+  {
+    "key": "WEIGHTED_SWISS_BALL_PIKE",
+    "category": "CORE",
+    "label": "Weighted Swiss Ball Pike"
+  },
+  {
+    "key": "WEIGHTED_SWISS_BALL_ROLLOUT",
+    "category": "CORE",
+    "label": "Weighted Swiss Ball Roll-out"
+  },
+  {
+    "key": "WEIGHTED_TRIANGLE_HIP_PRESS",
+    "category": "CORE",
+    "label": "Weighted Triangle Hip Press"
+  },
+  {
+    "key": "WEIGHTED_TRX_SUSPENDED_JACKKNIFE",
+    "category": "CORE",
+    "label": "Weighted TRX Suspended Jackknife"
+  },
+  {
+    "key": "WEIGHTED_U_BOAT",
+    "category": "CORE",
+    "label": "Weighted U-Boat"
+  },
+  {
+    "key": "WEIGHTED_WINDMILL_SWITCHES",
+    "category": "CORE",
+    "label": "Weighted Windmill Switches"
+  },
+  {
+    "key": "WINDMILL_SWITCHES",
+    "category": "CORE",
+    "label": "Windmill Switches"
+  },
+  {
+    "key": "BICYCLE_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Bicycle Crunch"
+  },
+  {
+    "key": "CABLE_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Cable Crunch"
+  },
+  {
+    "key": "CIRCULAR_ARM_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Circular Arm Crunch"
+  },
+  {
+    "key": "CROSSED_ARMS_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Crossed-arms Crunch"
+  },
+  {
+    "key": "CROSS_LEG_REVERSE_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Crossed-leg Reverse Crunch"
+  },
+  {
+    "key": "CRUNCH",
+    "category": "CRUNCH",
+    "label": "Crunch"
+  },
+  {
+    "key": "CRUNCH_CHOP",
+    "category": "CRUNCH",
+    "label": "Crunch Chop"
+  },
+  {
+    "key": "DOUBLE_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Double Crunch"
+  },
+  {
+    "key": "ELBOW_TO_KNEE_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Elbow-to-Knee Crunch"
+  },
+  {
+    "key": "FLUTTER_KICKS",
+    "category": "CRUNCH",
+    "label": "Flutter Kicks"
+  },
+  {
+    "key": "FOAM_ROLLER_REVERSE_CRUNCH_ON_BENCH",
+    "category": "CRUNCH",
+    "label": "Foam Roller Reverse Crunch on Bench"
+  },
+  {
+    "key": "FOAM_ROLLER_REVERSE_CRUNCH_WITH_DUMBBELL",
+    "category": "CRUNCH",
+    "label": "Foam Roller Reverse Crunch with Dumbbell"
+  },
+  {
+    "key": "FOAM_ROLLER_REVERSE_CRUNCH_WITH_MEDICINE_BALL",
+    "category": "CRUNCH",
+    "label": "Foam Roller Reverse Crunch with Medicine Ball"
+  },
+  {
+    "key": "FROG_PRESS",
+    "category": "CRUNCH",
+    "label": "Frog Press"
+  },
+  {
+    "key": "HANGING_KNEE_RAISE_OBLIQUE_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Hanging Knee Raise Oblique Crunch"
+  },
+  {
+    "key": "HIP_CROSSOVER",
+    "category": "CRUNCH",
+    "label": "Hip Crossover"
+  },
+  {
+    "key": "HOLLOW_ROCK",
+    "category": "CRUNCH",
+    "label": "Hollow Rock"
+  },
+  {
+    "key": "INCLINE_REVERSE_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Incline Reverse Crunch"
+  },
+  {
+    "key": "KNEELING_CABLE_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Kneeling Cable Crunch"
+  },
+  {
+    "key": "KNEELING_CROSS_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Kneeling Cross Crunch"
+  },
+  {
+    "key": "KNEELING_OBLIQUE_CABLE_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Kneeling Oblique Cable Crunch"
+  },
+  {
+    "key": "KNEES_TO_ELBOW",
+    "category": "CRUNCH",
+    "label": "Knees-to-Elbow"
+  },
+  {
+    "key": "LEG_CLIMB_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Leg Climb Crunch"
+  },
+  {
+    "key": "LEG_EXTENSIONS",
+    "category": "CRUNCH",
+    "label": "Leg Extensions"
+  },
+  {
+    "key": "LEG_LEVERS",
+    "category": "CRUNCH",
+    "label": "Leg Levers"
+  },
+  {
+    "key": "MCGILL_CURL_UP",
+    "category": "CRUNCH",
+    "label": "McGill Curl-up"
+  },
+  {
+    "key": "MODIFIED_PILATES_ROLL_UP_WITH_BALL",
+    "category": "CRUNCH",
+    "label": "Modified Pilates Roll-up with Ball"
+  },
+  {
+    "key": "PILATES_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Pilates Crunch"
+  },
+  {
+    "key": "PILATES_ROLL_UP_WITH_BALL",
+    "category": "CRUNCH",
+    "label": "Pilates Roll-up with Ball"
+  },
+  {
+    "key": "RAISED_LEGS_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Raised-legs Crunch"
+  },
+  {
+    "key": "REVERSE_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Reverse Crunch"
+  },
+  {
+    "key": "REVERSE_CRUNCH_ON_A_BENCH",
+    "category": "CRUNCH",
+    "label": "Reverse Crunch on a Bench"
+  },
+  {
+    "key": "REVERSE_CURL_AND_LIFT",
+    "category": "CRUNCH",
+    "label": "Reverse Curl and Lift"
+  },
+  {
+    "key": "ROTATIONAL_LIFT",
+    "category": "CRUNCH",
+    "label": "Rotational Lift"
+  },
+  {
+    "key": "SEATED_ALTERNATING_REVERSE_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Seated Alternating Reverse Crunch"
+  },
+  {
+    "key": "SEATED_LEG_U",
+    "category": "CRUNCH",
+    "label": "Seated Leg U"
+  },
+  {
+    "key": "SIDE_TO_SIDE_CRUNCH_AND_WEAVE",
+    "category": "CRUNCH",
+    "label": "Side-to-Side Crunch and Weave"
+  },
+  {
+    "key": "SINGLE_LEG_REVERSE_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Single-leg Reverse Crunch"
+  },
+  {
+    "key": "SKATER_CRUNCH_CROSS",
+    "category": "CRUNCH",
+    "label": "Skater Crunch Cross"
+  },
+  {
+    "key": "STANDING_CABLE_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Standing Cable Crunch"
+  },
+  {
+    "key": "STANDING_SIDE_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Standing Side Crunch"
+  },
+  {
+    "key": "STEP_CLIMB",
+    "category": "CRUNCH",
+    "label": "Step Climb"
+  },
+  {
+    "key": "STRAIGHT_LEG_CRUNCH_WITH_BALL",
+    "category": "CRUNCH",
+    "label": "Straight-leg Crunch with Ball"
+  },
+  {
+    "key": "SWISS_BALL_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Swiss Ball Crunch"
+  },
+  {
+    "key": "SWISS_BALL_REVERSE_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Swiss Ball Reverse Crunch"
+  },
+  {
+    "key": "SWISS_BALL_RUSSIAN_TWIST",
+    "category": "CRUNCH",
+    "label": "Swiss Ball Russian Twist"
+  },
+  {
+    "key": "SWISS_BALL_SIDE_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Swiss Ball Side Crunch"
+  },
+  {
+    "key": "THORACIC_CRUNCHES_ON_FOAM_ROLLER",
+    "category": "CRUNCH",
+    "label": "Thoracic Crunches on Foam Roller"
+  },
+  {
+    "key": "TOES_TO_BAR",
+    "category": "CRUNCH",
+    "label": "Toes to Bar"
+  },
+  {
+    "key": "TRICEPS_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Triceps Crunch"
+  },
+  {
+    "key": "WEIGHTED_BICYCLE_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Weighted Bicycle Crunch"
+  },
+  {
+    "key": "WEIGHTED_CROSSED_ARMS_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Weighted Crossed-arms Crunch"
+  },
+  {
+    "key": "WEIGHTED_CROSS_LEG_REVERSE_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Weighted Crossed-leg Reverse Crunch"
+  },
+  {
+    "key": "WEIGHTED_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Weighted Crunch"
+  },
+  {
+    "key": "WEIGHTED_CRUNCH_CHOP",
+    "category": "CRUNCH",
+    "label": "Weighted Crunch Chop"
+  },
+  {
+    "key": "WEIGHTED_DOUBLE_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Weighted Double Crunch"
+  },
+  {
+    "key": "WEIGHTED_ELBOW_TO_KNEE_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Weighted Elbow-to-Knee Crunch"
+  },
+  {
+    "key": "WEIGHTED_FLUTTER_KICKS",
+    "category": "CRUNCH",
+    "label": "Weighted Flutter Kicks"
+  },
+  {
+    "key": "WEIGHTED_FOAM_ROLLER_REVERSE_CRUNCH_ON_BENCH",
+    "category": "CRUNCH",
+    "label": "Weighted Foam Roller Reverse Crunch on Bench"
+  },
+  {
+    "key": "WEIGHTED_HANGING_KNEE_RAISE_OBLIQUE_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Weighted Hanging Knee Raise Oblique Crunch"
+  },
+  {
+    "key": "WEIGHTED_HIP_CROSSOVER",
+    "category": "CRUNCH",
+    "label": "Weighted Hip Crossover"
+  },
+  {
+    "key": "WEIGHTED_HOLLOW_ROCK",
+    "category": "CRUNCH",
+    "label": "Weighted Hollow Rock"
+  },
+  {
+    "key": "WEIGHTED_INCLINE_REVERSE_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Weighted Incline Reverse Crunch"
+  },
+  {
+    "key": "WEIGHTED_KNEELING_CROSS_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Weighted Kneeling Cross Crunch"
+  },
+  {
+    "key": "WEIGHTED_LEG_EXTENSIONS",
+    "category": "CRUNCH",
+    "label": "Weighted Leg Extensions"
+  },
+  {
+    "key": "WEIGHTED_MCGILL_CURL_UP",
+    "category": "CRUNCH",
+    "label": "Weighted McGill Curl-up"
+  },
+  {
+    "key": "WEIGHTED_MODIFIED_PILATES_ROLL_UP_WITH_BALL",
+    "category": "CRUNCH",
+    "label": "Weighted Modified Pilates Roll-up with Ball"
+  },
+  {
+    "key": "WEIGHTED_PILATES_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Weighted Pilates Crunch"
+  },
+  {
+    "key": "WEIGHTED_PILATES_ROLL_UP_WITH_BALL",
+    "category": "CRUNCH",
+    "label": "Weighted Pilates Roll-up with Ball"
+  },
+  {
+    "key": "WEIGHTED_RAISED_LEGS_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Weighted Raised-legs Crunch"
+  },
+  {
+    "key": "WEIGHTED_REVERSE_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Weighted Reverse Crunch"
+  },
+  {
+    "key": "WEIGHTED_REVERSE_CRUNCH_ON_A_BENCH",
+    "category": "CRUNCH",
+    "label": "Weighted Reverse Crunch on a Bench"
+  },
+  {
+    "key": "WEIGHTED_REVERSE_CURL_AND_LIFT",
+    "category": "CRUNCH",
+    "label": "Weighted Reverse Curl and Lift"
+  },
+  {
+    "key": "WEIGHTED_ROTATIONAL_LIFT",
+    "category": "CRUNCH",
+    "label": "Weighted Rotational Lift"
+  },
+  {
+    "key": "WEIGHTED_SEATED_ALTERNATING_REVERSE_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Weighted Seated Alternating Reverse Crunch"
+  },
+  {
+    "key": "WEIGHTED_SEATED_LEG_U",
+    "category": "CRUNCH",
+    "label": "Weighted Seated Leg U"
+  },
+  {
+    "key": "WEIGHTED_SIDE_TO_SIDE_CRUNCH_AND_WEAVE",
+    "category": "CRUNCH",
+    "label": "Weighted Side-to-Side Crunch and Weave"
+  },
+  {
+    "key": "WEIGHTED_SINGLE_LEG_REVERSE_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Weighted Single-leg Reverse Crunch"
+  },
+  {
+    "key": "WEIGHTED_SKATER_CRUNCH_CROSS",
+    "category": "CRUNCH",
+    "label": "Weighted Skater Crunch Cross"
+  },
+  {
+    "key": "WEIGHTED_STEP_CLIMB",
+    "category": "CRUNCH",
+    "label": "Weighted Step Climb"
+  },
+  {
+    "key": "WEIGHTED_SWISS_BALL_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Weighted Swiss Ball Crunch"
+  },
+  {
+    "key": "WEIGHTED_SWISS_BALL_REVERSE_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Weighted Swiss Ball Reverse Crunch"
+  },
+  {
+    "key": "WEIGHTED_SWISS_BALL_RUSSIAN_TWIST",
+    "category": "CRUNCH",
+    "label": "Weighted Swiss Ball Russian Twist"
+  },
+  {
+    "key": "WEIGHTED_SWISS_BALL_SIDE_CRUNCH",
+    "category": "CRUNCH",
+    "label": "Weighted Swiss Ball Side Crunch"
+  },
+  {
+    "key": "WEIGHTED_THORACIC_CRUNCHES_ON_FOAM_ROLLER",
+    "category": "CRUNCH",
+    "label": "Weighted Thoracic Crunches on Foam Roller"
+  },
+  {
+    "key": "WEIGHTED_TOES_TO_BAR",
+    "category": "CRUNCH",
+    "label": "Weighted Toes to Bar"
+  },
+  {
+    "key": "ALTERNATING_DUMBBELL_BICEPS_CURL",
+    "category": "CURL",
+    "label": "Alternating Dumbbell Biceps Curl"
+  },
+  {
+    "key": "ALTERNATING_DUMBBELL_BICEPS_CURL_ON_SWISS_BALL",
+    "category": "CURL",
+    "label": "Alternating Dumbbell Biceps Curl on Swiss Ball"
+  },
+  {
+    "key": "ALTERNATING_INCLINE_DUMBBELL_BICEPS_CURL",
+    "category": "CURL",
+    "label": "Alternating Incline Dumbbell Biceps Curl"
+  },
+  {
+    "key": "BARBELL_BICEPS_CURL",
+    "category": "CURL",
+    "label": "Barbell Biceps Curl"
+  },
+  {
+    "key": "BARBELL_REVERSE_WRIST_CURL",
+    "category": "CURL",
+    "label": "Barbell Reverse Wrist Curl"
+  },
+  {
+    "key": "BARBELL_WRIST_CURL",
+    "category": "CURL",
+    "label": "Barbell Wrist Curl"
+  },
+  {
+    "key": "BEHIND_THE_BACK_BARBELL_REVERSE_WRIST_CURL",
+    "category": "CURL",
+    "label": "Behind-the-Back Barbell Reverse Wrist Curl"
+  },
+  {
+    "key": "BEHIND_THE_BACK_ONE_ARM_CABLE_CURL",
+    "category": "CURL",
+    "label": "Behind-the-Back One-arm Cable Curl"
+  },
+  {
+    "key": "CABLE_BICEPS_CURL",
+    "category": "CURL",
+    "label": "Cable Biceps Curl"
+  },
+  {
+    "key": "CABLE_HAMMER_CURL",
+    "category": "CURL",
+    "label": "Cable Hammer Curl"
+  },
+  {
+    "key": "CHEATING_BARBELL_BICEPS_CURL",
+    "category": "CURL",
+    "label": "Cheating Barbell Biceps Curl"
+  },
+  {
+    "key": "CLOSE_GRIP_EZ_BAR_BICEPS_CURL",
+    "category": "CURL",
+    "label": "Close-grip EZ-Bar Biceps Curl"
+  },
+  {
+    "key": "CROSS_BODY_DUMBBELL_HAMMER_CURL",
+    "category": "CURL",
+    "label": "Cross-body Dumbbell Hammer Curl"
+  },
+  {
+    "key": "CURL",
+    "category": "CURL",
+    "label": "Curl"
+  },
+  {
+    "key": "DEAD_HANG_BICEPS_CURL",
+    "category": "CURL",
+    "label": "Dead-hang Biceps Curl"
+  },
+  {
+    "key": "DECLINE_HAMMER_CURL",
+    "category": "CURL",
+    "label": "Decline Hammer Curl"
+  },
+  {
+    "key": "DUMBBELL_BICEPS_CURL",
+    "category": "CURL",
+    "label": "Dumbbell Biceps Curl"
+  },
+  {
+    "key": "DUMBBELL_BICEPS_CURL_WITH_STATIC_HOLD",
+    "category": "CURL",
+    "label": "Dumbbell Biceps Curl with Static Hold"
+  },
+  {
+    "key": "DUMBBELL_HAMMER_CURL",
+    "category": "CURL",
+    "label": "Dumbbell Hammer Curl"
+  },
+  {
+    "key": "DUMBBELL_REVERSE_WRIST_CURL",
+    "category": "CURL",
+    "label": "Dumbbell Reverse Wrist Curl"
+  },
+  {
+    "key": "DUMBBELL_WRIST_CURL",
+    "category": "CURL",
+    "label": "Dumbbell Wrist Curl"
+  },
+  {
+    "key": "EZ_BAR_PREACHER_CURL",
+    "category": "CURL",
+    "label": "EZ-Bar Preacher Curl"
+  },
+  {
+    "key": "FORWARD_BEND_BICEPS_CURL",
+    "category": "CURL",
+    "label": "Forward Bend Biceps Curl"
+  },
+  {
+    "key": "HAMMER_CURL_TO_PRESS",
+    "category": "CURL",
+    "label": "Hammer Curl to Press"
+  },
+  {
+    "key": "INCLINE_DUMBBELL_BICEPS_CURL",
+    "category": "CURL",
+    "label": "Incline Dumbbell Biceps Curl"
+  },
+  {
+    "key": "INCLINE_OFFSET_THUMB_DUMBBELL_CURL",
+    "category": "CURL",
+    "label": "Incline Offset Thumb Dumbbell Curl"
+  },
+  {
+    "key": "KETTLEBELL_BICEPS_CURL",
+    "category": "CURL",
+    "label": "Kettlebell Biceps Curl"
+  },
+  {
+    "key": "LYING_CONCENTRATION_CABLE_CURL",
+    "category": "CURL",
+    "label": "Lying Concentration Cable Curl"
+  },
+  {
+    "key": "ONE_ARM_CONCENTRATION_CURL",
+    "category": "CURL",
+    "label": "One-arm Concentration Curl"
+  },
+  {
+    "key": "ONE_ARM_PREACHER_CURL",
+    "category": "CURL",
+    "label": "One-arm Preacher Curl"
+  },
+  {
+    "key": "PLATE_PINCH_CURL",
+    "category": "CURL",
+    "label": "Plate Pinch Curl"
+  },
+  {
+    "key": "PREACHER_CURL_WITH_CABLE",
+    "category": "CURL",
+    "label": "Preacher Curl with Cable"
+  },
+  {
+    "key": "REVERSE_EZ_BAR_CURL",
+    "category": "CURL",
+    "label": "Reverse EZ-Bar Curl"
+  },
+  {
+    "key": "REVERSE_GRIP_BARBELL_BICEPS_CURL",
+    "category": "CURL",
+    "label": "Reverse-grip Barbell Biceps Curl"
+  },
+  {
+    "key": "REVERSE_GRIP_WRIST_CURL",
+    "category": "CURL",
+    "label": "Reverse-grip Wrist Curl"
+  },
+  {
+    "key": "SEATED_ALTERNATING_DUMBBELL_BICEPS_CURL",
+    "category": "CURL",
+    "label": "Seated Alternating Dumbbell Biceps Curl"
+  },
+  {
+    "key": "SEATED_DUMBBELL_BICEPS_CURL",
+    "category": "CURL",
+    "label": "Seated Dumbbell Biceps Curl"
+  },
+  {
+    "key": "SEATED_REVERSE_DUMBBELL_CURL",
+    "category": "CURL",
+    "label": "Seated Reverse Dumbbell Curl"
+  },
+  {
+    "key": "SPLIT_STANCE_OFFSET_PINKY_DUMBBELL_CURL",
+    "category": "CURL",
+    "label": "Split-stance Offset Pinky Dumbbell Curl"
+  },
+  {
+    "key": "STANDING_ALTERNATING_DUMBBELL_CURLS",
+    "category": "CURL",
+    "label": "Standing Alternating Dumbbell Curls"
+  },
+  {
+    "key": "STANDING_DUMBBELL_BICEPS_CURL",
+    "category": "CURL",
+    "label": "Standing Dumbbell Biceps Curl"
+  },
+  {
+    "key": "STANDING_EZ_BAR_BICEPS_CURL",
+    "category": "CURL",
+    "label": "Standing EZ-Bar Biceps Curl"
+  },
+  {
+    "key": "STANDING_ZOTTMAN_BICEPS_CURL",
+    "category": "CURL",
+    "label": "Standing Zottman Biceps Curl"
+  },
+  {
+    "key": "STATIC_CURL",
+    "category": "CURL",
+    "label": "Static Curl"
+  },
+  {
+    "key": "SWISS_BALL_DUMBBELL_OVERHEAD_TRICEPS_EXTENSION",
+    "category": "CURL",
+    "label": "Swiss Ball Dumbbell Overhead Triceps Extension"
+  },
+  {
+    "key": "SWISS_BALL_EZ_BAR_PREACHER_CURL",
+    "category": "CURL",
+    "label": "Swiss Ball EZ-Bar Preacher Curl"
+  },
+  {
+    "key": "TWISTING_STANDING_DUMBBELL_BICEPS_CURL",
+    "category": "CURL",
+    "label": "Twisting Standing Dumbbell Biceps Curl"
+  },
+  {
+    "key": "WIDE_GRIP_EZ_BAR_BICEPS_CURL",
+    "category": "CURL",
+    "label": "Wide-grip EZ-Bar Biceps Curl"
+  },
+  {
+    "key": "BARBELL_DEADLIFT",
+    "category": "DEADLIFT",
+    "label": "Barbell Deadlift"
+  },
+  {
+    "key": "BARBELL_STRAIGHT_LEG_DEADLIFT",
+    "category": "DEADLIFT",
+    "label": "Barbell Straight-leg Deadlift"
+  },
+  {
+    "key": "DEADLIFT",
+    "category": "DEADLIFT",
+    "label": "Deadlift"
+  },
+  {
+    "key": "DUMBBELL_DEADLIFT",
+    "category": "DEADLIFT",
+    "label": "Dumbbell Deadlift"
+  },
+  {
+    "key": "DUMBBELL_SINGLE_LEG_DEADLIFT_TO_ROW",
+    "category": "DEADLIFT",
+    "label": "Dumbbell Single-leg Deadlift to Row"
+  },
+  {
+    "key": "DUMBBELL_STRAIGHT_LEG_DEADLIFT",
+    "category": "DEADLIFT",
+    "label": "Dumbbell Straight-leg Deadlift"
+  },
+  {
+    "key": "KETTLEBELL_DEADLIFT",
+    "category": "DEADLIFT",
+    "label": "Kettlebell Deadlift"
+  },
+  {
+    "key": "KETTLEBELL_FLOOR_TO_SHELF",
+    "category": "DEADLIFT",
+    "label": "Kettlebell Floor to Shelf"
+  },
+  {
+    "key": "KETTLEBELL_SUMO_DEADLIFT",
+    "category": "DEADLIFT",
+    "label": "Kettlebell Sumo Deadlift"
+  },
+  {
+    "key": "ONE_ARM_ONE_LEG_DEADLIFT",
+    "category": "DEADLIFT",
+    "label": "One-arm One-leg Deadlift"
+  },
+  {
+    "key": "RACK_PULL",
+    "category": "DEADLIFT",
+    "label": "Rack Pull"
+  },
+  {
+    "key": "ROMANIAN_DEADLIFT",
+    "category": "DEADLIFT",
+    "label": "Romanian Deadlift"
+  },
+  {
+    "key": "ROTATIONAL_DUMBBELL_STRAIGHT_LEG_DEADLIFT",
+    "category": "DEADLIFT",
+    "label": "Rotational Dumbbell Straight-leg Deadlift"
+  },
+  {
+    "key": "SINGLE_ARM_DEADLIFT",
+    "category": "DEADLIFT",
+    "label": "Single-arm Deadlift"
+  },
+  {
+    "key": "SINGLE_LEG_BARBELL_DEADLIFT",
+    "category": "DEADLIFT",
+    "label": "Single-leg Barbell Deadlift"
+  },
+  {
+    "key": "SINGLE_LEG_BARBELL_STRAIGHT_LEG_DEADLIFT",
+    "category": "DEADLIFT",
+    "label": "Single-leg Barbell Straight-leg Deadlift"
+  },
+  {
+    "key": "SINGLE_LEG_DEADLIFT_WITH_BARBELL",
+    "category": "DEADLIFT",
+    "label": "Single-leg Deadlift with Barbell"
+  },
+  {
+    "key": "SINGLE_LEG_RDL_CIRCUIT",
+    "category": "DEADLIFT",
+    "label": "Single-leg RDL Circuit"
+  },
+  {
+    "key": "SINGLE_LEG_ROMANIAN_DEADLIFT_CIRCUIT",
+    "category": "DEADLIFT",
+    "label": "Single-leg Romanian Deadlift Circuit"
+  },
+  {
+    "key": "SINGLE_LEG_ROMANIAN_DEADLIFT_WITH_DUMBBELL",
+    "category": "DEADLIFT",
+    "label": "Single-leg Romanian Deadlift with Dumbbell"
+  },
+  {
+    "key": "STRAIGHT_LEG_DEADLIFT",
+    "category": "DEADLIFT",
+    "label": "Straight-leg Deadlift"
+  },
+  {
+    "key": "SUMO_DEADLIFT",
+    "category": "DEADLIFT",
+    "label": "Sumo Deadlift"
+  },
+  {
+    "key": "SUMO_DEADLIFT_HIGH_PULL",
+    "category": "DEADLIFT",
+    "label": "Sumo Deadlift High Pull"
+  },
+  {
+    "key": "TRAP_BAR_DEADLIFT",
+    "category": "DEADLIFT",
+    "label": "Trap-bar Deadlift"
+  },
+  {
+    "key": "WIDE_GRIP_BARBELL_DEADLIFT",
+    "category": "DEADLIFT",
+    "label": "Wide-grip Barbell Deadlift"
+  },
+  {
+    "key": "ELLIPTICAL",
+    "category": "ELLIPTICAL",
+    "label": "Elliptical"
+  },
+  {
+    "key": "FLOOR_CLIMB",
+    "category": "FLOOR_CLIMB",
+    "label": "Floor Climb"
+  },
+  {
+    "key": "CABLE_CROSSOVER",
+    "category": "FLYE",
+    "label": "Cable Crossover"
+  },
+  {
+    "key": "DECLINE_DUMBBELL_FLYE",
+    "category": "FLYE",
+    "label": "Decline Dumbbell Fly"
+  },
+  {
+    "key": "DUMBBELL_FLYE",
+    "category": "FLYE",
+    "label": "Dumbbell Fly"
+  },
+  {
+    "key": "FLYE",
+    "category": "FLYE",
+    "label": "Fly"
+  },
+  {
+    "key": "INCLINE_DUMBBELL_FLYE",
+    "category": "FLYE",
+    "label": "Incline Dumbbell Fly"
+  },
+  {
+    "key": "INCLINE_REVERSE_FLYE",
+    "category": "FLYE",
+    "label": "Incline Reverse Fly"
+  },
+  {
+    "key": "KETTLEBELL_FLYE",
+    "category": "FLYE",
+    "label": "Kettlebell Fly"
+  },
+  {
+    "key": "KNEELING_REAR_FLYE",
+    "category": "FLYE",
+    "label": "Kneeling Rear Fly"
+  },
+  {
+    "key": "SINGLE_ARM_STANDING_CABLE_REVERSE_FLYE",
+    "category": "FLYE",
+    "label": "Single-arm Standing Cable Reverse Fly"
+  },
+  {
+    "key": "SWISS_BALL_DUMBBELL_FLYE",
+    "category": "FLYE",
+    "label": "Swiss Ball Dumbbell Fly"
+  },
+  {
+    "key": "BARBELL_HIP_THRUST_ON_FLOOR",
+    "category": "HIP_RAISE",
+    "label": "Barbell Hip Thrust on Floor"
+  },
+  {
+    "key": "BARBELL_HIP_THRUST_WITH_BENCH",
+    "category": "HIP_RAISE",
+    "label": "Barbell Hip Thrust with Bench"
+  },
+  {
+    "key": "BENT_KNEE_SWISS_BALL_REVERSE_HIP_RAISE",
+    "category": "HIP_RAISE",
+    "label": "Bent-knee Swiss Ball Reverse Hip Raise"
+  },
+  {
+    "key": "BRIDGE_WITH_LEG_EXTENSION",
+    "category": "HIP_RAISE",
+    "label": "Bridge with Leg Extension"
+  },
+  {
+    "key": "CLAM_BRIDGE",
+    "category": "HIP_RAISE",
+    "label": "Clam Bridge"
+  },
+  {
+    "key": "FRONT_KICK_TABLETOP",
+    "category": "HIP_RAISE",
+    "label": "Front Kick Tabletop"
+  },
+  {
+    "key": "HIP_EXTENSION_AND_CROSS",
+    "category": "HIP_RAISE",
+    "label": "Hip Extension and Cross"
+  },
+  {
+    "key": "HIP_RAISE",
+    "category": "HIP_RAISE",
+    "label": "Hip Raise"
+  },
+  {
+    "key": "HIP_RAISE_WITH_FEET_ON_SWISS_BALL",
+    "category": "HIP_RAISE",
+    "label": "Hip Raise with Feet on Swiss Ball"
+  },
+  {
+    "key": "HIP_RAISE_WITH_HEAD_ON_BOSU_BALL",
+    "category": "HIP_RAISE",
+    "label": "Hip Raise with Head on Bosu\u00ae Balance Trainer"
+  },
+  {
+    "key": "HIP_RAISE_WITH_HEAD_ON_SWISS_BALL",
+    "category": "HIP_RAISE",
+    "label": "Hip Raise with Head on Swiss Ball"
+  },
+  {
+    "key": "HIP_RAISE_WITH_KNEE_SQUEEZE",
+    "category": "HIP_RAISE",
+    "label": "Hip Raise with Knee Squeeze"
+  },
+  {
+    "key": "INCLINE_REAR_LEG_EXTENSION",
+    "category": "HIP_RAISE",
+    "label": "Incline Rear-leg Extension"
+  },
+  {
+    "key": "KETTLEBELL_SWING",
+    "category": "HIP_RAISE",
+    "label": "Kettlebell Swing"
+  },
+  {
+    "key": "MARCHING_HIP_RAISE",
+    "category": "HIP_RAISE",
+    "label": "Marching Hip Raise"
+  },
+  {
+    "key": "MARCHING_HIP_RAISE_WITH_FEET_ON_A_SWISS_BALL",
+    "category": "HIP_RAISE",
+    "label": "Marching Hip Raise with Feet on a Swiss Ball"
+  },
+  {
+    "key": "REVERSE_HIP_RAISE",
+    "category": "HIP_RAISE",
+    "label": "Reverse Hip Raise"
+  },
+  {
+    "key": "SINGLE_LEG_HIP_RAISE",
+    "category": "HIP_RAISE",
+    "label": "Single-leg Hip Raise"
+  },
+  {
+    "key": "SINGLE_LEG_HIP_RAISE_WITH_FOOT_ON_BENCH",
+    "category": "HIP_RAISE",
+    "label": "Single-leg Hip Raise with Foot on Bench"
+  },
+  {
+    "key": "SINGLE_LEG_HIP_RAISE_WITH_FOOT_ON_BOSU_BALL",
+    "category": "HIP_RAISE",
+    "label": "Single-leg Hip Raise with Foot on Bosu\u00ae Balance Trainer"
+  },
+  {
+    "key": "SINGLE_LEG_HIP_RAISE_WITH_FOOT_ON_FOAM_ROLLER",
+    "category": "HIP_RAISE",
+    "label": "Single-leg Hip Raise with Foot on Foam Roller"
+  },
+  {
+    "key": "SINGLE_LEG_HIP_RAISE_WITH_FOOT_ON_MEDICINE_BALL",
+    "category": "HIP_RAISE",
+    "label": "Single-leg Hip Raise with Foot on Medicine Ball"
+  },
+  {
+    "key": "SINGLE_LEG_HIP_RAISE_WITH_HEAD_ON_BOSU_BALL",
+    "category": "HIP_RAISE",
+    "label": "Single-leg Hip Raise with Head on Bosu\u00ae Balance Trainer"
+  },
+  {
+    "key": "SINGLE_LEG_SWISS_BALL_HIP_RAISE_AND_LEG_CURL",
+    "category": "HIP_RAISE",
+    "label": "Single-leg Swiss Ball Hip Raise and Leg Curl"
+  },
+  {
+    "key": "WEIGHTED_BENT_KNEE_SWISS_BALL_REVERSE_HIP_RAISE",
+    "category": "HIP_RAISE",
+    "label": "Weighted Bent-knee Swiss Ball Reverse Hip Raise"
+  },
+  {
+    "key": "WEIGHTED_BRIDGE_WITH_LEG_EXTENSION",
+    "category": "HIP_RAISE",
+    "label": "Weighted Bridge with Leg Extension"
+  },
+  {
+    "key": "WEIGHTED_CLAM_BRIDGE",
+    "category": "HIP_RAISE",
+    "label": "Weighted Clam Bridge"
+  },
+  {
+    "key": "WEIGHTED_FRONT_KICK_TABLETOP",
+    "category": "HIP_RAISE",
+    "label": "Weighted Front Kick Tabletop"
+  },
+  {
+    "key": "WEIGHTED_HIP_EXTENSION_AND_CROSS",
+    "category": "HIP_RAISE",
+    "label": "Weighted Hip Extension and Cross"
+  },
+  {
+    "key": "WEIGHTED_HIP_RAISE",
+    "category": "HIP_RAISE",
+    "label": "Weighted Hip Raise"
+  },
+  {
+    "key": "WEIGHTED_HIP_RAISE_WITH_FEET_ON_SWISS_BALL",
+    "category": "HIP_RAISE",
+    "label": "Weighted Hip Raise with Feet on Swiss Ball"
+  },
+  {
+    "key": "WEIGHTED_HIP_RAISE_WITH_HEAD_ON_BOSU_BALL",
+    "category": "HIP_RAISE",
+    "label": "Weighted Hip Raise with Head on Bosu\u00ae Balance Trainer"
+  },
+  {
+    "key": "WEIGHTED_HIP_RAISE_WITH_HEAD_ON_SWISS_BALL",
+    "category": "HIP_RAISE",
+    "label": "Weighted Hip Raise with Head on Swiss Ball"
+  },
+  {
+    "key": "WEIGHTED_HIP_RAISE_WITH_KNEE_SQUEEZE",
+    "category": "HIP_RAISE",
+    "label": "Weighted Hip Raise with Knee Squeeze"
+  },
+  {
+    "key": "WEIGHTED_INCLINE_REAR_LEG_EXTENSION",
+    "category": "HIP_RAISE",
+    "label": "Weighted Incline Rear-leg Extension"
+  },
+  {
+    "key": "WEIGHTED_MARCHING_HIP_RAISE",
+    "category": "HIP_RAISE",
+    "label": "Weighted Marching Hip Raise"
+  },
+  {
+    "key": "WEIGHTED_MARCHING_HIP_RAISE_WITH_FEET_ON_A_SWISS_BALL",
+    "category": "HIP_RAISE",
+    "label": "Weighted Marching Hip Raise with Feet on a Swiss Ball"
+  },
+  {
+    "key": "WEIGHTED_REVERSE_HIP_RAISE",
+    "category": "HIP_RAISE",
+    "label": "Weighted Reverse Hip Raise"
+  },
+  {
+    "key": "WEIGHTED_SINGLE_LEG_HIP_RAISE",
+    "category": "HIP_RAISE",
+    "label": "Weighted Single-leg Hip Raise"
+  },
+  {
+    "key": "WEIGHTED_SINGLE_LEG_HIP_RAISE_WITH_FOOT_ON_BENCH",
+    "category": "HIP_RAISE",
+    "label": "Weighted Single-leg Hip Raise with Foot on Bench"
+  },
+  {
+    "key": "WEIGHTED_SINGLE_LEG_HIP_RAISE_WITH_FOOT_ON_BOSU_BALL",
+    "category": "HIP_RAISE",
+    "label": "Weighted Single-leg Hip Raise with Foot on Bosu\u00ae Balance Trainer"
+  },
+  {
+    "key": "WEIGHTED_SINGLE_LEG_HIP_RAISE_WITH_FOOT_ON_FOAM_ROLLER",
+    "category": "HIP_RAISE",
+    "label": "Weighted Single-leg Hip Raise with Foot on Foam Roller"
+  },
+  {
+    "key": "WEIGHTED_SINGLE_LEG_HIP_RAISE_WITH_FOOT_ON_MEDICINE_BALL",
+    "category": "HIP_RAISE",
+    "label": "Weighted Single-leg Hip Raise with Foot on Medicine Ball"
+  },
+  {
+    "key": "WEIGHTED_SINGLE_LEG_HIP_RAISE_WITH_HEAD_ON_BOSU_BALL",
+    "category": "HIP_RAISE",
+    "label": "Weighted Single-leg Hip Raise with Head on Bosu\u00ae Balance Trainer"
+  },
+  {
+    "key": "BAND_SIDE_LYING_LEG_RAISE",
+    "category": "HIP_STABILITY",
+    "label": "Band Side-lying Leg Raise"
+  },
+  {
+    "key": "DEAD_BUG",
+    "category": "HIP_STABILITY",
+    "label": "Dead Bug"
+  },
+  {
+    "key": "EXTERNAL_HIP_RAISE",
+    "category": "HIP_STABILITY",
+    "label": "External Hip Raise"
+  },
+  {
+    "key": "FIRE_HYDRANT_KICKS",
+    "category": "HIP_STABILITY",
+    "label": "Fire Hydrant Kicks"
+  },
+  {
+    "key": "HIP_CIRCLES",
+    "category": "HIP_STABILITY",
+    "label": "Hip Circles"
+  },
+  {
+    "key": "HIP_STABILITY",
+    "category": "HIP_STABILITY",
+    "label": "Hip Stability"
+  },
+  {
+    "key": "INNER_THIGH_LIFT",
+    "category": "HIP_STABILITY",
+    "label": "Inner-thigh Lift"
+  },
+  {
+    "key": "LATERAL_WALKS_WITH_BAND_AT_ANKLES",
+    "category": "HIP_STABILITY",
+    "label": "Lateral Walks with Band at Ankles"
+  },
+  {
+    "key": "LYING_ABDUCTION_STRETCH",
+    "category": "HIP_STABILITY",
+    "label": "Lying Abduction Stretch"
+  },
+  {
+    "key": "PRETZEL_SIDE_KICK",
+    "category": "HIP_STABILITY",
+    "label": "Pretzel Side Kick"
+  },
+  {
+    "key": "PRONE_HIP_INTERNAL_ROTATION",
+    "category": "HIP_STABILITY",
+    "label": "Prone Hip Internal Rotation"
+  },
+  {
+    "key": "QUADRUPED",
+    "category": "HIP_STABILITY",
+    "label": "Quadruped"
+  },
+  {
+    "key": "QUADRUPED_HIP_EXTENSION",
+    "category": "HIP_STABILITY",
+    "label": "Quadruped Hip Extension"
+  },
+  {
+    "key": "QUADRUPED_WITH_LEG_LIFT",
+    "category": "HIP_STABILITY",
+    "label": "Quadruped with Leg Lift"
+  },
+  {
+    "key": "SIDE_LYING_LEG_RAISE",
+    "category": "HIP_STABILITY",
+    "label": "Side-lying Leg Raise"
+  },
+  {
+    "key": "SLIDING_HIP_ADDUCTION",
+    "category": "HIP_STABILITY",
+    "label": "Sliding Hip Adduction"
+  },
+  {
+    "key": "STANDING_ADDUCTION",
+    "category": "HIP_STABILITY",
+    "label": "Standing Adduction"
+  },
+  {
+    "key": "STANDING_CABLE_HIP_ABDUCTION",
+    "category": "HIP_STABILITY",
+    "label": "Standing Cable Hip Abduction"
+  },
+  {
+    "key": "STANDING_HIP_ABDUCTION",
+    "category": "HIP_STABILITY",
+    "label": "Standing Hip Abduction"
+  },
+  {
+    "key": "STANDING_REAR_LEG_RAISE",
+    "category": "HIP_STABILITY",
+    "label": "Standing Rear-leg Raise"
+  },
+  {
+    "key": "SUPINE_HIP_INTERNAL_ROTATION",
+    "category": "HIP_STABILITY",
+    "label": "Supine Hip Internal Rotation"
+  },
+  {
+    "key": "WEIGHTED_DEAD_BUG",
+    "category": "HIP_STABILITY",
+    "label": "Weighted Dead Bug"
+  },
+  {
+    "key": "WEIGHTED_EXTERNAL_HIP_RAISE",
+    "category": "HIP_STABILITY",
+    "label": "Weighted External Hip Raise"
+  },
+  {
+    "key": "WEIGHTED_FIRE_HYDRANT_KICKS",
+    "category": "HIP_STABILITY",
+    "label": "Weighted Fire Hydrant Kicks"
+  },
+  {
+    "key": "WEIGHTED_HIP_CIRCLES",
+    "category": "HIP_STABILITY",
+    "label": "Weighted Hip Circles"
+  },
+  {
+    "key": "WEIGHTED_INNER_THIGH_LIFT",
+    "category": "HIP_STABILITY",
+    "label": "Weighted Inner-thigh Lift"
+  },
+  {
+    "key": "WEIGHTED_PRETZEL_SIDE_KICK",
+    "category": "HIP_STABILITY",
+    "label": "Weighted Pretzel Side Kick"
+  },
+  {
+    "key": "WEIGHTED_PRONE_HIP_INTERNAL_ROTATION",
+    "category": "HIP_STABILITY",
+    "label": "Weighted Prone Hip Internal Rotation"
+  },
+  {
+    "key": "WEIGHTED_QUADRUPED_HIP_EXTENSION",
+    "category": "HIP_STABILITY",
+    "label": "Weighted Quadruped Hip Extension"
+  },
+  {
+    "key": "WEIGHTED_QUADRUPED_WITH_LEG_LIFT",
+    "category": "HIP_STABILITY",
+    "label": "Weighted Quadruped with Leg Lift"
+  },
+  {
+    "key": "WEIGHTED_SIDE_LYING_LEG_RAISE",
+    "category": "HIP_STABILITY",
+    "label": "Weighted Side-lying Leg Raise"
+  },
+  {
+    "key": "WEIGHTED_SLIDING_HIP_ADDUCTION",
+    "category": "HIP_STABILITY",
+    "label": "Weighted Sliding Hip Adduction"
+  },
+  {
+    "key": "WEIGHTED_STANDING_ADDUCTION",
+    "category": "HIP_STABILITY",
+    "label": "Weighted Standing Adduction"
+  },
+  {
+    "key": "WEIGHTED_STANDING_HIP_ABDUCTION",
+    "category": "HIP_STABILITY",
+    "label": "Weighted Standing Hip Abduction"
+  },
+  {
+    "key": "WEIGHTED_STANDING_REAR_LEG_RAISE",
+    "category": "HIP_STABILITY",
+    "label": "Weighted Standing Rear-leg Raise"
+  },
+  {
+    "key": "WEIGHTED_SUPINE_HIP_INTERNAL_ROTATION",
+    "category": "HIP_STABILITY",
+    "label": "Weighted Supine Hip Internal Rotation"
+  },
+  {
+    "key": "HIP_SWING",
+    "category": "HIP_SWING",
+    "label": "Hip Swing"
+  },
+  {
+    "key": "ONE_ARM_SWING",
+    "category": "HIP_SWING",
+    "label": "One-arm Swing"
+  },
+  {
+    "key": "SINGLE_ARM_DUMBBELL_SWING",
+    "category": "HIP_SWING",
+    "label": "Single-arm Dumbbell Swing"
+  },
+  {
+    "key": "SINGLE_ARM_KETTLEBELL_SWING",
+    "category": "HIP_SWING",
+    "label": "Single-arm Kettlebell Swing"
+  },
+  {
+    "key": "STEP_OUT_SWING",
+    "category": "HIP_SWING",
+    "label": "Step-out Swing"
+  },
+  {
+    "key": "BACK_EXTENSION_WITH_OPPOSITE_ARM_AND_LEG_REACH",
+    "category": "HYPEREXTENSION",
+    "label": "Back Extension with Opposite Arm and Leg Reach"
+  },
+  {
+    "key": "BASE_ROTATIONS",
+    "category": "HYPEREXTENSION",
+    "label": "Base Rotations"
+  },
+  {
+    "key": "BENT_KNEE_REVERSE_HYPEREXTENSION",
+    "category": "HYPEREXTENSION",
+    "label": "Bent-knee Reverse Hyperextension"
+  },
+  {
+    "key": "HOLLOW_HOLD_AND_ROLL",
+    "category": "HYPEREXTENSION",
+    "label": "Hollow, Hold, and Roll"
+  },
+  {
+    "key": "HYPEREXTENSION",
+    "category": "HYPEREXTENSION",
+    "label": "Hyperextension"
+  },
+  {
+    "key": "KICKS",
+    "category": "HYPEREXTENSION",
+    "label": "Kicks"
+  },
+  {
+    "key": "KNEELING_SUPERMAN",
+    "category": "HYPEREXTENSION",
+    "label": "Kneeling Superman"
+  },
+  {
+    "key": "KNEE_RAISES",
+    "category": "HYPEREXTENSION",
+    "label": "Knee Raises"
+  },
+  {
+    "key": "LAT_PULL_DOWN_WITH_ROW",
+    "category": "HYPEREXTENSION",
+    "label": "Lat Pull-down with Row"
+  },
+  {
+    "key": "MEDICINE_BALL_DEADLIFT_TO_REACH",
+    "category": "HYPEREXTENSION",
+    "label": "Medicine Ball Deadlift-to-Reach"
+  },
+  {
+    "key": "ONE_ARM_ONE_LEG_ROW",
+    "category": "HYPEREXTENSION",
+    "label": "One-arm One-leg Row"
+  },
+  {
+    "key": "ONE_ARM_ROW_WITH_BAND",
+    "category": "HYPEREXTENSION",
+    "label": "One-arm Row with Band"
+  },
+  {
+    "key": "OVERHEAD_LUNGE_WITH_MEDICINE_BALL",
+    "category": "HYPEREXTENSION",
+    "label": "Overhead Lunge with Medicine Ball"
+  },
+  {
+    "key": "PLANK_KNEE_TUCKS",
+    "category": "HYPEREXTENSION",
+    "label": "Plank Knee Tucks"
+  },
+  {
+    "key": "SIDE_STEP",
+    "category": "HYPEREXTENSION",
+    "label": "Side Step"
+  },
+  {
+    "key": "SINGLE_LEG_BACK_EXTENSION",
+    "category": "HYPEREXTENSION",
+    "label": "Single-leg Back Extension"
+  },
+  {
+    "key": "SPINE_EXTENSION",
+    "category": "HYPEREXTENSION",
+    "label": "Spine Extension"
+  },
+  {
+    "key": "STATIC_BACK_EXTENSION",
+    "category": "HYPEREXTENSION",
+    "label": "Static Back Extension"
+  },
+  {
+    "key": "SUPERMAN_FROM_FLOOR",
+    "category": "HYPEREXTENSION",
+    "label": "Superman from Floor"
+  },
+  {
+    "key": "SUPERMAN_ON_SWISS_BALL",
+    "category": "HYPEREXTENSION",
+    "label": "Superman on Swiss Ball"
+  },
+  {
+    "key": "SWISS_BALL_BACK_EXTENSION",
+    "category": "HYPEREXTENSION",
+    "label": "Swiss Ball Back Extension"
+  },
+  {
+    "key": "SWISS_BALL_HYPEREXTENSION",
+    "category": "HYPEREXTENSION",
+    "label": "Swiss Ball Hyperextension"
+  },
+  {
+    "key": "SWISS_BALL_OPPOSITE_ARM_AND_LEG_LIFT",
+    "category": "HYPEREXTENSION",
+    "label": "Swiss Ball Opposite Arm and Leg Lift"
+  },
+  {
+    "key": "WEIGHTED_BACK_EXTENSION_WITH_OPPOSITE_ARM_AND_LEG_REACH",
+    "category": "HYPEREXTENSION",
+    "label": "Weighted Back Extension with Opposite Arm and Leg Reach"
+  },
+  {
+    "key": "WEIGHTED_BASE_ROTATIONS",
+    "category": "HYPEREXTENSION",
+    "label": "Weighted Base Rotations"
+  },
+  {
+    "key": "WEIGHTED_BENT_KNEE_REVERSE_HYPEREXTENSION",
+    "category": "HYPEREXTENSION",
+    "label": "Weighted Bent-knee Reverse Hyperextension"
+  },
+  {
+    "key": "WEIGHTED_HOLLOW_HOLD_AND_ROLL",
+    "category": "HYPEREXTENSION",
+    "label": "Weighted Hollow, Hold, and Roll"
+  },
+  {
+    "key": "WEIGHTED_KICKS",
+    "category": "HYPEREXTENSION",
+    "label": "Weighted Kicks"
+  },
+  {
+    "key": "WEIGHTED_KNEELING_SUPERMAN",
+    "category": "HYPEREXTENSION",
+    "label": "Weighted Kneeling Superman"
+  },
+  {
+    "key": "WEIGHTED_KNEE_RAISES",
+    "category": "HYPEREXTENSION",
+    "label": "Weighted Knee Raises"
+  },
+  {
+    "key": "WEIGHTED_PLANK_KNEE_TUCKS",
+    "category": "HYPEREXTENSION",
+    "label": "Weighted Plank Knee Tucks"
+  },
+  {
+    "key": "WEIGHTED_SIDE_STEP",
+    "category": "HYPEREXTENSION",
+    "label": "Weighted Side Step"
+  },
+  {
+    "key": "WEIGHTED_SINGLE_LEG_BACK_EXTENSION",
+    "category": "HYPEREXTENSION",
+    "label": "Weighted Single-leg Back Extension"
+  },
+  {
+    "key": "WEIGHTED_SPINE_EXTENSION",
+    "category": "HYPEREXTENSION",
+    "label": "Weighted Spine Extension"
+  },
+  {
+    "key": "WEIGHTED_STATIC_BACK_EXTENSION",
+    "category": "HYPEREXTENSION",
+    "label": "Weighted Static Back Extension"
+  },
+  {
+    "key": "WEIGHTED_SUPERMAN_FROM_FLOOR",
+    "category": "HYPEREXTENSION",
+    "label": "Weighted Superman from Floor"
+  },
+  {
+    "key": "WEIGHTED_SWISS_BALL_BACK_EXTENSION",
+    "category": "HYPEREXTENSION",
+    "label": "Weighted Swiss Ball Back Extension"
+  },
+  {
+    "key": "WEIGHTED_SWISS_BALL_HYPEREXTENSION",
+    "category": "HYPEREXTENSION",
+    "label": "Weighted Swiss Ball Hyperextension"
+  },
+  {
+    "key": "WEIGHTED_SWISS_BALL_OPPOSITE_ARM_AND_LEG_LIFT",
+    "category": "HYPEREXTENSION",
+    "label": "Weighted Swiss Ball Opposite Arm and Leg Lift"
+  },
+  {
+    "key": "AIR_BIKE",
+    "category": "INDOOR_BIKE",
+    "label": "Air Bike"
+  },
+  {
+    "key": "ASSAULT_BIKE",
+    "category": "INDOOR_BIKE",
+    "label": "Assault Bike"
+  },
+  {
+    "key": "INDOOR_BIKE",
+    "category": "INDOOR_BIKE",
+    "label": "Indoor Bike"
+  },
+  {
+    "key": "STATIONARY_BIKE",
+    "category": "INDOOR_BIKE",
+    "label": "Stationary Bike"
+  },
+  {
+    "key": "AGILITY",
+    "category": "LADDER",
+    "label": "Agility Ladder"
+  },
+  {
+    "key": "LADDER",
+    "category": "LADDER",
+    "label": "Ladder"
+  },
+  {
+    "key": "SPEED",
+    "category": "LADDER",
+    "label": "Speed Ladder"
+  },
+  {
+    "key": "ALTERNATING_LATERAL_RAISE_WITH_STATIC_HOLD",
+    "category": "LATERAL_RAISE",
+    "label": "Alternating Lateral Raise with Static Hold"
+  },
+  {
+    "key": "BAR_MUSCLE_UP",
+    "category": "LATERAL_RAISE",
+    "label": "Bar Muscle-up"
+  },
+  {
+    "key": "BENT_OVER_LATERAL_RAISE",
+    "category": "LATERAL_RAISE",
+    "label": "Bent-over Lateral Raise"
+  },
+  {
+    "key": "CABLE_DIAGONAL_RAISE",
+    "category": "LATERAL_RAISE",
+    "label": "Cable Diagonal Raise"
+  },
+  {
+    "key": "CABLE_FRONT_RAISE",
+    "category": "LATERAL_RAISE",
+    "label": "Cable Front Raise"
+  },
+  {
+    "key": "CALORIE_ROW",
+    "category": "LATERAL_RAISE",
+    "label": "Calorie Row"
+  },
+  {
+    "key": "COMBO_SHOULDER_RAISE",
+    "category": "LATERAL_RAISE",
+    "label": "Combo Shoulder Raise"
+  },
+  {
+    "key": "DUMBBELL_DIAGONAL_RAISE",
+    "category": "LATERAL_RAISE",
+    "label": "Dumbbell Diagonal Raise"
+  },
+  {
+    "key": "DUMBBELL_LATERAL_RAISE",
+    "category": "LATERAL_RAISE",
+    "label": "Dumbbell Lateral Raise"
+  },
+  {
+    "key": "DUMBBELL_V_RAISE",
+    "category": "LATERAL_RAISE",
+    "label": "Dumbbell V Raise"
+  },
+  {
+    "key": "FRONT_RAISE",
+    "category": "LATERAL_RAISE",
+    "label": "Front Raise"
+  },
+  {
+    "key": "LATERAL_RAISE",
+    "category": "LATERAL_RAISE",
+    "label": "Lateral Raise"
+  },
+  {
+    "key": "LEANING_DUMBBELL_LATERAL_RAISE",
+    "category": "LATERAL_RAISE",
+    "label": "Leaning Dumbbell Lateral Raise"
+  },
+  {
+    "key": "LYING_DUMBBELL_RAISE",
+    "category": "LATERAL_RAISE",
+    "label": "Lying Dumbbell Raise"
+  },
+  {
+    "key": "MUSCLE_UP",
+    "category": "LATERAL_RAISE",
+    "label": "Muscle-up (progression)"
+  },
+  {
+    "key": "ONE_ARM_CABLE_LATERAL_RAISE",
+    "category": "LATERAL_RAISE",
+    "label": "One-arm Cable Lateral Raise"
+  },
+  {
+    "key": "OVERHAND_GRIP_REAR_LATERAL_RAISE",
+    "category": "LATERAL_RAISE",
+    "label": "Overhand-grip Rear Lateral Raise"
+  },
+  {
+    "key": "PLATE_RAISES",
+    "category": "LATERAL_RAISE",
+    "label": "Plate Raises"
+  },
+  {
+    "key": "RING_DIP",
+    "category": "LATERAL_RAISE",
+    "label": "Ring Dip"
+  },
+  {
+    "key": "RING_DIP_KIPPING",
+    "category": "LATERAL_RAISE",
+    "label": "Kipping Ring Dip"
+  },
+  {
+    "key": "RING_MUSCLE_UP",
+    "category": "LATERAL_RAISE",
+    "label": "Ring Muscle-up"
+  },
+  {
+    "key": "ROPE_CLIMB",
+    "category": "LATERAL_RAISE",
+    "label": "Rope Climb"
+  },
+  {
+    "key": "SCAPTION",
+    "category": "LATERAL_RAISE",
+    "label": "Scaption"
+  },
+  {
+    "key": "SEATED_LATERAL_RAISE",
+    "category": "LATERAL_RAISE",
+    "label": "Seated Lateral Raise"
+  },
+  {
+    "key": "SEATED_REAR_LATERAL_RAISE",
+    "category": "LATERAL_RAISE",
+    "label": "Seated Rear Lateral Raise"
+  },
+  {
+    "key": "SIDE_LYING_LATERAL_RAISE",
+    "category": "LATERAL_RAISE",
+    "label": "Side-lying Lateral Raise"
+  },
+  {
+    "key": "STANDING_LIFT",
+    "category": "LATERAL_RAISE",
+    "label": "Standing Lift"
+  },
+  {
+    "key": "SUSPENDED_ROW",
+    "category": "LATERAL_RAISE",
+    "label": "Suspended Row"
+  },
+  {
+    "key": "UNDERHAND_GRIP_REAR_LATERAL_RAISE",
+    "category": "LATERAL_RAISE",
+    "label": "Underhand-grip Rear Lateral Raise"
+  },
+  {
+    "key": "WALL_SLIDE",
+    "category": "LATERAL_RAISE",
+    "label": "Wall Slide"
+  },
+  {
+    "key": "WALL_WALK",
+    "category": "LATERAL_RAISE",
+    "label": "Wall Walk"
+  },
+  {
+    "key": "WEIGHTED_RING_DIP",
+    "category": "LATERAL_RAISE",
+    "label": "Weighted Ring Dip"
+  },
+  {
+    "key": "WEIGHTED_RING_MUSCLE_UP",
+    "category": "LATERAL_RAISE",
+    "label": "Weighted Ring Muscle-up"
+  },
+  {
+    "key": "WEIGHTED_ROPE_CLIMB",
+    "category": "LATERAL_RAISE",
+    "label": "Weighted Rope Climb"
+  },
+  {
+    "key": "WEIGHTED_WALL_SLIDE",
+    "category": "LATERAL_RAISE",
+    "label": "Weighted Wall Slide"
+  },
+  {
+    "key": "_45_DEGREE_CABLE_EXTERNAL_ROTATION",
+    "category": "LATERAL_RAISE",
+    "label": "45-degree Cable External Rotation"
+  },
+  {
+    "key": "BAND_GOOD_MORNING",
+    "category": "LEG_CURL",
+    "label": "Band Good Morning"
+  },
+  {
+    "key": "BAR_GOOD_MORNING",
+    "category": "LEG_CURL",
+    "label": "Bar Good Morning"
+  },
+  {
+    "key": "GOOD_MORNING",
+    "category": "LEG_CURL",
+    "label": "Good Morning"
+  },
+  {
+    "key": "LEG_CURL",
+    "category": "LEG_CURL",
+    "label": "Leg Curl"
+  },
+  {
+    "key": "SEATED_BARBELL_GOOD_MORNING",
+    "category": "LEG_CURL",
+    "label": "Seated Barbell Good Morning"
+  },
+  {
+    "key": "SINGLE_LEG_BARBELL_GOOD_MORNING",
+    "category": "LEG_CURL",
+    "label": "Single-leg Barbell Good Morning"
+  },
+  {
+    "key": "SINGLE_LEG_SLIDING_LEG_CURL",
+    "category": "LEG_CURL",
+    "label": "Single-leg Sliding Leg Curl"
+  },
+  {
+    "key": "SLIDING_LEG_CURL",
+    "category": "LEG_CURL",
+    "label": "Sliding Leg Curl"
+  },
+  {
+    "key": "SPLIT_BARBELL_GOOD_MORNING",
+    "category": "LEG_CURL",
+    "label": "Split Barbell Good Morning"
+  },
+  {
+    "key": "SPLIT_STANCE_EXTENSION",
+    "category": "LEG_CURL",
+    "label": "Split-stance Extension"
+  },
+  {
+    "key": "STAGGERED_STANCE_GOOD_MORNING",
+    "category": "LEG_CURL",
+    "label": "Staggered-stance Good Morning"
+  },
+  {
+    "key": "SWISS_BALL_HIP_RAISE_AND_LEG_CURL",
+    "category": "LEG_CURL",
+    "label": "Swiss Ball Hip Raise and Leg Curl"
+  },
+  {
+    "key": "WEIGHTED_LEG_CURL",
+    "category": "LEG_CURL",
+    "label": "Weighted Leg Curl"
+  },
+  {
+    "key": "ZERCHER_GOOD_MORNING",
+    "category": "LEG_CURL",
+    "label": "Zercher Good Morning"
+  },
+  {
+    "key": "HANGING_KNEE_RAISE",
+    "category": "LEG_RAISE",
+    "label": "Hanging Knee Raise"
+  },
+  {
+    "key": "HANGING_LEG_RAISE",
+    "category": "LEG_RAISE",
+    "label": "Hanging Leg Raise"
+  },
+  {
+    "key": "HANGING_SINGLE_LEG_RAISE",
+    "category": "LEG_RAISE",
+    "label": "Hanging Single-leg Raise"
+  },
+  {
+    "key": "KETTLEBELL_LEG_RAISES",
+    "category": "LEG_RAISE",
+    "label": "Kettlebell Leg Raises"
+  },
+  {
+    "key": "LATERAL_STEPOVER",
+    "category": "LEG_RAISE",
+    "label": "Lateral Step-over"
+  },
+  {
+    "key": "LEG_LOWERING_DRILL",
+    "category": "LEG_RAISE",
+    "label": "Leg Lowering Drill"
+  },
+  {
+    "key": "LEG_RAISE",
+    "category": "LEG_RAISE",
+    "label": "Leg Raise"
+  },
+  {
+    "key": "LYING_STRAIGHT_LEG_RAISE",
+    "category": "LEG_RAISE",
+    "label": "Lying Straight-leg Raise"
+  },
+  {
+    "key": "MEDICINE_BALL_LEG_DROPS",
+    "category": "LEG_RAISE",
+    "label": "Medicine Ball Leg Drops"
+  },
+  {
+    "key": "QUADRUPED_LEG_RAISE",
+    "category": "LEG_RAISE",
+    "label": "Quadruped Leg Raise"
+  },
+  {
+    "key": "REVERSE_LEG_RAISE",
+    "category": "LEG_RAISE",
+    "label": "Reverse Leg Raise"
+  },
+  {
+    "key": "REVERSE_LEG_RAISE_ON_SWISS_BALL",
+    "category": "LEG_RAISE",
+    "label": "Reverse Leg Raise on Swiss Ball"
+  },
+  {
+    "key": "SINGLE_LEG_LOWERING_DRILL",
+    "category": "LEG_RAISE",
+    "label": "Single-leg Lowering Drill"
+  },
+  {
+    "key": "WEIGHTED_HANGING_KNEE_RAISE",
+    "category": "LEG_RAISE",
+    "label": "Weighted Hanging Knee Raise"
+  },
+  {
+    "key": "WEIGHTED_HANGING_LEG_RAISE",
+    "category": "LEG_RAISE",
+    "label": "Weighted Hanging Leg Raise"
+  },
+  {
+    "key": "WEIGHTED_HANGING_SINGLE_LEG_RAISE",
+    "category": "LEG_RAISE",
+    "label": "Weighted Hanging Single-leg Raise"
+  },
+  {
+    "key": "WEIGHTED_LATERAL_STEPOVER",
+    "category": "LEG_RAISE",
+    "label": "Weighted Lateral Step-over"
+  },
+  {
+    "key": "WEIGHTED_LEG_LOWERING_DRILL",
+    "category": "LEG_RAISE",
+    "label": "Weighted Leg Lowering Drill"
+  },
+  {
+    "key": "WEIGHTED_LYING_STRAIGHT_LEG_RAISE",
+    "category": "LEG_RAISE",
+    "label": "Weighted Lying Straight-leg Raise"
+  },
+  {
+    "key": "WEIGHTED_QUADRUPED_LEG_RAISE",
+    "category": "LEG_RAISE",
+    "label": "Weighted Quadruped Leg Raise"
+  },
+  {
+    "key": "WEIGHTED_REVERSE_LEG_RAISE",
+    "category": "LEG_RAISE",
+    "label": "Weighted Reverse Leg Raise"
+  },
+  {
+    "key": "WEIGHTED_REVERSE_LEG_RAISE_ON_SWISS_BALL",
+    "category": "LEG_RAISE",
+    "label": "Weighted Reverse Leg Raise on Swiss Ball"
+  },
+  {
+    "key": "WEIGHTED_SINGLE_LEG_LOWERING_DRILL",
+    "category": "LEG_RAISE",
+    "label": "Weighted Single-leg Lowering Drill"
+  },
+  {
+    "key": "ALTERNATING_BARBELL_FORWARD_LUNGE",
+    "category": "LUNGE",
+    "label": "Alternating Barbell Forward Lunge"
+  },
+  {
+    "key": "ALTERNATING_DUMBBELL_LUNGE",
+    "category": "LUNGE",
+    "label": "Alternating Dumbbell Lunge"
+  },
+  {
+    "key": "ALTERNATING_DUMBBELL_LUNGE_WITH_REACH",
+    "category": "LUNGE",
+    "label": "Alternating Dumbbell Lunge with Reach"
+  },
+  {
+    "key": "BACK_FOOT_ELEVATED_DUMBBELL_SPLIT_SQUAT",
+    "category": "LUNGE",
+    "label": "Back-foot Elevated Dumbbell Split Squat"
+  },
+  {
+    "key": "BARBELL_BOX_LUNGE",
+    "category": "LUNGE",
+    "label": "Barbell Box Lunge"
+  },
+  {
+    "key": "BARBELL_BULGARIAN_SPLIT_SQUAT",
+    "category": "LUNGE",
+    "label": "Barbell Bulgarian Split Squat"
+  },
+  {
+    "key": "BARBELL_CROSSOVER_LUNGE",
+    "category": "LUNGE",
+    "label": "Barbell Crossover Lunge"
+  },
+  {
+    "key": "BARBELL_FRONT_SPLIT_SQUAT",
+    "category": "LUNGE",
+    "label": "Barbell Front Split Squat"
+  },
+  {
+    "key": "BARBELL_LUNGE",
+    "category": "LUNGE",
+    "label": "Barbell Lunge"
+  },
+  {
+    "key": "BARBELL_REVERSE_LUNGE",
+    "category": "LUNGE",
+    "label": "Barbell Reverse Lunge"
+  },
+  {
+    "key": "BARBELL_SIDE_LUNGE",
+    "category": "LUNGE",
+    "label": "Barbell Side Lunge"
+  },
+  {
+    "key": "BARBELL_SPLIT_SQUAT",
+    "category": "LUNGE",
+    "label": "Barbell Split Squat"
+  },
+  {
+    "key": "CORE_CONTROL_REAR_LUNGE",
+    "category": "LUNGE",
+    "label": "Core Control Rear Lunge"
+  },
+  {
+    "key": "CURTSY_LUNGE",
+    "category": "LUNGE",
+    "label": "Curtsy Lunge"
+  },
+  {
+    "key": "DIAGONAL_LUNGE",
+    "category": "LUNGE",
+    "label": "Diagonal Lunge"
+  },
+  {
+    "key": "DROP_LUNGE",
+    "category": "LUNGE",
+    "label": "Drop Lunge"
+  },
+  {
+    "key": "DUMBBELL_BOX_LUNGE",
+    "category": "LUNGE",
+    "label": "Dumbbell Box Lunge"
+  },
+  {
+    "key": "DUMBBELL_BULGARIAN_SPLIT_SQUAT",
+    "category": "LUNGE",
+    "label": "Dumbbell Bulgarian Split Squat"
+  },
+  {
+    "key": "DUMBBELL_CROSSOVER_LUNGE",
+    "category": "LUNGE",
+    "label": "Dumbbell Crossover Lunge"
+  },
+  {
+    "key": "DUMBBELL_DIAGONAL_LUNGE",
+    "category": "LUNGE",
+    "label": "Dumbbell Diagonal Lunge"
+  },
+  {
+    "key": "DUMBBELL_LUNGE",
+    "category": "LUNGE",
+    "label": "Dumbbell Lunge"
+  },
+  {
+    "key": "DUMBBELL_LUNGE_AND_ROTATION",
+    "category": "LUNGE",
+    "label": "Dumbbell Lunge and Rotation"
+  },
+  {
+    "key": "DUMBBELL_OVERHEAD_BULGARIAN_SPLIT_SQUAT",
+    "category": "LUNGE",
+    "label": "Dumbbell Overhead Bulgarian Split Squat"
+  },
+  {
+    "key": "DUMBBELL_OVERHEAD_WALKING_LUNGE",
+    "category": "LUNGE",
+    "label": "Dumbbell Overhead Walking Lunge"
+  },
+  {
+    "key": "DUMBBELL_REVERSE_LUNGE",
+    "category": "LUNGE",
+    "label": "Dumbbell Reverse Lunge"
+  },
+  {
+    "key": "DUMBBELL_REVERSE_LUNGE_TO_HIGH_KNEE_AND_PRESS",
+    "category": "LUNGE",
+    "label": "Dumbbell Reverse Lunge to High Knee and Press"
+  },
+  {
+    "key": "DUMBBELL_SIDE_LUNGE",
+    "category": "LUNGE",
+    "label": "Dumbbell Side Lunge"
+  },
+  {
+    "key": "ELEVATED_FRONT_FOOT_BARBELL_SPLIT_SQUAT",
+    "category": "LUNGE",
+    "label": "Elevated Front-foot Barbell Split Squat"
+  },
+  {
+    "key": "FRONT_FOOT_ELEVATED_DUMBBELL_SPLIT_SQUAT",
+    "category": "LUNGE",
+    "label": "Elevated Front-foot Dumbbell Split Squat"
+  },
+  {
+    "key": "GUNSLINGER_LUNGE",
+    "category": "LUNGE",
+    "label": "Gunslinger Lunge"
+  },
+  {
+    "key": "LAWNMOWER_LUNGE",
+    "category": "LUNGE",
+    "label": "Lawnmower Lunge"
+  },
+  {
+    "key": "LOW_LUNGE_WITH_ISOMETRIC_ADDUCTION",
+    "category": "LUNGE",
+    "label": "Low Lunge with Isometric Adduction"
+  },
+  {
+    "key": "LOW_SIDE_TO_SIDE_LUNGE",
+    "category": "LUNGE",
+    "label": "Low Side-to-Side Lunge"
+  },
+  {
+    "key": "LUNGE",
+    "category": "LUNGE",
+    "label": "Lunge"
+  },
+  {
+    "key": "LUNGE_MATRIX",
+    "category": "LUNGE",
+    "label": "Lunge Matrix"
+  },
+  {
+    "key": "LUNGE_WITH_ARM_REACH",
+    "category": "LUNGE",
+    "label": "Lunge with Arm Reach"
+  },
+  {
+    "key": "LUNGE_WITH_DIAGONAL_REACH",
+    "category": "LUNGE",
+    "label": "Lunge with Diagonal Reach"
+  },
+  {
+    "key": "LUNGE_WITH_SIDE_BEND",
+    "category": "LUNGE",
+    "label": "Lunge with Side Bend"
+  },
+  {
+    "key": "OFFSET_DUMBBELL_LUNGE",
+    "category": "LUNGE",
+    "label": "Offset Dumbbell Lunge"
+  },
+  {
+    "key": "OFFSET_DUMBBELL_REVERSE_LUNGE",
+    "category": "LUNGE",
+    "label": "Offset Dumbbell Reverse Lunge"
+  },
+  {
+    "key": "OVERHEAD_BULGARIAN_SPLIT_SQUAT",
+    "category": "LUNGE",
+    "label": "Overhead Bulgarian Split Squat"
+  },
+  {
+    "key": "OVERHEAD_DUMBBELL_LUNGE",
+    "category": "LUNGE",
+    "label": "Overhead Dumbbell Lunge"
+  },
+  {
+    "key": "OVERHEAD_DUMBBELL_REVERSE_LUNGE",
+    "category": "LUNGE",
+    "label": "Overhead Dumbbell Reverse Lunge"
+  },
+  {
+    "key": "OVERHEAD_DUMBBELL_SPLIT_SQUAT",
+    "category": "LUNGE",
+    "label": "Overhead Dumbbell Split Squat"
+  },
+  {
+    "key": "OVERHEAD_LUNGE",
+    "category": "LUNGE",
+    "label": "Overhead Lunge"
+  },
+  {
+    "key": "OVERHEAD_LUNGE_WITH_ROTATION",
+    "category": "LUNGE",
+    "label": "Overhead Lunge with Rotation"
+  },
+  {
+    "key": "REVERSE_BARBELL_BOX_LUNGE",
+    "category": "LUNGE",
+    "label": "Reverse Barbell Box Lunge"
+  },
+  {
+    "key": "REVERSE_BOX_LUNGE",
+    "category": "LUNGE",
+    "label": "Reverse Box Lunge"
+  },
+  {
+    "key": "REVERSE_DUMBBELL_BOX_LUNGE",
+    "category": "LUNGE",
+    "label": "Reverse Dumbbell Box Lunge"
+  },
+  {
+    "key": "REVERSE_DUMBBELL_CROSSOVER_LUNGE",
+    "category": "LUNGE",
+    "label": "Reverse Dumbbell Crossover Lunge"
+  },
+  {
+    "key": "REVERSE_DUMBBELL_DIAGONAL_LUNGE",
+    "category": "LUNGE",
+    "label": "Reverse Dumbbell Diagonal Lunge"
+  },
+  {
+    "key": "REVERSE_LUNGE_WITH_REACH_BACK",
+    "category": "LUNGE",
+    "label": "Reverse Lunge with Reach Back"
+  },
+  {
+    "key": "REVERSE_LUNGE_WITH_TWIST_AND_OVERHEAD_REACH",
+    "category": "LUNGE",
+    "label": "Reverse Lunge with Twist and Overhead Reach"
+  },
+  {
+    "key": "REVERSE_SLIDING_BOX_LUNGE",
+    "category": "LUNGE",
+    "label": "Reverse Sliding Box Lunge"
+  },
+  {
+    "key": "REVERSE_SLIDING_LUNGE",
+    "category": "LUNGE",
+    "label": "Reverse Sliding Lunge"
+  },
+  {
+    "key": "RUNNERS_LUNGE_TO_BALANCE",
+    "category": "LUNGE",
+    "label": "Runner's Lunge to Balance"
+  },
+  {
+    "key": "SCISSOR_POWER_SWITCH",
+    "category": "LUNGE",
+    "label": "Scissor Power Switch"
+  },
+  {
+    "key": "SHIFTING_SIDE_LUNGE",
+    "category": "LUNGE",
+    "label": "Shifting Side Lunge"
+  },
+  {
+    "key": "SIDE_AND_CROSSOVER_LUNGE",
+    "category": "LUNGE",
+    "label": "Side and Crossover Lunge"
+  },
+  {
+    "key": "SIDE_LUNGE",
+    "category": "LUNGE",
+    "label": "Side Lunge"
+  },
+  {
+    "key": "SIDE_LUNGE_AND_PRESS",
+    "category": "LUNGE",
+    "label": "Side Lunge and Press"
+  },
+  {
+    "key": "SIDE_LUNGE_JUMP_OFF",
+    "category": "LUNGE",
+    "label": "Side Lunge Jump Off"
+  },
+  {
+    "key": "SIDE_LUNGE_SWEEP",
+    "category": "LUNGE",
+    "label": "Side Lunge Sweep"
+  },
+  {
+    "key": "SIDE_LUNGE_TO_CROSSOVER_TAP",
+    "category": "LUNGE",
+    "label": "Side Lunge to Crossover Tap"
+  },
+  {
+    "key": "SIDE_TO_SIDE_LUNGE_CHOPS",
+    "category": "LUNGE",
+    "label": "Side-to-Side Lunge Chops"
+  },
+  {
+    "key": "SIFF_JUMP_LUNGE",
+    "category": "LUNGE",
+    "label": "Siff Jump Lunge"
+  },
+  {
+    "key": "SINGLE_ARM_REVERSE_LUNGE_AND_PRESS",
+    "category": "LUNGE",
+    "label": "Single-arm Reverse Lunge and Press"
+  },
+  {
+    "key": "SLIDING_LATERAL_LUNGE",
+    "category": "LUNGE",
+    "label": "Sliding Lateral Lunge"
+  },
+  {
+    "key": "WALKING_BARBELL_LUNGE",
+    "category": "LUNGE",
+    "label": "Walking Barbell Lunge"
+  },
+  {
+    "key": "WALKING_DUMBBELL_LUNGE",
+    "category": "LUNGE",
+    "label": "Walking Dumbbell Lunge"
+  },
+  {
+    "key": "WALKING_LUNGE",
+    "category": "LUNGE",
+    "label": "Walking Lunge"
+  },
+  {
+    "key": "WEIGHTED_CURTSY_LUNGE",
+    "category": "LUNGE",
+    "label": "Weighted Curtsy Lunge"
+  },
+  {
+    "key": "WEIGHTED_LUNGE",
+    "category": "LUNGE",
+    "label": "Weighted Lunge"
+  },
+  {
+    "key": "WEIGHTED_LUNGE_MATRIX",
+    "category": "LUNGE",
+    "label": "Weighted Lunge Matrix"
+  },
+  {
+    "key": "WEIGHTED_REVERSE_LUNGE_WITH_REACH_BACK",
+    "category": "LUNGE",
+    "label": "Weighted Reverse Lunge with Reach Back"
+  },
+  {
+    "key": "WEIGHTED_REVERSE_LUNGE_WITH_TWIST_AND_OVERHEAD_REACH",
+    "category": "LUNGE",
+    "label": "Weighted Reverse Lunge with Twist and Overhead Reach"
+  },
+  {
+    "key": "WEIGHTED_REVERSE_SLIDING_BOX_LUNGE",
+    "category": "LUNGE",
+    "label": "Weighted Reverse Sliding Box Lunge"
+  },
+  {
+    "key": "WEIGHTED_REVERSE_SLIDING_LUNGE",
+    "category": "LUNGE",
+    "label": "Weighted Reverse Sliding Lunge"
+  },
+  {
+    "key": "WEIGHTED_RUNNERS_LUNGE_TO_BALANCE",
+    "category": "LUNGE",
+    "label": "Weighted Runner's Lunge to Balance"
+  },
+  {
+    "key": "WEIGHTED_SHIFTING_SIDE_LUNGE",
+    "category": "LUNGE",
+    "label": "Weighted Shifting Side Lunge"
+  },
+  {
+    "key": "WEIGHTED_SIDE_AND_CROSSOVER_LUNGE",
+    "category": "LUNGE",
+    "label": "Weighted Side and Crossover Lunge"
+  },
+  {
+    "key": "WEIGHTED_SIDE_LUNGE",
+    "category": "LUNGE",
+    "label": "Weighted Side Lunge"
+  },
+  {
+    "key": "WEIGHTED_SIDE_LUNGE_AND_PRESS",
+    "category": "LUNGE",
+    "label": "Weighted Side Lunge and Press"
+  },
+  {
+    "key": "WEIGHTED_SIDE_LUNGE_JUMP_OFF",
+    "category": "LUNGE",
+    "label": "Weighted Side Lunge Jump Off"
+  },
+  {
+    "key": "WEIGHTED_SIDE_LUNGE_SWEEP",
+    "category": "LUNGE",
+    "label": "Weighted Side Lunge Sweep"
+  },
+  {
+    "key": "WEIGHTED_SIDE_LUNGE_TO_CROSSOVER_TAP",
+    "category": "LUNGE",
+    "label": "Weighted Side Lunge to Crossover Tap"
+  },
+  {
+    "key": "WEIGHTED_SIDE_TO_SIDE_LUNGE_CHOPS",
+    "category": "LUNGE",
+    "label": "Weighted Side-to-Side Lunge Chops"
+  },
+  {
+    "key": "WEIGHTED_SIFF_JUMP_LUNGE",
+    "category": "LUNGE",
+    "label": "Weighted Siff Jump Lunge"
+  },
+  {
+    "key": "WEIGHTED_SLIDING_LATERAL_LUNGE",
+    "category": "LUNGE",
+    "label": "Weighted Sliding Lateral Lunge"
+  },
+  {
+    "key": "WEIGHTED_WALKING_LUNGE",
+    "category": "LUNGE",
+    "label": "Weighted Walking Lunge"
+  },
+  {
+    "key": "WIDE_GRIP_OVERHEAD_BARBELL_SPLIT_SQUAT",
+    "category": "LUNGE",
+    "label": "Wide-grip Overhead Barbell Split Squat"
+  },
+  {
+    "key": "BARBELL_HANG_POWER_CLEAN",
+    "category": "OLYMPIC_LIFT",
+    "label": "Barbell Hang Power Clean"
+  },
+  {
+    "key": "BARBELL_HANG_POWER_SNATCH",
+    "category": "OLYMPIC_LIFT",
+    "label": "Barbell Hang Power Snatch"
+  },
+  {
+    "key": "BARBELL_HANG_PULL",
+    "category": "OLYMPIC_LIFT",
+    "label": "Barbell Hang Pull"
+  },
+  {
+    "key": "BARBELL_HANG_SQUAT_CLEAN",
+    "category": "OLYMPIC_LIFT",
+    "label": "Barbell Hang Squat Clean"
+  },
+  {
+    "key": "BARBELL_HIGH_PULL",
+    "category": "OLYMPIC_LIFT",
+    "label": "Barbell High Pull"
+  },
+  {
+    "key": "BARBELL_POWER_CLEAN",
+    "category": "OLYMPIC_LIFT",
+    "label": "Barbell Power Clean"
+  },
+  {
+    "key": "BARBELL_POWER_SNATCH",
+    "category": "OLYMPIC_LIFT",
+    "label": "Barbell Power Snatch"
+  },
+  {
+    "key": "BARBELL_SNATCH",
+    "category": "OLYMPIC_LIFT",
+    "label": "Barbell Snatch"
+  },
+  {
+    "key": "BARBELL_SPLIT_JERK",
+    "category": "OLYMPIC_LIFT",
+    "label": "Barbell Split Jerk"
+  },
+  {
+    "key": "BARBELL_SQUAT_CLEAN",
+    "category": "OLYMPIC_LIFT",
+    "label": "Barbell Squat Clean"
+  },
+  {
+    "key": "CLEAN",
+    "category": "OLYMPIC_LIFT",
+    "label": "Clean"
+  },
+  {
+    "key": "CLEAN_AND_JERK",
+    "category": "OLYMPIC_LIFT",
+    "label": "Clean and Jerk"
+  },
+  {
+    "key": "CLEAN_AND_PRESS",
+    "category": "OLYMPIC_LIFT",
+    "label": "Clean and Press"
+  },
+  {
+    "key": "DUMBBELL_CLEAN",
+    "category": "OLYMPIC_LIFT",
+    "label": "Dumbbell Clean"
+  },
+  {
+    "key": "DUMBBELL_HANG_PULL",
+    "category": "OLYMPIC_LIFT",
+    "label": "Dumbbell Hang Pull"
+  },
+  {
+    "key": "DUMBBELL_HANG_SNATCH",
+    "category": "OLYMPIC_LIFT",
+    "label": "Dumbbell Hang Snatch"
+  },
+  {
+    "key": "DUMBBELL_POWER_CLEAN_AND_JERK",
+    "category": "OLYMPIC_LIFT",
+    "label": "Dumbbell Power Clean and Jerk"
+  },
+  {
+    "key": "DUMBBELL_POWER_CLEAN_AND_PUSH_PRESS",
+    "category": "OLYMPIC_LIFT",
+    "label": "Dumbbell Power Clean and Push Press"
+  },
+  {
+    "key": "DUMBBELL_POWER_CLEAN_AND_STRICT_PRESS",
+    "category": "OLYMPIC_LIFT",
+    "label": "Dumbbell Power Clean and Strict Press"
+  },
+  {
+    "key": "DUMBBELL_SNATCH",
+    "category": "OLYMPIC_LIFT",
+    "label": "Dumbbell Snatch"
+  },
+  {
+    "key": "MEDICINE_BALL_CLEAN",
+    "category": "OLYMPIC_LIFT",
+    "label": "Medicine Ball Clean"
+  },
+  {
+    "key": "OLYMPIC_LIFT",
+    "category": "OLYMPIC_LIFT",
+    "label": "Olympic Lift"
+  },
+  {
+    "key": "ONE_HAND_DUMBBELL_SPLIT_SNATCH",
+    "category": "OLYMPIC_LIFT",
+    "label": "One-hand Dumbbell Split Snatch"
+  },
+  {
+    "key": "PUSH_JERK",
+    "category": "OLYMPIC_LIFT",
+    "label": "Push Jerk"
+  },
+  {
+    "key": "SINGLE_ARM_DUMBBELL_SNATCH",
+    "category": "OLYMPIC_LIFT",
+    "label": "Single-arm Dumbbell Snatch"
+  },
+  {
+    "key": "SINGLE_ARM_HANG_SNATCH",
+    "category": "OLYMPIC_LIFT",
+    "label": "Single-arm Hang Snatch"
+  },
+  {
+    "key": "SINGLE_ARM_KETTLEBELL_SNATCH",
+    "category": "OLYMPIC_LIFT",
+    "label": "Single-arm Kettlebell Snatch"
+  },
+  {
+    "key": "SNATCH",
+    "category": "OLYMPIC_LIFT",
+    "label": "Snatch"
+  },
+  {
+    "key": "SPLIT_JERK",
+    "category": "OLYMPIC_LIFT",
+    "label": "Split Jerk"
+  },
+  {
+    "key": "SQUAT_CLEAN_AND_JERK",
+    "category": "OLYMPIC_LIFT",
+    "label": "Squat Clean and Jerk"
+  },
+  {
+    "key": "BEAR_CRAWL",
+    "category": "PLANK",
+    "label": "Bear Crawl"
+  },
+  {
+    "key": "CROSS_BODY_MOUNTAIN_CLIMBER",
+    "category": "PLANK",
+    "label": "Cross-body Mountain Climber"
+  },
+  {
+    "key": "ELBOW_PLANK_PIKE_JACKS",
+    "category": "PLANK",
+    "label": "Elbow Plank Pike Jacks"
+  },
+  {
+    "key": "ELEVATED_FEET_PLANK",
+    "category": "PLANK",
+    "label": "Elevated-feet Plank"
+  },
+  {
+    "key": "ELEVATOR_ABS",
+    "category": "PLANK",
+    "label": "Elevator Abs"
+  },
+  {
+    "key": "EXTENDED_PLANK",
+    "category": "PLANK",
+    "label": "Extended Plank"
+  },
+  {
+    "key": "FULL_PLANK_PASSE_TWIST",
+    "category": "PLANK",
+    "label": "Full Plank Pass\u00e9 Twist"
+  },
+  {
+    "key": "INCHING_ELBOW_PLANK",
+    "category": "PLANK",
+    "label": "Inching Elbow Plank"
+  },
+  {
+    "key": "INCHWORM_TO_SIDE_PLANK",
+    "category": "PLANK",
+    "label": "Inchworm to Side Plank"
+  },
+  {
+    "key": "KNEELING_PLANK",
+    "category": "PLANK",
+    "label": "Kneeling Plank"
+  },
+  {
+    "key": "KNEELING_SIDE_PLANK_WITH_LEG_LIFT",
+    "category": "PLANK",
+    "label": "Kneeling Side Plank with Leg Lift"
+  },
+  {
+    "key": "LATERAL_ROLL",
+    "category": "PLANK",
+    "label": "Lateral Roll"
+  },
+  {
+    "key": "LYING_REVERSE_PLANK",
+    "category": "PLANK",
+    "label": "Lying Reverse Plank"
+  },
+  {
+    "key": "MEDICINE_BALL_MOUNTAIN_CLIMBER",
+    "category": "PLANK",
+    "label": "Medicine Ball Mountain Climber"
+  },
+  {
+    "key": "MODIFIED_MOUNTAIN_CLIMBER_AND_EXTENSION",
+    "category": "PLANK",
+    "label": "Modified Mountain Climber and Extension"
+  },
+  {
+    "key": "MOUNTAIN_CLIMBER",
+    "category": "PLANK",
+    "label": "Mountain Climber"
+  },
+  {
+    "key": "MOUNTAIN_CLIMBER_ON_SLIDING_DISCS",
+    "category": "PLANK",
+    "label": "Mountain Climber on Sliding Discs"
+  },
+  {
+    "key": "MOUNTAIN_CLIMBER_WITH_FEET_ON_BOSU_BALL",
+    "category": "PLANK",
+    "label": "Mountain Climber with Feet on Bosu\u00ae Balance Trainer"
+  },
+  {
+    "key": "MOUNTAIN_CLIMBER_WITH_HANDS_ON_BENCH",
+    "category": "PLANK",
+    "label": "Mountain Climber with Hands on Bench"
+  },
+  {
+    "key": "MOUNTAIN_CLIMBER_WITH_HANDS_ON_SWISS_BALL",
+    "category": "PLANK",
+    "label": "Mountain Climber with Hands on Swiss Ball"
+  },
+  {
+    "key": "PLANK",
+    "category": "PLANK",
+    "label": "Plank"
+  },
+  {
+    "key": "PLANK_JACKS_WITH_FEET_ON_SLIDING_DISCS",
+    "category": "PLANK",
+    "label": "Plank Jacks with Feet on Sliding Discs"
+  },
+  {
+    "key": "PLANK_KNEE_TWIST",
+    "category": "PLANK",
+    "label": "Plank Knee Twist"
+  },
+  {
+    "key": "PLANK_PIKES",
+    "category": "PLANK",
+    "label": "Plank Pikes"
+  },
+  {
+    "key": "PLANK_PIKE_JUMPS",
+    "category": "PLANK",
+    "label": "Plank Pike Jumps"
+  },
+  {
+    "key": "PLANK_TO_STAND_UP",
+    "category": "PLANK",
+    "label": "Plank to Stand-up"
+  },
+  {
+    "key": "PLANK_WITH_ARM_RAISE",
+    "category": "PLANK",
+    "label": "Plank with Arm Raise"
+  },
+  {
+    "key": "PLANK_WITH_FEET_ON_SWISS_BALL",
+    "category": "PLANK",
+    "label": "Plank with Feet on Swiss Ball"
+  },
+  {
+    "key": "PLANK_WITH_KNEE_TO_ELBOW",
+    "category": "PLANK",
+    "label": "Plank with Knee-to-Elbow"
+  },
+  {
+    "key": "PLANK_WITH_LEG_LIFT",
+    "category": "PLANK",
+    "label": "Plank with Leg Lift"
+  },
+  {
+    "key": "PLANK_WITH_OBLIQUE_CRUNCH",
+    "category": "PLANK",
+    "label": "Plank with Oblique Crunch"
+  },
+  {
+    "key": "PLYOMETRIC_SIDE_PLANK",
+    "category": "PLANK",
+    "label": "Plyometric Side Plank"
+  },
+  {
+    "key": "RING_PLANK_SPRAWLS",
+    "category": "PLANK",
+    "label": "Ring Plank Sprawls"
+  },
+  {
+    "key": "ROLLING_SIDE_PLANK",
+    "category": "PLANK",
+    "label": "Rolling Side Plank"
+  },
+  {
+    "key": "SIDE_KICK_PLANK",
+    "category": "PLANK",
+    "label": "Side Kick Plank"
+  },
+  {
+    "key": "SIDE_PLANK",
+    "category": "PLANK",
+    "label": "Side Plank"
+  },
+  {
+    "key": "SIDE_PLANK_AND_ROW",
+    "category": "PLANK",
+    "label": "Side Plank and Row"
+  },
+  {
+    "key": "SIDE_PLANK_LIFT",
+    "category": "PLANK",
+    "label": "Side Plank Lift"
+  },
+  {
+    "key": "SIDE_PLANK_TO_PLANK_WITH_REACH_UNDER",
+    "category": "PLANK",
+    "label": "Side Plank to Plank with Reach Under"
+  },
+  {
+    "key": "SIDE_PLANK_WITH_ELBOW_ON_BOSU_BALL",
+    "category": "PLANK",
+    "label": "Side Plank with Elbow on Bosu\u00ae Balance Trainer"
+  },
+  {
+    "key": "SIDE_PLANK_WITH_FEET_ON_BENCH",
+    "category": "PLANK",
+    "label": "Side Plank with Feet on Bench"
+  },
+  {
+    "key": "SIDE_PLANK_WITH_KNEE_CIRCLE",
+    "category": "PLANK",
+    "label": "Side Plank with Knee Circle"
+  },
+  {
+    "key": "SIDE_PLANK_WITH_KNEE_TUCK",
+    "category": "PLANK",
+    "label": "Side Plank with Knee Tuck"
+  },
+  {
+    "key": "SIDE_PLANK_WITH_LEG_LIFT",
+    "category": "PLANK",
+    "label": "Side Plank with Leg Lift"
+  },
+  {
+    "key": "SIDE_PLANK_WITH_REACH_UNDER",
+    "category": "PLANK",
+    "label": "Side Plank with Reach Under"
+  },
+  {
+    "key": "SINGLE_LEG_ELEVATED_FEET_PLANK",
+    "category": "PLANK",
+    "label": "Single-leg Elevated-feet Plank"
+  },
+  {
+    "key": "SINGLE_LEG_FLEX_AND_EXTEND",
+    "category": "PLANK",
+    "label": "Single-leg Flex and Extend"
+  },
+  {
+    "key": "SINGLE_LEG_SIDE_PLANK",
+    "category": "PLANK",
+    "label": "Single-leg Side Plank"
+  },
+  {
+    "key": "SPIDERMAN_PLANK",
+    "category": "PLANK",
+    "label": "Spiderman Plank"
+  },
+  {
+    "key": "STRAIGHT_ARM_PLANK",
+    "category": "PLANK",
+    "label": "Straight-arm Plank"
+  },
+  {
+    "key": "STRAIGHT_ARM_PLANK_WITH_SHOULDER_TOUCH",
+    "category": "PLANK",
+    "label": "Straight-arm Plank with Shoulder Touch"
+  },
+  {
+    "key": "SWISS_BALL_PLANK",
+    "category": "PLANK",
+    "label": "Swiss Ball Plank"
+  },
+  {
+    "key": "SWISS_BALL_PLANK_LEG_LIFT",
+    "category": "PLANK",
+    "label": "Swiss Ball Plank Leg Lift"
+  },
+  {
+    "key": "SWISS_BALL_PLANK_LEG_LIFT_AND_HOLD",
+    "category": "PLANK",
+    "label": "Swiss Ball Plank Leg Lift and Hold"
+  },
+  {
+    "key": "SWISS_BALL_PLANK_WITH_FEET_ON_BENCH",
+    "category": "PLANK",
+    "label": "Swiss Ball Plank with Feet on Bench"
+  },
+  {
+    "key": "SWISS_BALL_PRONE_JACKKNIFE",
+    "category": "PLANK",
+    "label": "Swiss Ball Prone Jackknife"
+  },
+  {
+    "key": "SWISS_BALL_SIDE_PLANK",
+    "category": "PLANK",
+    "label": "Swiss Ball Side Plank"
+  },
+  {
+    "key": "THREE_WAY_PLANK",
+    "category": "PLANK",
+    "label": "Three-way Plank"
+  },
+  {
+    "key": "TOWEL_PLANK_AND_KNEE_IN",
+    "category": "PLANK",
+    "label": "Towel Plank and Knee-in"
+  },
+  {
+    "key": "TURKISH_GET_UP_TO_SIDE_PLANK",
+    "category": "PLANK",
+    "label": "Turkish Get-up to Side Plank"
+  },
+  {
+    "key": "TWO_POINT_PLANK",
+    "category": "PLANK",
+    "label": "Two-Point Plank"
+  },
+  {
+    "key": "T_STABILIZATION",
+    "category": "PLANK",
+    "label": "T-Stabilization"
+  },
+  {
+    "key": "WEIGHTED_45_DEGREE_PLANK",
+    "category": "PLANK",
+    "label": "Weighted 45-degree Plank"
+  },
+  {
+    "key": "WEIGHTED_90_DEGREE_STATIC_HOLD",
+    "category": "PLANK",
+    "label": "Weighted 90-degree Static Hold"
+  },
+  {
+    "key": "WEIGHTED_BEAR_CRAWL",
+    "category": "PLANK",
+    "label": "Weighted Bear Crawl"
+  },
+  {
+    "key": "WEIGHTED_CROSS_BODY_MOUNTAIN_CLIMBER",
+    "category": "PLANK",
+    "label": "Weighted Cross-body Mountain Climber"
+  },
+  {
+    "key": "WEIGHTED_ELBOW_PLANK_PIKE_JACKS",
+    "category": "PLANK",
+    "label": "Weighted Elbow Plank Pike Jacks"
+  },
+  {
+    "key": "WEIGHTED_ELEVATED_FEET_PLANK",
+    "category": "PLANK",
+    "label": "Weighted Elevated-feet Plank"
+  },
+  {
+    "key": "WEIGHTED_ELEVATOR_ABS",
+    "category": "PLANK",
+    "label": "Weighted Elevator Abs"
+  },
+  {
+    "key": "WEIGHTED_EXTENDED_PLANK",
+    "category": "PLANK",
+    "label": "Weighted Extended Plank"
+  },
+  {
+    "key": "WEIGHTED_FULL_PLANK_PASSE_TWIST",
+    "category": "PLANK",
+    "label": "Weighted Full Plank Pass\u00e9 Twist"
+  },
+  {
+    "key": "WEIGHTED_INCHING_ELBOW_PLANK",
+    "category": "PLANK",
+    "label": "Weighted Inching Elbow Plank"
+  },
+  {
+    "key": "WEIGHTED_INCHWORM_TO_SIDE_PLANK",
+    "category": "PLANK",
+    "label": "Weighted Inchworm to Side Plank"
+  },
+  {
+    "key": "WEIGHTED_KNEELING_PLANK",
+    "category": "PLANK",
+    "label": "Weighted Kneeling Plank"
+  },
+  {
+    "key": "WEIGHTED_KNEELING_SIDE_PLANK_WITH_LEG_LIFT",
+    "category": "PLANK",
+    "label": "Weighted Kneeling Side Plank with Leg Lift"
+  },
+  {
+    "key": "WEIGHTED_LATERAL_ROLL",
+    "category": "PLANK",
+    "label": "Weighted Lateral Roll"
+  },
+  {
+    "key": "WEIGHTED_LYING_REVERSE_PLANK",
+    "category": "PLANK",
+    "label": "Weighted Lying Reverse Plank"
+  },
+  {
+    "key": "WEIGHTED_MEDICINE_BALL_MOUNTAIN_CLIMBER",
+    "category": "PLANK",
+    "label": "Weighted Medicine Ball Mountain Climber"
+  },
+  {
+    "key": "WEIGHTED_MODIFIED_MOUNTAIN_CLIMBER_AND_EXTENSION",
+    "category": "PLANK",
+    "label": "Weighted Modified Mountain Climber and Extension"
+  },
+  {
+    "key": "WEIGHTED_MOUNTAIN_CLIMBER",
+    "category": "PLANK",
+    "label": "Weighted Mountain Climber"
+  },
+  {
+    "key": "WEIGHTED_MOUNTAIN_CLIMBER_ON_SLIDING_DISCS",
+    "category": "PLANK",
+    "label": "Weighted Mountain Climber on Sliding Discs"
+  },
+  {
+    "key": "WEIGHTED_MOUNTAIN_CLIMBER_WITH_FEET_ON_BOSU_BALL",
+    "category": "PLANK",
+    "label": "Weighted Mountain Climber with Feet on Bosu\u00ae Balance Trainer"
+  },
+  {
+    "key": "WEIGHTED_MOUNTAIN_CLIMBER_WITH_HANDS_ON_BENCH",
+    "category": "PLANK",
+    "label": "Weighted Mountain Climber with Hands on Bench"
+  },
+  {
+    "key": "WEIGHTED_MOUNTAIN_CLIMBER_WITH_HANDS_ON_SWISS_BALL",
+    "category": "PLANK",
+    "label": "Weighted Mountain Climber with Hands on Swiss Ball"
+  },
+  {
+    "key": "WEIGHTED_PLANK",
+    "category": "PLANK",
+    "label": "Weighted Plank"
+  },
+  {
+    "key": "WEIGHTED_PLANK_JACKS_WITH_FEET_ON_SLIDING_DISCS",
+    "category": "PLANK",
+    "label": "Weighted Plank Jacks with Feet on Sliding Discs"
+  },
+  {
+    "key": "WEIGHTED_PLANK_KNEE_TWIST",
+    "category": "PLANK",
+    "label": "Weighted Plank Knee Twist"
+  },
+  {
+    "key": "WEIGHTED_PLANK_PIKES",
+    "category": "PLANK",
+    "label": "Weighted Plank Pikes"
+  },
+  {
+    "key": "WEIGHTED_PLANK_PIKE_JUMPS",
+    "category": "PLANK",
+    "label": "Weighted Plank Pike Jumps"
+  },
+  {
+    "key": "WEIGHTED_PLANK_TO_STAND_UP",
+    "category": "PLANK",
+    "label": "Weighted Plank to Stand-up"
+  },
+  {
+    "key": "WEIGHTED_PLANK_WITH_ARM_RAISE",
+    "category": "PLANK",
+    "label": "Weighted Plank with Arm Raise"
+  },
+  {
+    "key": "WEIGHTED_PLANK_WITH_KNEE_TO_ELBOW",
+    "category": "PLANK",
+    "label": "Weighted Plank with Knee-to-Elbow"
+  },
+  {
+    "key": "WEIGHTED_PLANK_WITH_OBLIQUE_CRUNCH",
+    "category": "PLANK",
+    "label": "Weighted Plank with Oblique Crunch"
+  },
+  {
+    "key": "WEIGHTED_PLYOMETRIC_SIDE_PLANK",
+    "category": "PLANK",
+    "label": "Weighted Plyometric Side Plank"
+  },
+  {
+    "key": "WEIGHTED_ROLLING_SIDE_PLANK",
+    "category": "PLANK",
+    "label": "Weighted Rolling Side Plank"
+  },
+  {
+    "key": "WEIGHTED_SIDE_KICK_PLANK",
+    "category": "PLANK",
+    "label": "Weighted Side Kick Plank"
+  },
+  {
+    "key": "WEIGHTED_SIDE_PLANK",
+    "category": "PLANK",
+    "label": "Weighted Side Plank"
+  },
+  {
+    "key": "WEIGHTED_SIDE_PLANK_AND_ROW",
+    "category": "PLANK",
+    "label": "Weighted Side Plank and Row"
+  },
+  {
+    "key": "WEIGHTED_SIDE_PLANK_LIFT",
+    "category": "PLANK",
+    "label": "Weighted Side Plank Lift"
+  },
+  {
+    "key": "WEIGHTED_SIDE_PLANK_WITH_ELBOW_ON_BOSU_BALL",
+    "category": "PLANK",
+    "label": "Weighted Side Plank with Elbow on Bosu\u00ae Balance Trainer"
+  },
+  {
+    "key": "WEIGHTED_SIDE_PLANK_WITH_FEET_ON_BENCH",
+    "category": "PLANK",
+    "label": "Weighted Side Plank with Feet on Bench"
+  },
+  {
+    "key": "WEIGHTED_SIDE_PLANK_WITH_KNEE_CIRCLE",
+    "category": "PLANK",
+    "label": "Weighted Side Plank with Knee Circle"
+  },
+  {
+    "key": "WEIGHTED_SIDE_PLANK_WITH_KNEE_TUCK",
+    "category": "PLANK",
+    "label": "Weighted Side Plank with Knee Tuck"
+  },
+  {
+    "key": "WEIGHTED_SIDE_PLANK_WITH_LEG_LIFT",
+    "category": "PLANK",
+    "label": "Weighted Side Plank with Leg Lift"
+  },
+  {
+    "key": "WEIGHTED_SIDE_PLANK_WITH_REACH_UNDER",
+    "category": "PLANK",
+    "label": "Weighted Side Plank with Reach Under"
+  },
+  {
+    "key": "WEIGHTED_SINGLE_LEG_ELEVATED_FEET_PLANK",
+    "category": "PLANK",
+    "label": "Weighted Single-leg Elevated-feet Plank"
+  },
+  {
+    "key": "WEIGHTED_SINGLE_LEG_FLEX_AND_EXTEND",
+    "category": "PLANK",
+    "label": "Weighted Single-leg Flex and Extend"
+  },
+  {
+    "key": "WEIGHTED_SINGLE_LEG_SIDE_PLANK",
+    "category": "PLANK",
+    "label": "Weighted Single-leg Side Plank"
+  },
+  {
+    "key": "WEIGHTED_SPIDERMAN_PLANK",
+    "category": "PLANK",
+    "label": "Weighted Spiderman Plank"
+  },
+  {
+    "key": "WEIGHTED_STRAIGHT_ARM_PLANK",
+    "category": "PLANK",
+    "label": "Weighted Straight-arm Plank"
+  },
+  {
+    "key": "WEIGHTED_STRAIGHT_ARM_PLANK_WITH_SHOULDER_TOUCH",
+    "category": "PLANK",
+    "label": "Weighted Straight-arm Plank with Shoulder Touch"
+  },
+  {
+    "key": "WEIGHTED_SWISS_BALL_PLANK",
+    "category": "PLANK",
+    "label": "Weighted Swiss Ball Plank"
+  },
+  {
+    "key": "WEIGHTED_SWISS_BALL_PLANK_LEG_LIFT",
+    "category": "PLANK",
+    "label": "Weighted Swiss Ball Plank Leg Lift"
+  },
+  {
+    "key": "WEIGHTED_SWISS_BALL_PLANK_LEG_LIFT_AND_HOLD",
+    "category": "PLANK",
+    "label": "Weighted Swiss Ball Plank Leg Lift and Hold"
+  },
+  {
+    "key": "WEIGHTED_SWISS_BALL_PLANK_WITH_FEET_ON_BENCH",
+    "category": "PLANK",
+    "label": "Weighted Swiss Ball Plank with Feet on Bench"
+  },
+  {
+    "key": "WEIGHTED_SWISS_BALL_PRONE_JACKKNIFE",
+    "category": "PLANK",
+    "label": "Weighted Swiss Ball Prone Jackknife"
+  },
+  {
+    "key": "WEIGHTED_SWISS_BALL_SIDE_PLANK",
+    "category": "PLANK",
+    "label": "Weighted Swiss Ball Side Plank"
+  },
+  {
+    "key": "WEIGHTED_THREE_WAY_PLANK",
+    "category": "PLANK",
+    "label": "Weighted Three-way Plank"
+  },
+  {
+    "key": "WEIGHTED_TOWEL_PLANK_AND_KNEE_IN",
+    "category": "PLANK",
+    "label": "Weighted Towel Plank and Knee-in"
+  },
+  {
+    "key": "WEIGHTED_TURKISH_GET_UP_TO_SIDE_PLANK",
+    "category": "PLANK",
+    "label": "Weighted Turkish Get-up to Side Plank"
+  },
+  {
+    "key": "WEIGHTED_TWO_POINT_PLANK",
+    "category": "PLANK",
+    "label": "Weighted Two-Point Plank"
+  },
+  {
+    "key": "WEIGHTED_T_STABILIZATION",
+    "category": "PLANK",
+    "label": "Weighted T-Stabilization"
+  },
+  {
+    "key": "WEIGHTED_WIDE_STANCE_PLANK_WITH_DIAGONAL_ARM_LIFT",
+    "category": "PLANK",
+    "label": "Weighted Wide-stance Plank with Diagonal Arm Lift"
+  },
+  {
+    "key": "WEIGHTED_WIDE_STANCE_PLANK_WITH_DIAGONAL_LEG_LIFT",
+    "category": "PLANK",
+    "label": "Weighted Wide-stance Plank with Diagonal Leg Lift"
+  },
+  {
+    "key": "WEIGHTED_WIDE_STANCE_PLANK_WITH_LEG_LIFT",
+    "category": "PLANK",
+    "label": "Weighted Wide-stance Plank with Leg Lift"
+  },
+  {
+    "key": "WIDE_STANCE_PLANK_WITH_DIAGONAL_ARM_LIFT",
+    "category": "PLANK",
+    "label": "Wide-stance Plank with Diagonal Arm Lift"
+  },
+  {
+    "key": "WIDE_STANCE_PLANK_WITH_DIAGONAL_LEG_LIFT",
+    "category": "PLANK",
+    "label": "Wide-stance Plank with Diagonal Leg Lift"
+  },
+  {
+    "key": "WIDE_STANCE_PLANK_WITH_LEG_LIFT",
+    "category": "PLANK",
+    "label": "Wide-stance Plank with Leg Lift"
+  },
+  {
+    "key": "WIDE_STANCE_PLANK_WITH_OPPOSITE_ARM_AND_LEG_LIFT",
+    "category": "PLANK",
+    "label": "Wide-stance Plank with Opposite Arm and Leg Lift"
+  },
+  {
+    "key": "_45_DEGREE_PLANK",
+    "category": "PLANK",
+    "label": "45-degree Plank"
+  },
+  {
+    "key": "_90_DEGREE_STATIC_HOLD",
+    "category": "PLANK",
+    "label": "90-degree Static Hold"
+  },
+  {
+    "key": "ALTERNATING_JUMP_LUNGE",
+    "category": "PLYO",
+    "label": "Alternating Jump Lunge"
+  },
+  {
+    "key": "BARBELL_JUMP_SQUAT",
+    "category": "PLYO",
+    "label": "Barbell Jump Squat"
+  },
+  {
+    "key": "BODY_WEIGHT_JUMP_SQUAT",
+    "category": "PLYO",
+    "label": "Body-weight Jump Squat"
+  },
+  {
+    "key": "BOX_JUMP",
+    "category": "PLYO",
+    "label": "Box Jump"
+  },
+  {
+    "key": "BOX_JUMP_OVERS",
+    "category": "PLYO",
+    "label": "Box Jump Overs"
+  },
+  {
+    "key": "BOX_JUMP_OVERS_OVER_THE_BOX",
+    "category": "PLYO",
+    "label": "Box Jump Overs Over the Box"
+  },
+  {
+    "key": "CROSS_KNEE_STRIKE",
+    "category": "PLYO",
+    "label": "Cross Knee Strike"
+  },
+  {
+    "key": "DEPTH_JUMP",
+    "category": "PLYO",
+    "label": "Depth Jump"
+  },
+  {
+    "key": "DUMBBELL_JUMP_SQUAT",
+    "category": "PLYO",
+    "label": "Dumbbell Jump Squat"
+  },
+  {
+    "key": "DUMBBELL_SPLIT_JUMP",
+    "category": "PLYO",
+    "label": "Dumbbell Split Jump"
+  },
+  {
+    "key": "FRONT_KNEE_STRIKE",
+    "category": "PLYO",
+    "label": "Front Knee Strike"
+  },
+  {
+    "key": "HIGH_BOX_JUMP",
+    "category": "PLYO",
+    "label": "High Box Jump"
+  },
+  {
+    "key": "ISOMETRIC_EXPLOSIVE_BODY_WEIGHT_JUMP_SQUAT",
+    "category": "PLYO",
+    "label": "Isometric-explosive Body-weight Jump Squat"
+  },
+  {
+    "key": "JUMP_SQUAT",
+    "category": "PLYO",
+    "label": "Jump Squat"
+  },
+  {
+    "key": "LATERAL_LEAP_AND_HOP",
+    "category": "PLYO",
+    "label": "Lateral Leap and Hop"
+  },
+  {
+    "key": "LATERAL_PLYO_SQUATS",
+    "category": "PLYO",
+    "label": "Lateral Plyo Squats"
+  },
+  {
+    "key": "LATERAL_SLIDE",
+    "category": "PLYO",
+    "label": "Lateral Slide"
+  },
+  {
+    "key": "MEDICINE_BALL_OVERHEAD_THROWS",
+    "category": "PLYO",
+    "label": "Medicine Ball Overhead Throws"
+  },
+  {
+    "key": "MEDICINE_BALL_SIDE_THROW",
+    "category": "PLYO",
+    "label": "Medicine Ball Side Throw"
+  },
+  {
+    "key": "MEDICINE_BALL_SLAM",
+    "category": "PLYO",
+    "label": "Medicine Ball Slam"
+  },
+  {
+    "key": "PLYO",
+    "category": "PLYO",
+    "label": "Plyo"
+  },
+  {
+    "key": "SIDE_TO_SIDE_MEDICINE_BALL_THROWS",
+    "category": "PLYO",
+    "label": "Side-to-Side Medicine Ball Throws"
+  },
+  {
+    "key": "SIDE_TO_SIDE_SHUFFLE_JUMP",
+    "category": "PLYO",
+    "label": "Side-to-Side Shuffle Jump"
+  },
+  {
+    "key": "SQUAT_JUMPS_IN_AND_OUT",
+    "category": "PLYO",
+    "label": "Squat Jumps In and Out"
+  },
+  {
+    "key": "SQUAT_JUMP_ONTO_BOX",
+    "category": "PLYO",
+    "label": "Squat Jump Onto Box"
+  },
+  {
+    "key": "STAR_JUMP_SQUATS",
+    "category": "PLYO",
+    "label": "Star Jump Squats"
+  },
+  {
+    "key": "WEIGHTED_ALTERNATING_JUMP_LUNGE",
+    "category": "PLYO",
+    "label": "Weighted Alternating Jump Lunge"
+  },
+  {
+    "key": "WEIGHTED_CROSS_KNEE_STRIKE",
+    "category": "PLYO",
+    "label": "Weighted Cross Knee Strike"
+  },
+  {
+    "key": "WEIGHTED_DEPTH_JUMP",
+    "category": "PLYO",
+    "label": "Weighted Depth Jump"
+  },
+  {
+    "key": "WEIGHTED_FRONT_KNEE_STRIKE",
+    "category": "PLYO",
+    "label": "Weighted Front Knee Strike"
+  },
+  {
+    "key": "WEIGHTED_HIGH_BOX_JUMP",
+    "category": "PLYO",
+    "label": "Weighted High Box Jump"
+  },
+  {
+    "key": "WEIGHTED_ISOMETRIC_EXPLOSIVE_JUMP_SQUAT",
+    "category": "PLYO",
+    "label": "Weighted Isometric-explosive Jump Squat"
+  },
+  {
+    "key": "WEIGHTED_JUMP_SQUAT",
+    "category": "PLYO",
+    "label": "Weighted Jump Squat"
+  },
+  {
+    "key": "WEIGHTED_LATERAL_LEAP_AND_HOP",
+    "category": "PLYO",
+    "label": "Weighted Lateral Leap and Hop"
+  },
+  {
+    "key": "WEIGHTED_LATERAL_PLYO_SQUATS",
+    "category": "PLYO",
+    "label": "Weighted Lateral Plyo Squats"
+  },
+  {
+    "key": "WEIGHTED_LATERAL_SLIDE",
+    "category": "PLYO",
+    "label": "Weighted Lateral Slide"
+  },
+  {
+    "key": "WEIGHTED_SIDE_TO_SIDE_SHUFFLE_JUMP",
+    "category": "PLYO",
+    "label": "Weighted Side-to-Side Shuffle Jump"
+  },
+  {
+    "key": "WEIGHTED_SQUAT_JUMPS_IN_AND_OUT",
+    "category": "PLYO",
+    "label": "Weighted Squat Jumps In and Out"
+  },
+  {
+    "key": "WEIGHTED_SQUAT_JUMP_ONTO_BOX",
+    "category": "PLYO",
+    "label": "Weighted Squat Jump Onto Box"
+  },
+  {
+    "key": "BANDED_PULL_UPS",
+    "category": "PULL_UP",
+    "label": "Banded Pull-ups (Progression)"
+  },
+  {
+    "key": "BAND_ASSISTED_CHIN_UP",
+    "category": "PULL_UP",
+    "label": "Band-assisted Chin-up"
+  },
+  {
+    "key": "BAND_ASSISTED_PULL_UP",
+    "category": "PULL_UP",
+    "label": "Band-assisted Pull-up"
+  },
+  {
+    "key": "BURPEE_PULL_UP",
+    "category": "PULL_UP",
+    "label": "Burpee Pull-up"
+  },
+  {
+    "key": "CHIN_UP",
+    "category": "PULL_UP",
+    "label": "Chin-up"
+  },
+  {
+    "key": "CLOSE_GRIP_CHIN_UP",
+    "category": "PULL_UP",
+    "label": "Close-grip Chin-up"
+  },
+  {
+    "key": "CLOSE_GRIP_LAT_PULLDOWN",
+    "category": "PULL_UP",
+    "label": "Close-grip Lat Pull-down"
+  },
+  {
+    "key": "CROSSOVER_CHIN_UP",
+    "category": "PULL_UP",
+    "label": "Crossover Chin-up"
+  },
+  {
+    "key": "EZ_BAR_PULLOVER",
+    "category": "PULL_UP",
+    "label": "EZ-Bar Pull-over"
+  },
+  {
+    "key": "HANGING_HURDLE",
+    "category": "PULL_UP",
+    "label": "Hanging Hurdle"
+  },
+  {
+    "key": "JUMPING_PULL_UPS",
+    "category": "PULL_UP",
+    "label": "Jumping Pull-ups"
+  },
+  {
+    "key": "KIPPING_PULL_UP",
+    "category": "PULL_UP",
+    "label": "Kipping Pull-up"
+  },
+  {
+    "key": "KNEELING_LAT_PULLDOWN",
+    "category": "PULL_UP",
+    "label": "Kneeling Lat Pull-down"
+  },
+  {
+    "key": "KNEELING_UNDERHAND_GRIP_LAT_PULLDOWN",
+    "category": "PULL_UP",
+    "label": "Kneeling Underhand-grip Lat Pull-down"
+  },
+  {
+    "key": "LAT_PULLDOWN",
+    "category": "PULL_UP",
+    "label": "Lat Pull-down"
+  },
+  {
+    "key": "L_PULL_UP",
+    "category": "PULL_UP",
+    "label": "L Pull-up"
+  },
+  {
+    "key": "MIXED_GRIP_CHIN_UP",
+    "category": "PULL_UP",
+    "label": "Mixed-grip Chin-up"
+  },
+  {
+    "key": "MIXED_GRIP_PULL_UP",
+    "category": "PULL_UP",
+    "label": "Mixed-grip Pull-up"
+  },
+  {
+    "key": "NEUTRAL_GRIP_CHIN_UP",
+    "category": "PULL_UP",
+    "label": "Neutral-grip Chin-up"
+  },
+  {
+    "key": "NEUTRAL_GRIP_PULL_UP",
+    "category": "PULL_UP",
+    "label": "Neutral-grip Pull-up"
+  },
+  {
+    "key": "PULL_UP",
+    "category": "PULL_UP",
+    "label": "Pull-up"
+  },
+  {
+    "key": "REVERSE_GRIP_PULLDOWN",
+    "category": "PULL_UP",
+    "label": "Reverse-grip Pull-down"
+  },
+  {
+    "key": "STANDING_CABLE_PULLOVER",
+    "category": "PULL_UP",
+    "label": "Standing Cable Pull-over"
+  },
+  {
+    "key": "STRAIGHT_ARM_PULLDOWN",
+    "category": "PULL_UP",
+    "label": "Straight-arm Pull-down"
+  },
+  {
+    "key": "SUSPENDED_CHIN_UP",
+    "category": "PULL_UP",
+    "label": "Suspended Chin-up"
+  },
+  {
+    "key": "SWISS_BALL_EZ_BAR_PULLOVER",
+    "category": "PULL_UP",
+    "label": "Swiss Ball EZ-Bar Pull-over"
+  },
+  {
+    "key": "TOWEL_PULL_UP",
+    "category": "PULL_UP",
+    "label": "Towel Pull-up"
+  },
+  {
+    "key": "WEIGHTED_BURPEE_PULL_UP",
+    "category": "PULL_UP",
+    "label": "Weighted Burpee Pull-up"
+  },
+  {
+    "key": "WEIGHTED_CHIN_UP",
+    "category": "PULL_UP",
+    "label": "Weighted Chin-up"
+  },
+  {
+    "key": "WEIGHTED_CLOSE_GRIP_CHIN_UP",
+    "category": "PULL_UP",
+    "label": "Weighted Close-grip Chin-up"
+  },
+  {
+    "key": "WEIGHTED_CROSSOVER_CHIN_UP",
+    "category": "PULL_UP",
+    "label": "Weighted Crossover Chin-up"
+  },
+  {
+    "key": "WEIGHTED_HANGING_HURDLE",
+    "category": "PULL_UP",
+    "label": "Weighted Hanging Hurdle"
+  },
+  {
+    "key": "WEIGHTED_JUMPING_PULL_UPS",
+    "category": "PULL_UP",
+    "label": "Weighted Jumping Pull-ups"
+  },
+  {
+    "key": "WEIGHTED_KIPPING_PULL_UP",
+    "category": "PULL_UP",
+    "label": "Weighted Kipping Pull-up"
+  },
+  {
+    "key": "WEIGHTED_L_PULL_UP",
+    "category": "PULL_UP",
+    "label": "Weighted L Pull-up"
+  },
+  {
+    "key": "WEIGHTED_MIXED_GRIP_CHIN_UP",
+    "category": "PULL_UP",
+    "label": "Weighted Mixed-grip Chin-up"
+  },
+  {
+    "key": "WEIGHTED_MIXED_GRIP_PULL_UP",
+    "category": "PULL_UP",
+    "label": "Weighted Mixed-grip Pull-up"
+  },
+  {
+    "key": "WEIGHTED_NEUTRAL_GRIP_CHIN_UP",
+    "category": "PULL_UP",
+    "label": "Weighted Neutral-grip Chin-up"
+  },
+  {
+    "key": "WEIGHTED_NEUTRAL_GRIP_PULL_UP",
+    "category": "PULL_UP",
+    "label": "Weighted Neutral-grip Pull-up"
+  },
+  {
+    "key": "WEIGHTED_PULL_UP",
+    "category": "PULL_UP",
+    "label": "Weighted Pull-up"
+  },
+  {
+    "key": "WEIGHTED_SUSPENDED_CHIN_UP",
+    "category": "PULL_UP",
+    "label": "Weighted Suspended Chin-up"
+  },
+  {
+    "key": "WEIGHTED_TOWEL_PULL_UP",
+    "category": "PULL_UP",
+    "label": "Weighted Towel Pull-up"
+  },
+  {
+    "key": "WEIGHTED_WIDE_GRIP_PULL_UP",
+    "category": "PULL_UP",
+    "label": "Weighted Wide-grip Pull-up"
+  },
+  {
+    "key": "WIDE_GRIP_LAT_PULLDOWN",
+    "category": "PULL_UP",
+    "label": "Wide-grip Lat Pull-down"
+  },
+  {
+    "key": "WIDE_GRIP_PULL_UP",
+    "category": "PULL_UP",
+    "label": "Wide-grip Pull-up"
+  },
+  {
+    "key": "_30_DEGREE_LAT_PULLDOWN",
+    "category": "PULL_UP",
+    "label": "30-degree Lat Pull-down"
+  },
+  {
+    "key": "ALTERNATING_HANDS_MEDICINE_BALL_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Alternating-hands Medicine Ball Push-up"
+  },
+  {
+    "key": "ALTERNATING_STAGGERED_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Alternating Staggered Push-up"
+  },
+  {
+    "key": "BICEPS_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Biceps Push-up"
+  },
+  {
+    "key": "BOSU_BALL_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Push-up on Bosu\u00ae Balance Trainer"
+  },
+  {
+    "key": "CHEST_PRESS_WITH_BAND",
+    "category": "PUSH_UP",
+    "label": "Chest Press with Band"
+  },
+  {
+    "key": "CLAPPING_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Clapping Push-up"
+  },
+  {
+    "key": "CLOSE_GRIP_MEDICINE_BALL_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Close-grip Medicine Ball Push-up"
+  },
+  {
+    "key": "CLOSE_HANDS_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Close-hands Push-up"
+  },
+  {
+    "key": "DECLINE_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Decline Push-up"
+  },
+  {
+    "key": "DIAMOND_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Diamond Push-up"
+  },
+  {
+    "key": "DYNAMIC_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Dynamic Push-up"
+  },
+  {
+    "key": "EXPLOSIVE_CROSSOVER_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Explosive Crossover Push-up"
+  },
+  {
+    "key": "EXPLOSIVE_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Explosive Push-up"
+  },
+  {
+    "key": "FEET_ELEVATED_SIDE_TO_SIDE_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Feet-elevated Side-to-Side Push-up"
+  },
+  {
+    "key": "HANDSTAND_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Handstand Push-up"
+  },
+  {
+    "key": "HAND_RELEASE_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Hand Release Push-up"
+  },
+  {
+    "key": "HINDU_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Hindu Push-up"
+  },
+  {
+    "key": "INCLINE_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Incline Push-up"
+  },
+  {
+    "key": "ISOMETRIC_EXPLOSIVE_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Isometric-explosive Push-up"
+  },
+  {
+    "key": "JUDO_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Judo Push-up"
+  },
+  {
+    "key": "KIPPING_HANDSTAND_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Kipping Handstand Push-up"
+  },
+  {
+    "key": "KIPPING_PARALLETTE_HANDSTAND_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Kipping Parallette Handstand Push-up"
+  },
+  {
+    "key": "KNEELING_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Kneeling Push-up"
+  },
+  {
+    "key": "MEDICINE_BALL_CHEST_PASS",
+    "category": "PUSH_UP",
+    "label": "Medicine Ball Chest Pass"
+  },
+  {
+    "key": "MEDICINE_BALL_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Medicine Ball Push-up"
+  },
+  {
+    "key": "ONE_ARM_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "One-arm Push-up"
+  },
+  {
+    "key": "PARALLETTE_HANDSTAND_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Parallette Handstand Push-up"
+  },
+  {
+    "key": "PIKE_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Pike Push-up"
+  },
+  {
+    "key": "PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Push-up"
+  },
+  {
+    "key": "PUSH_UP_AND_ROW",
+    "category": "PUSH_UP",
+    "label": "Push-up and Row"
+  },
+  {
+    "key": "PUSH_UP_PLUS",
+    "category": "PUSH_UP",
+    "label": "Push-up Plus"
+  },
+  {
+    "key": "PUSH_UP_WITH_FEET_ON_SWISS_BALL",
+    "category": "PUSH_UP",
+    "label": "Push-up with Feet on Swiss Ball"
+  },
+  {
+    "key": "PUSH_UP_WITH_ONE_HAND_ON_MEDICINE_BALL",
+    "category": "PUSH_UP",
+    "label": "Push-up with One Hand on Medicine Ball"
+  },
+  {
+    "key": "RING_HANDSTAND_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Ring Handstand Push-up"
+  },
+  {
+    "key": "RING_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Ring Push-up"
+  },
+  {
+    "key": "SHOULDER_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Shoulder Push-up"
+  },
+  {
+    "key": "SHOULDER_TAPPING_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Shoulder Tapping Push-up"
+  },
+  {
+    "key": "SINGLE_ARM_MEDICINE_BALL_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Single-arm Medicine Ball Push-up"
+  },
+  {
+    "key": "SPIDERMAN_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Spiderman Push-up"
+  },
+  {
+    "key": "STACKED_FEET_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Stacked-feet Push-up"
+  },
+  {
+    "key": "STAGGERED_HANDS_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Staggered-hands Push-up"
+  },
+  {
+    "key": "SUSPENDED_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Suspended Push-up"
+  },
+  {
+    "key": "SWISS_BALL_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Swiss Ball Push-up"
+  },
+  {
+    "key": "SWISS_BALL_PUSH_UP_PLUS",
+    "category": "PUSH_UP",
+    "label": "Swiss Ball Push-up Plus"
+  },
+  {
+    "key": "TRIPLE_STOP_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Triple-stop Push-up"
+  },
+  {
+    "key": "T_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "T Push-up"
+  },
+  {
+    "key": "WEIGHTED_ALTERNATING_HANDS_MEDICINE_BALL_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Alternating-hands Medicine Ball Push-up"
+  },
+  {
+    "key": "WEIGHTED_ALTERNATING_STAGGERED_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Alternating Staggered Push-up"
+  },
+  {
+    "key": "WEIGHTED_BICEPS_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Biceps Push-up"
+  },
+  {
+    "key": "WEIGHTED_BOSU_BALL_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Push-up on Bosu\u00ae Balance Trainer"
+  },
+  {
+    "key": "WEIGHTED_CLAPPING_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Clapping Push-up"
+  },
+  {
+    "key": "WEIGHTED_CLOSE_GRIP_MEDICINE_BALL_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Close-grip Medicine Ball Push-up"
+  },
+  {
+    "key": "WEIGHTED_CLOSE_HANDS_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Close-hands Push-up"
+  },
+  {
+    "key": "WEIGHTED_DECLINE_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Decline Push-up"
+  },
+  {
+    "key": "WEIGHTED_DIAMOND_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Diamond Push-up"
+  },
+  {
+    "key": "WEIGHTED_EXPLOSIVE_CROSSOVER_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Explosive Crossover Push-up"
+  },
+  {
+    "key": "WEIGHTED_EXPLOSIVE_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Explosive Push-up"
+  },
+  {
+    "key": "WEIGHTED_FEET_ELEVATED_SIDE_TO_SIDE_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Feet-elevated Side-to-Side Push-up"
+  },
+  {
+    "key": "WEIGHTED_HANDSTAND_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Handstand Push-up"
+  },
+  {
+    "key": "WEIGHTED_HAND_RELEASE_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Hand Release Push-up"
+  },
+  {
+    "key": "WEIGHTED_HINDU_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Hindu Push-up"
+  },
+  {
+    "key": "WEIGHTED_INCLINE_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Incline Push-up"
+  },
+  {
+    "key": "WEIGHTED_ISOMETRIC_EXPLOSIVE_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Isometric-explosive Push-up"
+  },
+  {
+    "key": "WEIGHTED_JUDO_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Judo Push-up"
+  },
+  {
+    "key": "WEIGHTED_KNEELING_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Kneeling Push-up"
+  },
+  {
+    "key": "WEIGHTED_MEDICINE_BALL_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Medicine Ball Push-up"
+  },
+  {
+    "key": "WEIGHTED_ONE_ARM_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted One-arm Push-up"
+  },
+  {
+    "key": "WEIGHTED_PARALLETTE_HANDSTAND_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Parallette Handstand Push-up"
+  },
+  {
+    "key": "WEIGHTED_PIKE_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Pike Push-up"
+  },
+  {
+    "key": "WEIGHTED_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Push-up"
+  },
+  {
+    "key": "WEIGHTED_PUSH_UP_AND_ROW",
+    "category": "PUSH_UP",
+    "label": "Weighted Push-up and Row"
+  },
+  {
+    "key": "WEIGHTED_PUSH_UP_PLUS",
+    "category": "PUSH_UP",
+    "label": "Weighted Push-up Plus"
+  },
+  {
+    "key": "WEIGHTED_PUSH_UP_WITH_FEET_ON_SWISS_BALL",
+    "category": "PUSH_UP",
+    "label": "Weighted Push-up with Feet on Swiss Ball"
+  },
+  {
+    "key": "WEIGHTED_PUSH_UP_WITH_ONE_HAND_ON_MEDICINE_BALL",
+    "category": "PUSH_UP",
+    "label": "Weighted Push-up with One Hand on Medicine Ball"
+  },
+  {
+    "key": "WEIGHTED_RING_HANDSTAND_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Ring Handstand Push-up"
+  },
+  {
+    "key": "WEIGHTED_RING_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Ring Push-up"
+  },
+  {
+    "key": "WEIGHTED_SHOULDER_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Shoulder Push-up"
+  },
+  {
+    "key": "WEIGHTED_SINGLE_ARM_MEDICINE_BALL_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Single-arm Medicine Ball Push-up"
+  },
+  {
+    "key": "WEIGHTED_SPIDERMAN_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Spiderman Push-up"
+  },
+  {
+    "key": "WEIGHTED_STACKED_FEET_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Stacked-feet Push-up"
+  },
+  {
+    "key": "WEIGHTED_STAGGERED_HANDS_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Staggered-hands Push-up"
+  },
+  {
+    "key": "WEIGHTED_SUSPENDED_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Suspended Push-up"
+  },
+  {
+    "key": "WEIGHTED_SWISS_BALL_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Swiss Ball Push-up"
+  },
+  {
+    "key": "WEIGHTED_SWISS_BALL_PUSH_UP_PLUS",
+    "category": "PUSH_UP",
+    "label": "Weighted Swiss Ball Push-up Plus"
+  },
+  {
+    "key": "WEIGHTED_TRIPLE_STOP_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Triple-stop Push-up"
+  },
+  {
+    "key": "WEIGHTED_T_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted T Push-up"
+  },
+  {
+    "key": "WEIGHTED_WIDE_HANDS_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Weighted Wide-hands Push-up"
+  },
+  {
+    "key": "WIDE_GRIP_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Wide-grip Push-up"
+  },
+  {
+    "key": "WIDE_HANDS_PUSH_UP",
+    "category": "PUSH_UP",
+    "label": "Wide-hands Push-up"
+  },
+  {
+    "key": "ALTERNATING_DUMBBELL_ROW",
+    "category": "ROW",
+    "label": "Alternating Dumbbell Row"
+  },
+  {
+    "key": "BANDED_FACE_PULLS",
+    "category": "ROW",
+    "label": "Banded Face Pulls"
+  },
+  {
+    "key": "BARBELL_ROW",
+    "category": "ROW",
+    "label": "Barbell Row"
+  },
+  {
+    "key": "BARBELL_STRAIGHT_LEG_DEADLIFT_TO_ROW",
+    "category": "ROW",
+    "label": "Barbell Straight-leg Deadlift to Row"
+  },
+  {
+    "key": "BENT_OVER_ROW_WITH_BARBELL",
+    "category": "ROW",
+    "label": "Bent-over Row with Barbell"
+  },
+  {
+    "key": "BENT_OVER_ROW_WITH_DUMBELL",
+    "category": "ROW",
+    "label": "Bent-over Row with Dumbbell"
+  },
+  {
+    "key": "CABLE_ROW_STANDING",
+    "category": "ROW",
+    "label": "Cable Row Standing"
+  },
+  {
+    "key": "CHEST_SUPPORTED_DUMBBELL_ROW",
+    "category": "ROW",
+    "label": "Chest Supported Dumbbell Row"
+  },
+  {
+    "key": "DECLINE_RING_ROW",
+    "category": "ROW",
+    "label": "Decline Ring Row"
+  },
+  {
+    "key": "DUMBBELL_ROW",
+    "category": "ROW",
+    "label": "Dumbbell Row"
+  },
+  {
+    "key": "ELEVATED_FEET_INVERTED_ROW",
+    "category": "ROW",
+    "label": "Elevated-feet Inverted Row"
+  },
+  {
+    "key": "ELEVATED_RING_ROW",
+    "category": "ROW",
+    "label": "Elevated Ring Row"
+  },
+  {
+    "key": "FACE_PULL",
+    "category": "ROW",
+    "label": "Face Pull"
+  },
+  {
+    "key": "FACE_PULL_WITH_EXTERNAL_ROTATION",
+    "category": "ROW",
+    "label": "Face Pull with External Rotation"
+  },
+  {
+    "key": "INDOOR_ROW",
+    "category": "ROW",
+    "label": "Rowing Machine"
+  },
+  {
+    "key": "INVERTED_ROW",
+    "category": "ROW",
+    "label": "Inverted Row"
+  },
+  {
+    "key": "INVERTED_ROW_WITH_FEET_ON_SWISS_BALL",
+    "category": "ROW",
+    "label": "Inverted Row with Feet on Swiss Ball"
+  },
+  {
+    "key": "KETTLEBELL_ROW",
+    "category": "ROW",
+    "label": "Kettlebell Row"
+  },
+  {
+    "key": "MODIFIED_INVERTED_ROW",
+    "category": "ROW",
+    "label": "Modified Inverted Row"
+  },
+  {
+    "key": "NEUTRAL_GRIP_ALTERNATING_DUMBBELL_ROW",
+    "category": "ROW",
+    "label": "Neutral-grip Alternating Dumbbell Row"
+  },
+  {
+    "key": "ONE_ARM_BENT_OVER_ROW",
+    "category": "ROW",
+    "label": "One-arm Bent-over Row"
+  },
+  {
+    "key": "ONE_LEGGED_DUMBBELL_ROW",
+    "category": "ROW",
+    "label": "One-legged Dumbbell Row"
+  },
+  {
+    "key": "RENEGADE_ROW",
+    "category": "ROW",
+    "label": "Renegade Row"
+  },
+  {
+    "key": "REVERSE_GRIP_BARBELL_ROW",
+    "category": "ROW",
+    "label": "Reverse-grip Barbell Row"
+  },
+  {
+    "key": "RING_ROW",
+    "category": "ROW",
+    "label": "Ring Row"
+  },
+  {
+    "key": "ROPE_HANDLE_CABLE_ROW",
+    "category": "ROW",
+    "label": "Rope-handle Cable Row"
+  },
+  {
+    "key": "ROW",
+    "category": "ROW",
+    "label": "Row"
+  },
+  {
+    "key": "SEATED_CABLE_ROW",
+    "category": "ROW",
+    "label": "Seated Cable Row"
+  },
+  {
+    "key": "SEATED_DUMBBELL_ROW",
+    "category": "ROW",
+    "label": "Seated Dumbbell Row"
+  },
+  {
+    "key": "SEATED_UNDERHAND_GRIP_CABLE_ROW",
+    "category": "ROW",
+    "label": "Seated Underhand-grip Cable Row"
+  },
+  {
+    "key": "SINGLE_ARM_CABLE_ROW",
+    "category": "ROW",
+    "label": "Single-arm Cable Row"
+  },
+  {
+    "key": "SINGLE_ARM_CABLE_ROW_AND_ROTATION",
+    "category": "ROW",
+    "label": "Single-arm Cable Row and Rotation"
+  },
+  {
+    "key": "SINGLE_ARM_INVERTED_ROW",
+    "category": "ROW",
+    "label": "Single-arm Inverted Row"
+  },
+  {
+    "key": "SINGLE_ARM_NEUTRAL_GRIP_DUMBBELL_ROW",
+    "category": "ROW",
+    "label": "Single-arm Neutral-grip Dumbbell Row"
+  },
+  {
+    "key": "SINGLE_ARM_NEUTRAL_GRIP_DUMBBELL_ROW_AND_ROTATION",
+    "category": "ROW",
+    "label": "Single-arm Neutral-grip Dumbbell Row and Rotation"
+  },
+  {
+    "key": "SUSPENDED_INVERTED_ROW",
+    "category": "ROW",
+    "label": "Suspended Inverted Row"
+  },
+  {
+    "key": "TOWEL_GRIP_INVERTED_ROW",
+    "category": "ROW",
+    "label": "Towel-grip Inverted Row"
+  },
+  {
+    "key": "TRX_INVERTED_ROW",
+    "category": "ROW",
+    "label": "TRX Inverted Row"
+  },
+  {
+    "key": "T_BAR_ROW",
+    "category": "ROW",
+    "label": "T-Bar Row"
+  },
+  {
+    "key": "UNDERHAND_GRIP_CABLE_ROW",
+    "category": "ROW",
+    "label": "Underhand-grip Cable Row"
+  },
+  {
+    "key": "V_GRIP_CABLE_ROW",
+    "category": "ROW",
+    "label": "V-grip Cable Row"
+  },
+  {
+    "key": "WEIGHTED_ELEVATED_FEET_INVERTED_ROW",
+    "category": "ROW",
+    "label": "Weighted Elevated-feet Inverted Row"
+  },
+  {
+    "key": "WEIGHTED_INVERTED_ROW",
+    "category": "ROW",
+    "label": "Weighted Inverted Row"
+  },
+  {
+    "key": "WEIGHTED_INVERTED_ROW_WITH_FEET_ON_SWISS_BALL",
+    "category": "ROW",
+    "label": "Weighted Inverted Row with Feet on Swiss Ball"
+  },
+  {
+    "key": "WEIGHTED_MODIFIED_INVERTED_ROW",
+    "category": "ROW",
+    "label": "Weighted Modified Inverted Row"
+  },
+  {
+    "key": "WEIGHTED_ROW",
+    "category": "ROW",
+    "label": "Weighted Row"
+  },
+  {
+    "key": "WEIGHTED_SINGLE_ARM_INVERTED_ROW",
+    "category": "ROW",
+    "label": "Weighted Single-arm Inverted Row"
+  },
+  {
+    "key": "WEIGHTED_SUSPENDED_INVERTED_ROW",
+    "category": "ROW",
+    "label": "Weighted Suspended Inverted Row"
+  },
+  {
+    "key": "WEIGHTED_TOWEL_GRIP_INVERTED_ROW",
+    "category": "ROW",
+    "label": "Weighted Towel-grip Inverted Row"
+  },
+  {
+    "key": "WEIGHTED_TRX_INVERTED_ROW",
+    "category": "ROW",
+    "label": "Weighted TRX Inverted Row"
+  },
+  {
+    "key": "WIDE_GRIP_SEATED_CABLE_ROW",
+    "category": "ROW",
+    "label": "Wide-grip Seated Cable Row"
+  },
+  {
+    "key": "JOG",
+    "category": "RUN",
+    "label": "Jog"
+  },
+  {
+    "key": "RUN",
+    "category": "RUN",
+    "label": "Run"
+  },
+  {
+    "key": "RUN_OR_WALK",
+    "category": "RUN",
+    "label": "Run or Walk"
+  },
+  {
+    "key": "SPRINT",
+    "category": "RUN",
+    "label": "Sprint"
+  },
+  {
+    "key": "WALK",
+    "category": "RUN",
+    "label": "Walk"
+  },
+  {
+    "key": "INDOOR_TRACK_RUN",
+    "category": "RUN_INDOOR",
+    "label": "Indoor Track Run"
+  },
+  {
+    "key": "RUN_INDOOR",
+    "category": "RUN_INDOOR",
+    "label": "Run Indoor"
+  },
+  {
+    "key": "TREADMILL",
+    "category": "RUN_INDOOR",
+    "label": "Treadmill"
+  },
+  {
+    "key": "AROUND_THE_WORLD",
+    "category": "SANDBAG",
+    "label": "Sandbag Around the World"
+  },
+  {
+    "key": "BACK_SQUAT",
+    "category": "SANDBAG",
+    "label": "Sandbag Back Squat"
+  },
+  {
+    "key": "BEAR_CRAWL_PULL_THROUGH",
+    "category": "SANDBAG",
+    "label": "Sandbag Bear Crawl Pull-through"
+  },
+  {
+    "key": "BEAR_HUG_SQUAT",
+    "category": "SANDBAG",
+    "label": "Sandbag Bear Hug Squat"
+  },
+  {
+    "key": "CLEAN",
+    "category": "SANDBAG",
+    "label": "Sandbag Clean"
+  },
+  {
+    "key": "CLEAN_AND_PRESS",
+    "category": "SANDBAG",
+    "label": "Sandbag Clean and Press"
+  },
+  {
+    "key": "CURL",
+    "category": "SANDBAG",
+    "label": "Sandbag Curl"
+  },
+  {
+    "key": "FRONT_CARRY",
+    "category": "SANDBAG",
+    "label": "Sandbag Front Carry"
+  },
+  {
+    "key": "FRONT_SQUAT",
+    "category": "SANDBAG",
+    "label": "Sandbag Front Squat"
+  },
+  {
+    "key": "LUNGE",
+    "category": "SANDBAG",
+    "label": "Sandbag Lunge"
+  },
+  {
+    "key": "OVERHEAD_PRESS",
+    "category": "SANDBAG",
+    "label": "Sandbag Overhead Press"
+  },
+  {
+    "key": "PLANK_PULL_THROUGH",
+    "category": "SANDBAG",
+    "label": "Sandbag Plank Pull-through"
+  },
+  {
+    "key": "ROTATIONAL_LUNGE",
+    "category": "SANDBAG",
+    "label": "Sandbag Rotational Lunge"
+  },
+  {
+    "key": "ROW",
+    "category": "SANDBAG",
+    "label": "Sandbag Row"
+  },
+  {
+    "key": "RUSSIAN_TWIST",
+    "category": "SANDBAG",
+    "label": "Sandbag Russian Twist"
+  },
+  {
+    "key": "SANDBAG",
+    "category": "SANDBAG",
+    "label": "Sandbag"
+  },
+  {
+    "key": "SHOULDERING",
+    "category": "SANDBAG",
+    "label": "Sandbag Shouldering"
+  },
+  {
+    "key": "SHOVELING",
+    "category": "SANDBAG",
+    "label": "Sandbag Shoveling"
+  },
+  {
+    "key": "SIDE_LUNGE",
+    "category": "SANDBAG",
+    "label": "Sandbag Side Lunge"
+  },
+  {
+    "key": "SPRINT",
+    "category": "SANDBAG",
+    "label": "Sandbag Sprint"
+  },
+  {
+    "key": "ZERCHER_SQUAT",
+    "category": "SANDBAG",
+    "label": "Sandbag Zercher Squat"
+  },
+  {
+    "key": "ALTERNATING_DUMBBELL_SHOULDER_PRESS",
+    "category": "SHOULDER_PRESS",
+    "label": "Alternating Dumbbell Shoulder Press"
+  },
+  {
+    "key": "ARNOLD_PRESS",
+    "category": "SHOULDER_PRESS",
+    "label": "Arnold Press"
+  },
+  {
+    "key": "BARBELL_FRONT_SQUAT_TO_PUSH_PRESS",
+    "category": "SHOULDER_PRESS",
+    "label": "Barbell Front Squat to Push Press"
+  },
+  {
+    "key": "BARBELL_PUSH_PRESS",
+    "category": "SHOULDER_PRESS",
+    "label": "Barbell Push Press"
+  },
+  {
+    "key": "BARBELL_SHOULDER_PRESS",
+    "category": "SHOULDER_PRESS",
+    "label": "Barbell Shoulder Press"
+  },
+  {
+    "key": "DEAD_CURL_PRESS",
+    "category": "SHOULDER_PRESS",
+    "label": "Dead-curl Press"
+  },
+  {
+    "key": "DUMBBELL_ALTERNATING_SHOULDER_PRESS_AND_TWIST",
+    "category": "SHOULDER_PRESS",
+    "label": "Dumbbell Alternating Shoulder Press and Twist"
+  },
+  {
+    "key": "DUMBBELL_FRONT_RAISE",
+    "category": "SHOULDER_PRESS",
+    "label": "Dumbbell Front Raise"
+  },
+  {
+    "key": "DUMBBELL_HAMMER_CURL_TO_LUNGE_TO_PRESS",
+    "category": "SHOULDER_PRESS",
+    "label": "Dumbbell Hammer Curl to Lunge to Press"
+  },
+  {
+    "key": "DUMBBELL_PUSH_PRESS",
+    "category": "SHOULDER_PRESS",
+    "label": "Dumbbell Push Press"
+  },
+  {
+    "key": "DUMBBELL_SHOULDER_PRESS",
+    "category": "SHOULDER_PRESS",
+    "label": "Dumbbell Shoulder Press"
+  },
+  {
+    "key": "FLOOR_INVERTED_SHOULDER_PRESS",
+    "category": "SHOULDER_PRESS",
+    "label": "Floor Inverted Shoulder Press"
+  },
+  {
+    "key": "INVERTED_SHOULDER_PRESS",
+    "category": "SHOULDER_PRESS",
+    "label": "Inverted Shoulder Press"
+  },
+  {
+    "key": "MILITARY_PRESS",
+    "category": "SHOULDER_PRESS",
+    "label": "Military Press"
+  },
+  {
+    "key": "ONE_ARM_PUSH_PRESS",
+    "category": "SHOULDER_PRESS",
+    "label": "One-arm Push Press"
+  },
+  {
+    "key": "OVERHEAD_BARBELL_PRESS",
+    "category": "SHOULDER_PRESS",
+    "label": "Overhead Barbell Press"
+  },
+  {
+    "key": "OVERHEAD_DUMBBELL_PRESS",
+    "category": "SHOULDER_PRESS",
+    "label": "Overhead Dumbbell Press"
+  },
+  {
+    "key": "SEATED_BARBELL_SHOULDER_PRESS",
+    "category": "SHOULDER_PRESS",
+    "label": "Seated Barbell Shoulder Press"
+  },
+  {
+    "key": "SEATED_DUMBBELL_SHOULDER_PRESS",
+    "category": "SHOULDER_PRESS",
+    "label": "Seated Dumbbell Shoulder Press"
+  },
+  {
+    "key": "SHOULDER_PRESS",
+    "category": "SHOULDER_PRESS",
+    "label": "Shoulder Press"
+  },
+  {
+    "key": "SINGLE_ARM_DUMBBELL_SHOULDER_PRESS",
+    "category": "SHOULDER_PRESS",
+    "label": "Single-arm Dumbbell Shoulder Press"
+  },
+  {
+    "key": "SINGLE_ARM_STEP_UP_AND_PRESS",
+    "category": "SHOULDER_PRESS",
+    "label": "Single-arm Step-up and Press"
+  },
+  {
+    "key": "SMITH_MACHINE_OVERHEAD_PRESS",
+    "category": "SHOULDER_PRESS",
+    "label": "Smith Machine Overhead Press"
+  },
+  {
+    "key": "SPLIT_STANCE_HAMMER_CURL_TO_PRESS",
+    "category": "SHOULDER_PRESS",
+    "label": "Split-stance Hammer Curl to Press"
+  },
+  {
+    "key": "STRICT_PRESS",
+    "category": "SHOULDER_PRESS",
+    "label": "Strict Press"
+  },
+  {
+    "key": "SWISS_BALL_DUMBBELL_SHOULDER_PRESS",
+    "category": "SHOULDER_PRESS",
+    "label": "Swiss Ball Dumbbell Shoulder Press"
+  },
+  {
+    "key": "WEIGHTED_FLOOR_INVERTED_SHOULDER_PRESS",
+    "category": "SHOULDER_PRESS",
+    "label": "Weighted Floor Inverted Shoulder Press"
+  },
+  {
+    "key": "WEIGHTED_INVERTED_SHOULDER_PRESS",
+    "category": "SHOULDER_PRESS",
+    "label": "Weighted Inverted Shoulder Press"
+  },
+  {
+    "key": "WEIGHT_PLATE_FRONT_RAISE",
+    "category": "SHOULDER_PRESS",
+    "label": "Weight-plate Front Raise"
+  },
+  {
+    "key": "BAND_EXTERNAL_ROTATION",
+    "category": "SHOULDER_STABILITY",
+    "label": "Band External Rotation"
+  },
+  {
+    "key": "BAND_INTERNAL_ROTATION",
+    "category": "SHOULDER_STABILITY",
+    "label": "Band Internal Rotation"
+  },
+  {
+    "key": "BENT_ARM_LATERAL_RAISE_AND_EXTERNAL_ROTATION",
+    "category": "SHOULDER_STABILITY",
+    "label": "Bent-arm Lateral Raise and External Rotation"
+  },
+  {
+    "key": "CABLE_EXTERNAL_ROTATION",
+    "category": "SHOULDER_STABILITY",
+    "label": "Cable External Rotation"
+  },
+  {
+    "key": "CABLE_INTERNAL_ROTATION",
+    "category": "SHOULDER_STABILITY",
+    "label": "Cable Internal Rotation"
+  },
+  {
+    "key": "DUMBBELL_FACE_PULL_WITH_EXTERNAL_ROTATION",
+    "category": "SHOULDER_STABILITY",
+    "label": "Dumbbell Face Pull with External Rotation"
+  },
+  {
+    "key": "FLOOR_I_RAISE",
+    "category": "SHOULDER_STABILITY",
+    "label": "Floor I Raise"
+  },
+  {
+    "key": "FLOOR_T_RAISE",
+    "category": "SHOULDER_STABILITY",
+    "label": "Floor T Raise"
+  },
+  {
+    "key": "FLOOR_Y_RAISE",
+    "category": "SHOULDER_STABILITY",
+    "label": "Floor Y Raise"
+  },
+  {
+    "key": "INCLINE_I_RAISE",
+    "category": "SHOULDER_STABILITY",
+    "label": "Incline I Raise"
+  },
+  {
+    "key": "INCLINE_L_RAISE",
+    "category": "SHOULDER_STABILITY",
+    "label": "Incline L Raise"
+  },
+  {
+    "key": "INCLINE_T_RAISE",
+    "category": "SHOULDER_STABILITY",
+    "label": "Incline T Raise"
+  },
+  {
+    "key": "INCLINE_W_RAISE",
+    "category": "SHOULDER_STABILITY",
+    "label": "Incline W Raise"
+  },
+  {
+    "key": "INCLINE_Y_RAISE",
+    "category": "SHOULDER_STABILITY",
+    "label": "Incline Y Raise"
+  },
+  {
+    "key": "LYING_EXTERNAL_ROTATION",
+    "category": "SHOULDER_STABILITY",
+    "label": "Lying External Rotation"
+  },
+  {
+    "key": "LYING_INTERNAL_ROTATION",
+    "category": "SHOULDER_STABILITY",
+    "label": "Lying Internal Rotation"
+  },
+  {
+    "key": "SEATED_DUMBBELL_EXTERNAL_ROTATION",
+    "category": "SHOULDER_STABILITY",
+    "label": "Seated Dumbbell External Rotation"
+  },
+  {
+    "key": "SEATED_DUMBBELL_INTERNAL_ROTATION",
+    "category": "SHOULDER_STABILITY",
+    "label": "Seated Dumbbell Internal Rotation"
+  },
+  {
+    "key": "SHOULDER_STABILITY",
+    "category": "SHOULDER_STABILITY",
+    "label": "Shoulder Stability"
+  },
+  {
+    "key": "STANDING_L_RAISE",
+    "category": "SHOULDER_STABILITY",
+    "label": "Standing L Raise"
+  },
+  {
+    "key": "SWISS_BALL_I_RAISE",
+    "category": "SHOULDER_STABILITY",
+    "label": "Swiss Ball I Raise"
+  },
+  {
+    "key": "SWISS_BALL_T_RAISE",
+    "category": "SHOULDER_STABILITY",
+    "label": "Swiss Ball T Raise"
+  },
+  {
+    "key": "SWISS_BALL_W_RAISE",
+    "category": "SHOULDER_STABILITY",
+    "label": "Swiss Ball W Raise"
+  },
+  {
+    "key": "SWISS_BALL_Y_RAISE",
+    "category": "SHOULDER_STABILITY",
+    "label": "Swiss Ball Y Raise"
+  },
+  {
+    "key": "WEIGHTED_FLOOR_I_RAISE",
+    "category": "SHOULDER_STABILITY",
+    "label": "Weighted Floor I Raise"
+  },
+  {
+    "key": "WEIGHTED_FLOOR_T_RAISE",
+    "category": "SHOULDER_STABILITY",
+    "label": "Weighted Floor T Raise"
+  },
+  {
+    "key": "WEIGHTED_FLOOR_Y_RAISE",
+    "category": "SHOULDER_STABILITY",
+    "label": "Weighted Floor Y Raise"
+  },
+  {
+    "key": "WEIGHTED_INCLINE_I_RAISE",
+    "category": "SHOULDER_STABILITY",
+    "label": "Weighted Incline I Raise"
+  },
+  {
+    "key": "WEIGHTED_INCLINE_L_RAISE",
+    "category": "SHOULDER_STABILITY",
+    "label": "Weighted Incline L Raise"
+  },
+  {
+    "key": "WEIGHTED_INCLINE_T_RAISE",
+    "category": "SHOULDER_STABILITY",
+    "label": "Weighted Incline T Raise"
+  },
+  {
+    "key": "WEIGHTED_INCLINE_W_RAISE",
+    "category": "SHOULDER_STABILITY",
+    "label": "Weighted Incline W Raise"
+  },
+  {
+    "key": "WEIGHTED_INCLINE_Y_RAISE",
+    "category": "SHOULDER_STABILITY",
+    "label": "Weighted Incline Y Raise"
+  },
+  {
+    "key": "WEIGHTED_SWISS_BALL_I_RAISE",
+    "category": "SHOULDER_STABILITY",
+    "label": "Weighted Swiss Ball I Raise"
+  },
+  {
+    "key": "WEIGHTED_SWISS_BALL_T_RAISE",
+    "category": "SHOULDER_STABILITY",
+    "label": "Weighted Swiss Ball T Raise"
+  },
+  {
+    "key": "WEIGHTED_SWISS_BALL_W_RAISE",
+    "category": "SHOULDER_STABILITY",
+    "label": "Weighted Swiss Ball W Raise"
+  },
+  {
+    "key": "WEIGHTED_SWISS_BALL_Y_RAISE",
+    "category": "SHOULDER_STABILITY",
+    "label": "Weighted Swiss Ball Y Raise"
+  },
+  {
+    "key": "_90_DEGREE_CABLE_EXTERNAL_ROTATION",
+    "category": "SHOULDER_STABILITY",
+    "label": "90-degree Cable External Rotation"
+  },
+  {
+    "key": "BARBELL_JUMP_SHRUG",
+    "category": "SHRUG",
+    "label": "Barbell Jump Shrug"
+  },
+  {
+    "key": "BARBELL_SHRUG",
+    "category": "SHRUG",
+    "label": "Barbell Shrug"
+  },
+  {
+    "key": "BARBELL_UPRIGHT_ROW",
+    "category": "SHRUG",
+    "label": "Barbell Upright Row"
+  },
+  {
+    "key": "BEHIND_THE_BACK_SHRUG",
+    "category": "SHRUG",
+    "label": "Behind-the-Back Shrug"
+  },
+  {
+    "key": "BEHIND_THE_BACK_SMITH_MACHINE_SHRUG",
+    "category": "SHRUG",
+    "label": "Behind-the-Back Smith Machine Shrug"
+  },
+  {
+    "key": "DUMBBELL_JUMP_SHRUG",
+    "category": "SHRUG",
+    "label": "Dumbbell Jump Shrug"
+  },
+  {
+    "key": "DUMBBELL_SHRUG",
+    "category": "SHRUG",
+    "label": "Dumbbell Shrug"
+  },
+  {
+    "key": "DUMBBELL_UPRIGHT_ROW",
+    "category": "SHRUG",
+    "label": "Dumbbell Upright Row"
+  },
+  {
+    "key": "INCLINE_DUMBBELL_SHRUG",
+    "category": "SHRUG",
+    "label": "Incline Dumbbell Shrug"
+  },
+  {
+    "key": "OVERHEAD_BARBELL_SHRUG",
+    "category": "SHRUG",
+    "label": "Overhead Barbell Shrug"
+  },
+  {
+    "key": "OVERHEAD_DUMBBELL_SHRUG",
+    "category": "SHRUG",
+    "label": "Overhead Dumbbell Shrug"
+  },
+  {
+    "key": "SCAPTION_AND_SHRUG",
+    "category": "SHRUG",
+    "label": "Scaption and Shrug"
+  },
+  {
+    "key": "SCAPULAR_RETRACTION",
+    "category": "SHRUG",
+    "label": "Scapular Retraction"
+  },
+  {
+    "key": "SERRATUS_CHAIR_SHRUG",
+    "category": "SHRUG",
+    "label": "Serratus Chair Shrug"
+  },
+  {
+    "key": "SERRATUS_SHRUG",
+    "category": "SHRUG",
+    "label": "Serratus Shrug"
+  },
+  {
+    "key": "SHRUG",
+    "category": "SHRUG",
+    "label": "Shrug"
+  },
+  {
+    "key": "UPRIGHT_ROW",
+    "category": "SHRUG",
+    "label": "Upright Row"
+  },
+  {
+    "key": "WEIGHTED_SERRATUS_CHAIR_SHRUG",
+    "category": "SHRUG",
+    "label": "Weighted Serratus Chair Shrug"
+  },
+  {
+    "key": "WEIGHTED_SERRATUS_SHRUG",
+    "category": "SHRUG",
+    "label": "Weighted Serratus Shrug"
+  },
+  {
+    "key": "WIDE_GRIP_BARBELL_SHRUG",
+    "category": "SHRUG",
+    "label": "Wide-grip Barbell Shrug"
+  },
+  {
+    "key": "WIDE_GRIP_JUMP_SHRUG",
+    "category": "SHRUG",
+    "label": "Wide-grip Jump Shrug"
+  },
+  {
+    "key": "ALTERNATING_SIT_UP",
+    "category": "SIT_UP",
+    "label": "Alternating Sit-up"
+  },
+  {
+    "key": "BENT_KNEE_V_UP",
+    "category": "SIT_UP",
+    "label": "Bent-knee V-up"
+  },
+  {
+    "key": "BUTTERFLY_SIT_UP",
+    "category": "SIT_UP",
+    "label": "Butterfly Sit-up"
+  },
+  {
+    "key": "CROSSED_ARMS_SIT_UP",
+    "category": "SIT_UP",
+    "label": "Crossed-arms Sit-up"
+  },
+  {
+    "key": "CROSS_PUNCH_ROLL_UP",
+    "category": "SIT_UP",
+    "label": "Cross Punch Roll-up"
+  },
+  {
+    "key": "GET_UP_SIT_UP",
+    "category": "SIT_UP",
+    "label": "Get-up Sit-up"
+  },
+  {
+    "key": "GHD_SIT_UPS",
+    "category": "SIT_UP",
+    "label": "GHD Sit-ups"
+  },
+  {
+    "key": "HOVERING_SIT_UP",
+    "category": "SIT_UP",
+    "label": "Hovering Sit-up"
+  },
+  {
+    "key": "KETTLEBELL_SIT_UP",
+    "category": "SIT_UP",
+    "label": "Kettlebell Sit-up"
+  },
+  {
+    "key": "MEDICINE_BALL_ALTERNATING_V_UP",
+    "category": "SIT_UP",
+    "label": "Medicine Ball Alternating V-up"
+  },
+  {
+    "key": "MEDICINE_BALL_SIT_UP",
+    "category": "SIT_UP",
+    "label": "Medicine Ball Sit-up"
+  },
+  {
+    "key": "MEDICINE_BALL_V_UP",
+    "category": "SIT_UP",
+    "label": "Medicine Ball V-up"
+  },
+  {
+    "key": "MODIFIED_SIT_UP",
+    "category": "SIT_UP",
+    "label": "Modified Sit-up"
+  },
+  {
+    "key": "NEGATIVE_SIT_UP",
+    "category": "SIT_UP",
+    "label": "Negative Sit-up"
+  },
+  {
+    "key": "ONE_ARM_FULL_SIT_UP",
+    "category": "SIT_UP",
+    "label": "One-arm Full Sit-up"
+  },
+  {
+    "key": "RECLINING_CIRCLE",
+    "category": "SIT_UP",
+    "label": "Reclining Circle"
+  },
+  {
+    "key": "REVERSE_CURL_UP",
+    "category": "SIT_UP",
+    "label": "Reverse Curl-up"
+  },
+  {
+    "key": "RUSSIAN_TWIST_ON_SWISS_BALL",
+    "category": "SIT_UP",
+    "label": "Russian Twist on Swiss Ball"
+  },
+  {
+    "key": "SINGLE_LEG_SWISS_BALL_JACKKNIFE",
+    "category": "SIT_UP",
+    "label": "Single-leg Swiss Ball Jackknife"
+  },
+  {
+    "key": "SIT_UP",
+    "category": "SIT_UP",
+    "label": "Sit-up"
+  },
+  {
+    "key": "SIT_UP_TURKISH_GET_UP",
+    "category": "SIT_UP",
+    "label": "Sit-up Turkish Get-up"
+  },
+  {
+    "key": "THE_TEASER",
+    "category": "SIT_UP",
+    "label": "The Teaser"
+  },
+  {
+    "key": "THE_TEASER_WEIGHTED",
+    "category": "SIT_UP",
+    "label": "The Teaser, Weighted"
+  },
+  {
+    "key": "THREE_PART_ROLL_DOWN",
+    "category": "SIT_UP",
+    "label": "Three-part Roll-down"
+  },
+  {
+    "key": "V_UP",
+    "category": "SIT_UP",
+    "label": "V-up"
+  },
+  {
+    "key": "WEIGHTED_ALTERNATING_SIT_UP",
+    "category": "SIT_UP",
+    "label": "Weighted Alternating Sit-up"
+  },
+  {
+    "key": "WEIGHTED_BENT_KNEE_V_UP",
+    "category": "SIT_UP",
+    "label": "Weighted Bent-knee V-up"
+  },
+  {
+    "key": "WEIGHTED_BUTTERFLY_SITUP",
+    "category": "SIT_UP",
+    "label": "Weighted Butterfly Sit-up"
+  },
+  {
+    "key": "WEIGHTED_CROSSED_ARMS_SIT_UP",
+    "category": "SIT_UP",
+    "label": "Weighted Crossed-arms Sit-up"
+  },
+  {
+    "key": "WEIGHTED_CROSS_PUNCH_ROLL_UP",
+    "category": "SIT_UP",
+    "label": "Weighted Cross Punch Roll-up"
+  },
+  {
+    "key": "WEIGHTED_GET_UP_SIT_UP",
+    "category": "SIT_UP",
+    "label": "Weighted Get-up Sit-up"
+  },
+  {
+    "key": "WEIGHTED_HOVERING_SIT_UP",
+    "category": "SIT_UP",
+    "label": "Weighted Hovering Sit-up"
+  },
+  {
+    "key": "WEIGHTED_RECLINING_CIRCLE",
+    "category": "SIT_UP",
+    "label": "Weighted Reclining Circle"
+  },
+  {
+    "key": "WEIGHTED_REVERSE_CURL_UP",
+    "category": "SIT_UP",
+    "label": "Weighted Reverse Curl-up"
+  },
+  {
+    "key": "WEIGHTED_RUSSIAN_TWIST_ON_SWISS_BALL",
+    "category": "SIT_UP",
+    "label": "Weighted Russian Twist on Swiss Ball"
+  },
+  {
+    "key": "WEIGHTED_SINGLE_LEG_SWISS_BALL_JACKKNIFE",
+    "category": "SIT_UP",
+    "label": "Weighted Single-leg Swiss Ball Jackknife"
+  },
+  {
+    "key": "WEIGHTED_SIT_UP",
+    "category": "SIT_UP",
+    "label": "Weighted Sit-up"
+  },
+  {
+    "key": "WEIGHTED_THREE_PART_ROLL_DOWN",
+    "category": "SIT_UP",
+    "label": "Weighted Three-part Roll-down"
+  },
+  {
+    "key": "WEIGHTED_V_UP",
+    "category": "SIT_UP",
+    "label": "Weighted V-up"
+  },
+  {
+    "key": "WEIGHTED_X_ABS",
+    "category": "SIT_UP",
+    "label": "Weighted X Abs"
+  },
+  {
+    "key": "X_ABS",
+    "category": "SIT_UP",
+    "label": "X Abs"
+  },
+  {
+    "key": "BACKWARD_DRAG",
+    "category": "SLED",
+    "label": "Sled Backward Drag"
+  },
+  {
+    "key": "CHEST_PRESS",
+    "category": "SLED",
+    "label": "Sled Chest Press"
+  },
+  {
+    "key": "FORWARD_DRAG",
+    "category": "SLED",
+    "label": "Sled Forward Drag"
+  },
+  {
+    "key": "LOW_PUSH",
+    "category": "SLED",
+    "label": "Sled Low Push"
+  },
+  {
+    "key": "PUSH",
+    "category": "SLED",
+    "label": "Sled Push"
+  },
+  {
+    "key": "ROW",
+    "category": "SLED",
+    "label": "Sled Row"
+  },
+  {
+    "key": "SLED",
+    "category": "SLED",
+    "label": "Sled"
+  },
+  {
+    "key": "HAMMER_SLAM",
+    "category": "SLEDGE_HAMMER",
+    "label": "Sledge Hammer Slam"
+  },
+  {
+    "key": "LATERAL_SWING",
+    "category": "SLEDGE_HAMMER",
+    "label": "Sledge Hammer Lateral Swing"
+  },
+  {
+    "key": "SLEDGE_HAMMER",
+    "category": "SLEDGE_HAMMER",
+    "label": "Sledge Hammer"
+  },
+  {
+    "key": "AIR_SQUAT",
+    "category": "SQUAT",
+    "label": "Air Squat"
+  },
+  {
+    "key": "ALTERNATING_BOX_DUMBBELL_STEP_UPS",
+    "category": "SQUAT",
+    "label": "Alternating Box Dumbbell Step-ups"
+  },
+  {
+    "key": "BACK_SQUATS",
+    "category": "SQUAT",
+    "label": "Back Squats"
+  },
+  {
+    "key": "BACK_SQUAT_WITH_BODY_BAR",
+    "category": "SQUAT",
+    "label": "Back Squat with Body Bar"
+  },
+  {
+    "key": "BALANCING_SQUAT",
+    "category": "SQUAT",
+    "label": "Balancing Squat"
+  },
+  {
+    "key": "BARBELL_BACK_SQUAT",
+    "category": "SQUAT",
+    "label": "Barbell Back Squat"
+  },
+  {
+    "key": "BARBELL_BOX_SQUAT",
+    "category": "SQUAT",
+    "label": "Barbell Box Squat"
+  },
+  {
+    "key": "BARBELL_FRONT_SQUAT",
+    "category": "SQUAT",
+    "label": "Barbell Front Squat"
+  },
+  {
+    "key": "BARBELL_HACK_SQUAT",
+    "category": "SQUAT",
+    "label": "Barbell Hack Squat"
+  },
+  {
+    "key": "BARBELL_HANG_SQUAT_SNATCH",
+    "category": "SQUAT",
+    "label": "Barbell Hang Squat Snatch"
+  },
+  {
+    "key": "BARBELL_LATERAL_STEP_UP",
+    "category": "SQUAT",
+    "label": "Barbell Lateral Step-up"
+  },
+  {
+    "key": "BARBELL_QUARTER_SQUAT",
+    "category": "SQUAT",
+    "label": "Barbell Quarter Squat"
+  },
+  {
+    "key": "BARBELL_SIFF_SQUAT",
+    "category": "SQUAT",
+    "label": "Barbell Siff Squat"
+  },
+  {
+    "key": "BARBELL_SQUAT_SNATCH",
+    "category": "SQUAT",
+    "label": "Barbell Squat Snatch"
+  },
+  {
+    "key": "BARBELL_SQUAT_WITH_HEELS_RAISED",
+    "category": "SQUAT",
+    "label": "Barbell Squat with Heels Raised"
+  },
+  {
+    "key": "BARBELL_STEPOVER",
+    "category": "SQUAT",
+    "label": "Barbell Step-over"
+  },
+  {
+    "key": "BARBELL_STEP_UP",
+    "category": "SQUAT",
+    "label": "Barbell Step-up"
+  },
+  {
+    "key": "BENCH_SQUAT_WITH_ROTATIONAL_CHOP",
+    "category": "SQUAT",
+    "label": "Bench Squat with Rotational Chop"
+  },
+  {
+    "key": "BODY_WEIGHT_WALL_SQUAT",
+    "category": "SQUAT",
+    "label": "Body-weight Wall Squat"
+  },
+  {
+    "key": "BOX_STEP_SQUAT",
+    "category": "SQUAT",
+    "label": "Box Step Squat"
+  },
+  {
+    "key": "BRACED_SQUAT",
+    "category": "SQUAT",
+    "label": "Braced Squat"
+  },
+  {
+    "key": "CROSSED_ARM_BARBELL_FRONT_SQUAT",
+    "category": "SQUAT",
+    "label": "Crossed-arm Barbell Front Squat"
+  },
+  {
+    "key": "CROSSOVER_DUMBBELL_STEP_UP",
+    "category": "SQUAT",
+    "label": "Crossover Dumbbell Step-up"
+  },
+  {
+    "key": "DUMBBELL_FRONT_SQUAT",
+    "category": "SQUAT",
+    "label": "Dumbbell Front Squat"
+  },
+  {
+    "key": "DUMBBELL_OVERHEAD_SQUAT_SINGLE_ARM",
+    "category": "SQUAT",
+    "label": "Dumbbell Overhead Squat Single-arm"
+  },
+  {
+    "key": "DUMBBELL_SPLIT_SQUAT",
+    "category": "SQUAT",
+    "label": "Dumbbell Split Squat"
+  },
+  {
+    "key": "DUMBBELL_SQUAT",
+    "category": "SQUAT",
+    "label": "Dumbbell Squat"
+  },
+  {
+    "key": "DUMBBELL_SQUAT_CLEAN",
+    "category": "SQUAT",
+    "label": "Dumbbell Squat Clean"
+  },
+  {
+    "key": "DUMBBELL_SQUAT_SNATCH",
+    "category": "SQUAT",
+    "label": "Dumbbell Squat Snatch"
+  },
+  {
+    "key": "DUMBBELL_STEPOVER",
+    "category": "SQUAT",
+    "label": "Dumbbell Step-over"
+  },
+  {
+    "key": "DUMBBELL_STEP_UP",
+    "category": "SQUAT",
+    "label": "Dumbbell Step-up"
+  },
+  {
+    "key": "DUMBBELL_THRUSTERS",
+    "category": "SQUAT",
+    "label": "Dumbbell Thrusters"
+  },
+  {
+    "key": "ELEVATED_SINGLE_LEG_SQUAT",
+    "category": "SQUAT",
+    "label": "Elevated Single-leg Squat"
+  },
+  {
+    "key": "FIGURE_FOUR_SQUATS",
+    "category": "SQUAT",
+    "label": "Figure Four Squats"
+  },
+  {
+    "key": "GOBLET_SQUAT",
+    "category": "SQUAT",
+    "label": "Goblet Squat"
+  },
+  {
+    "key": "KETTLEBELL_SQUAT",
+    "category": "SQUAT",
+    "label": "Kettlebell Squat"
+  },
+  {
+    "key": "KETTLEBELL_SWING_OVERHEAD",
+    "category": "SQUAT",
+    "label": "Kettlebell Swing Overhead"
+  },
+  {
+    "key": "KETTLEBELL_SWING_WITH_FLIP_TO_SQUAT",
+    "category": "SQUAT",
+    "label": "Kettlebell Swing with Flip to Squat"
+  },
+  {
+    "key": "LATERAL_DUMBBELL_STEP_UP",
+    "category": "SQUAT",
+    "label": "Lateral Dumbbell Step-up"
+  },
+  {
+    "key": "LEG_PRESS",
+    "category": "SQUAT",
+    "label": "Leg Press"
+  },
+  {
+    "key": "MEDICINE_BALL_SQUAT",
+    "category": "SQUAT",
+    "label": "Medicine Ball Squat"
+  },
+  {
+    "key": "ONE_LEGGED_SQUAT",
+    "category": "SQUAT",
+    "label": "One-legged Squat"
+  },
+  {
+    "key": "OVERHEAD_BARBELL_SQUAT",
+    "category": "SQUAT",
+    "label": "Overhead Barbell Squat"
+  },
+  {
+    "key": "OVERHEAD_DUMBBELL_SQUAT",
+    "category": "SQUAT",
+    "label": "Overhead Dumbbell Squat"
+  },
+  {
+    "key": "OVERHEAD_SQUAT",
+    "category": "SQUAT",
+    "label": "Overhead Squat"
+  },
+  {
+    "key": "PARTIAL_SINGLE_LEG_SQUAT",
+    "category": "SQUAT",
+    "label": "Partial Single-leg Squat"
+  },
+  {
+    "key": "PISTOL_SQUAT",
+    "category": "SQUAT",
+    "label": "Pistol Squat"
+  },
+  {
+    "key": "PLIE_SLIDES",
+    "category": "SQUAT",
+    "label": "Pli\u00e9 Slides"
+  },
+  {
+    "key": "PLIE_SQUAT",
+    "category": "SQUAT",
+    "label": "Pli\u00e9 Squat"
+  },
+  {
+    "key": "PRISONER_SQUAT",
+    "category": "SQUAT",
+    "label": "Prisoner Squat"
+  },
+  {
+    "key": "SINGLE_LEG_BENCH_GET_UP",
+    "category": "SQUAT",
+    "label": "Single-leg Bench Get-up"
+  },
+  {
+    "key": "SINGLE_LEG_BENCH_SQUAT",
+    "category": "SQUAT",
+    "label": "Single-leg Bench Squat"
+  },
+  {
+    "key": "SINGLE_LEG_SQUAT_ON_SWISS_BALL",
+    "category": "SQUAT",
+    "label": "Single-leg Squat on Swiss Ball"
+  },
+  {
+    "key": "SQUAT",
+    "category": "SQUAT",
+    "label": "Squat"
+  },
+  {
+    "key": "SQUATS_WITH_BAND",
+    "category": "SQUAT",
+    "label": "Squats with Band"
+  },
+  {
+    "key": "SQUAT_AMERICAN_SWING",
+    "category": "SQUAT",
+    "label": "American Swing"
+  },
+  {
+    "key": "SQUAT_AND_SIDE_KICK",
+    "category": "SQUAT",
+    "label": "Squat and Side Kick"
+  },
+  {
+    "key": "SQUAT_JUMPS_IN_N_OUT",
+    "category": "SQUAT",
+    "label": "Squat Jumps In N' Out"
+  },
+  {
+    "key": "STAGGERED_SQUAT",
+    "category": "SQUAT",
+    "label": "Staggered Squat"
+  },
+  {
+    "key": "STEP_UP",
+    "category": "SQUAT",
+    "label": "Step-up"
+  },
+  {
+    "key": "SUITCASE_SQUATS",
+    "category": "SQUAT",
+    "label": "Suitcase Squats"
+  },
+  {
+    "key": "SUMO_SQUAT",
+    "category": "SQUAT",
+    "label": "Sumo Squat"
+  },
+  {
+    "key": "SUMO_SQUAT_SLIDE_IN",
+    "category": "SQUAT",
+    "label": "Sumo Squat Slide-in"
+  },
+  {
+    "key": "SUMO_SQUAT_TO_HIGH_PULL",
+    "category": "SQUAT",
+    "label": "Sumo Squat to High Pull"
+  },
+  {
+    "key": "SUMO_SQUAT_TO_STAND",
+    "category": "SQUAT",
+    "label": "Sumo Squat to Stand"
+  },
+  {
+    "key": "SUMO_SQUAT_WITH_ROTATION",
+    "category": "SQUAT",
+    "label": "Sumo Squat with Rotation"
+  },
+  {
+    "key": "SWISS_BALL_BODY_WEIGHT_WALL_SQUAT",
+    "category": "SQUAT",
+    "label": "Swiss Ball Body-weight Wall Squat"
+  },
+  {
+    "key": "THRUSTERS",
+    "category": "SQUAT",
+    "label": "Thrusters"
+  },
+  {
+    "key": "UNEVEN_SQUAT",
+    "category": "SQUAT",
+    "label": "Uneven Squat"
+  },
+  {
+    "key": "WAIST_SLIMMING_SQUAT",
+    "category": "SQUAT",
+    "label": "Waist-slimming Squat"
+  },
+  {
+    "key": "WALL_BALL",
+    "category": "SQUAT",
+    "label": "Wall Ball"
+  },
+  {
+    "key": "WALL_BALL_SQUAT_AND_PRESS",
+    "category": "SQUAT",
+    "label": "Wall Ball Squat and Press"
+  },
+  {
+    "key": "WEIGHTED_BACK_SQUATS",
+    "category": "SQUAT",
+    "label": "Weighted Back Squats"
+  },
+  {
+    "key": "WEIGHTED_BALANCING_SQUAT",
+    "category": "SQUAT",
+    "label": "Weighted Balancing Squat"
+  },
+  {
+    "key": "WEIGHTED_BENCH_SQUAT_WITH_ROTATIONAL_CHOP",
+    "category": "SQUAT",
+    "label": "Weighted Bench Squat with Rotational Chop"
+  },
+  {
+    "key": "WEIGHTED_BOX_STEP_SQUAT",
+    "category": "SQUAT",
+    "label": "Weighted Box Step Squat"
+  },
+  {
+    "key": "WEIGHTED_ELEVATED_SINGLE_LEG_SQUAT",
+    "category": "SQUAT",
+    "label": "Weighted Elevated Single-leg Squat"
+  },
+  {
+    "key": "WEIGHTED_FIGURE_FOUR_SQUATS",
+    "category": "SQUAT",
+    "label": "Weighted Figure Four Squats"
+  },
+  {
+    "key": "WEIGHTED_PARTIAL_SINGLE_LEG_SQUAT",
+    "category": "SQUAT",
+    "label": "Weighted Partial Single-leg Squat"
+  },
+  {
+    "key": "WEIGHTED_PISTOL_SQUAT",
+    "category": "SQUAT",
+    "label": "Weighted Pistol Squat"
+  },
+  {
+    "key": "WEIGHTED_PLIE_SLIDES",
+    "category": "SQUAT",
+    "label": "Weighted Pli\u00e9 Slides"
+  },
+  {
+    "key": "WEIGHTED_PLIE_SQUAT",
+    "category": "SQUAT",
+    "label": "Weighted Pli\u00e9 Squat"
+  },
+  {
+    "key": "WEIGHTED_PRISONER_SQUAT",
+    "category": "SQUAT",
+    "label": "Weighted Prisoner Squat"
+  },
+  {
+    "key": "WEIGHTED_SINGLE_LEG_BENCH_GET_UP",
+    "category": "SQUAT",
+    "label": "Weighted Single-leg Bench Get-up"
+  },
+  {
+    "key": "WEIGHTED_SINGLE_LEG_BENCH_SQUAT",
+    "category": "SQUAT",
+    "label": "Weighted Single-leg Bench Squat"
+  },
+  {
+    "key": "WEIGHTED_SINGLE_LEG_SQUAT_ON_SWISS_BALL",
+    "category": "SQUAT",
+    "label": "Weighted Single-leg Squat on Swiss Ball"
+  },
+  {
+    "key": "WEIGHTED_SQUAT",
+    "category": "SQUAT",
+    "label": "Weighted Squat"
+  },
+  {
+    "key": "WEIGHTED_STAGGERED_SQUAT",
+    "category": "SQUAT",
+    "label": "Weighted Staggered Squat"
+  },
+  {
+    "key": "WEIGHTED_STEP_UP",
+    "category": "SQUAT",
+    "label": "Weighted Step-up"
+  },
+  {
+    "key": "WEIGHTED_SUMO_SQUAT_SLIDE_IN",
+    "category": "SQUAT",
+    "label": "Weighted Sumo Squat Slide-in"
+  },
+  {
+    "key": "WEIGHTED_SUMO_SQUAT_TO_STAND",
+    "category": "SQUAT",
+    "label": "Weighted Sumo Squat to Stand"
+  },
+  {
+    "key": "WEIGHTED_SUMO_SQUAT_WITH_ROTATION",
+    "category": "SQUAT",
+    "label": "Weighted Sumo Squat with Rotation"
+  },
+  {
+    "key": "WEIGHTED_SWISS_BALL_WALL_SQUAT",
+    "category": "SQUAT",
+    "label": "Weighted Swiss Ball Wall Squat"
+  },
+  {
+    "key": "WEIGHTED_UNEVEN_SQUAT",
+    "category": "SQUAT",
+    "label": "Weighted Uneven Squat"
+  },
+  {
+    "key": "WEIGHTED_WALL_SQUAT",
+    "category": "SQUAT",
+    "label": "Weighted Wall Squat"
+  },
+  {
+    "key": "WIDE_STANCE_BARBELL_SQUAT",
+    "category": "SQUAT",
+    "label": "Wide-stance Barbell Squat"
+  },
+  {
+    "key": "WIDE_STANCE_GOBLET_SQUAT",
+    "category": "SQUAT",
+    "label": "Wide-stance Goblet Squat"
+  },
+  {
+    "key": "ZERCHER_SQUAT",
+    "category": "SQUAT",
+    "label": "Zercher Squat"
+  },
+  {
+    "key": "STAIR_STEPPER",
+    "category": "STAIR_STEPPER",
+    "label": "Stair Stepper"
+  },
+  {
+    "key": "CHEST_FLY",
+    "category": "SUSPENSION",
+    "label": "Suspension Chest Fly"
+  },
+  {
+    "key": "CHEST_PRESS",
+    "category": "SUSPENSION",
+    "label": "Suspension Chest Press"
+  },
+  {
+    "key": "CRUNCH",
+    "category": "SUSPENSION",
+    "label": "Suspension Crunch"
+  },
+  {
+    "key": "CURL",
+    "category": "SUSPENSION",
+    "label": "Suspension Curl"
+  },
+  {
+    "key": "DIP",
+    "category": "SUSPENSION",
+    "label": "Suspension Dip"
+  },
+  {
+    "key": "FACE_PULL",
+    "category": "SUSPENSION",
+    "label": "Suspension Face Pull"
+  },
+  {
+    "key": "GLUTE_BRIDGE",
+    "category": "SUSPENSION",
+    "label": "Suspension Glute Bridge"
+  },
+  {
+    "key": "HAMSTRING_CURL",
+    "category": "SUSPENSION",
+    "label": "Suspension Hamstring Curl"
+  },
+  {
+    "key": "HIP_DROP",
+    "category": "SUSPENSION",
+    "label": "Suspension Hip Drop"
+  },
+  {
+    "key": "KNEE_DRIVE_JUMP",
+    "category": "SUSPENSION",
+    "label": "Suspension Knee Drive Jump"
+  },
+  {
+    "key": "KNEE_TO_CHEST",
+    "category": "SUSPENSION",
+    "label": "Suspension Knee-to-Chest"
+  },
+  {
+    "key": "LAT_PULLOVER",
+    "category": "SUSPENSION",
+    "label": "Suspension Lat Pull-over"
+  },
+  {
+    "key": "LUNGE",
+    "category": "SUSPENSION",
+    "label": "Suspension Lunge"
+  },
+  {
+    "key": "MOUNTAIN_CLIMBER",
+    "category": "SUSPENSION",
+    "label": "Suspension Mountain Climber"
+  },
+  {
+    "key": "PENDULUM",
+    "category": "SUSPENSION",
+    "label": "Suspension Pendulum"
+  },
+  {
+    "key": "PIKE",
+    "category": "SUSPENSION",
+    "label": "Suspension Pike"
+  },
+  {
+    "key": "PLANK",
+    "category": "SUSPENSION",
+    "label": "Suspension Plank"
+  },
+  {
+    "key": "POWER_PULL",
+    "category": "SUSPENSION",
+    "label": "Suspension Power Pull"
+  },
+  {
+    "key": "PULL_UP",
+    "category": "SUSPENSION",
+    "label": "Suspension Pull-up"
+  },
+  {
+    "key": "PUSH_UP",
+    "category": "SUSPENSION",
+    "label": "Suspension Push-up"
+  },
+  {
+    "key": "REVERSE_MOUNTAIN_CLIMBER",
+    "category": "SUSPENSION",
+    "label": "Suspension Reverse Mountain Climber"
+  },
+  {
+    "key": "REVERSE_PLANK",
+    "category": "SUSPENSION",
+    "label": "Suspension Reverse Plank"
+  },
+  {
+    "key": "ROLLOUT",
+    "category": "SUSPENSION",
+    "label": "Suspension Roll-out"
+  },
+  {
+    "key": "ROW",
+    "category": "SUSPENSION",
+    "label": "Suspension Row"
+  },
+  {
+    "key": "SIDE_LUNGE",
+    "category": "SUSPENSION",
+    "label": "Suspension Side Lunge"
+  },
+  {
+    "key": "SIDE_PLANK",
+    "category": "SUSPENSION",
+    "label": "Suspension Side Plank"
+  },
+  {
+    "key": "SINGLE_LEG_DEADLIFT",
+    "category": "SUSPENSION",
+    "label": "Suspension Single-leg Deadlift"
+  },
+  {
+    "key": "SINGLE_LEG_SQUAT",
+    "category": "SUSPENSION",
+    "label": "Suspension Single-leg Squat"
+  },
+  {
+    "key": "SIT_UP",
+    "category": "SUSPENSION",
+    "label": "Suspension Sit-up"
+  },
+  {
+    "key": "SQUAT",
+    "category": "SUSPENSION",
+    "label": "Suspension Squat"
+  },
+  {
+    "key": "SQUAT_JUMP",
+    "category": "SUSPENSION",
+    "label": "Suspension Squat Jump"
+  },
+  {
+    "key": "SUSPENSION",
+    "category": "SUSPENSION",
+    "label": "Suspension"
+  },
+  {
+    "key": "TRICEP_PRESS",
+    "category": "SUSPENSION",
+    "label": "Suspension Tricep Press"
+  },
+  {
+    "key": "Y_FLY",
+    "category": "SUSPENSION",
+    "label": "Suspension Y Fly"
+  },
+  {
+    "key": "FLIP",
+    "category": "TIRE",
+    "label": "Tire Flip"
+  },
+  {
+    "key": "TIRE",
+    "category": "TIRE",
+    "label": "Tire"
+  },
+  {
+    "key": "BARBELL_BURPEE",
+    "category": "TOTAL_BODY",
+    "label": "Barbell Burpee"
+  },
+  {
+    "key": "BURPEE",
+    "category": "TOTAL_BODY",
+    "label": "Burpee"
+  },
+  {
+    "key": "BURPEE_BOX_JUMP",
+    "category": "TOTAL_BODY",
+    "label": "Burpee Box Jump"
+  },
+  {
+    "key": "BURPEE_BOX_JUMP_OVER",
+    "category": "TOTAL_BODY",
+    "label": "Burpee Box Jump Over"
+  },
+  {
+    "key": "BURPEE_BOX_JUMP_STEP_UP_OVER",
+    "category": "TOTAL_BODY",
+    "label": "Burpee Box Jump Step-up Over"
+  },
+  {
+    "key": "HIGH_PULL_BURPEE",
+    "category": "TOTAL_BODY",
+    "label": "High Pull Burpee"
+  },
+  {
+    "key": "LATERAL_BARBELL_BURPEE",
+    "category": "TOTAL_BODY",
+    "label": "Lateral Barbell Burpee"
+  },
+  {
+    "key": "MAN_MAKERS",
+    "category": "TOTAL_BODY",
+    "label": "Man Makers"
+  },
+  {
+    "key": "ONE_ARM_BURPEE",
+    "category": "TOTAL_BODY",
+    "label": "One-arm Burpee"
+  },
+  {
+    "key": "SQUAT_PLANK_PUSH_UP",
+    "category": "TOTAL_BODY",
+    "label": "Squat, Plank, Push-up"
+  },
+  {
+    "key": "SQUAT_THRUSTS",
+    "category": "TOTAL_BODY",
+    "label": "Squat Thrusts (Up-downs)"
+  },
+  {
+    "key": "STANDING_T_ROTATION_BALANCE",
+    "category": "TOTAL_BODY",
+    "label": "Standing T-rotation Balance"
+  },
+  {
+    "key": "TOTAL_BODY",
+    "category": "TOTAL_BODY",
+    "label": "Total Body"
+  },
+  {
+    "key": "TOTAL_BODY_BURPEE_OVER_BAR",
+    "category": "TOTAL_BODY",
+    "label": "Total Body Burpee Over Bar"
+  },
+  {
+    "key": "WEIGHTED_BURPEE",
+    "category": "TOTAL_BODY",
+    "label": "Weighted Burpee"
+  },
+  {
+    "key": "WEIGHTED_BURPEE_BOX_JUMP",
+    "category": "TOTAL_BODY",
+    "label": "Weighted Burpee Box Jump"
+  },
+  {
+    "key": "WEIGHTED_SQUAT_PLANK_PUSH_UP",
+    "category": "TOTAL_BODY",
+    "label": "Weighted Squat, Plank, Push-up"
+  },
+  {
+    "key": "WEIGHTED_SQUAT_THRUSTS",
+    "category": "TOTAL_BODY",
+    "label": "Weighted Squat Thrusts (Up-downs)"
+  },
+  {
+    "key": "WEIGHTED_STANDING_T_ROTATION_BALANCE",
+    "category": "TOTAL_BODY",
+    "label": "Weighted Standing T-rotation Balance"
+  },
+  {
+    "key": "ALTERNATING_DUMBBELL_LYING_TRICEPS_EXTENSION",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Alternating Dumbbell Lying Triceps Extension"
+  },
+  {
+    "key": "BENCH_DIP",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Bench Dip"
+  },
+  {
+    "key": "BODY_WEIGHT_DIP",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Body-weight Dip"
+  },
+  {
+    "key": "CABLE_KICKBACK",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Cable Tricep Kick-back"
+  },
+  {
+    "key": "CABLE_LYING_TRICEPS_EXTENSION",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Cable Lying Triceps Extension"
+  },
+  {
+    "key": "CABLE_OVERHEAD_TRICEPS_EXTENSION",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Cable Overhead Triceps Extension"
+  },
+  {
+    "key": "DUMBBELL_KICKBACK",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Dumbbell Kick-back"
+  },
+  {
+    "key": "DUMBBELL_LYING_TRICEPS_EXTENSION",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Dumbbell Lying Triceps Extension"
+  },
+  {
+    "key": "EZ_BAR_OVERHEAD_TRICEPS_EXTENSION",
+    "category": "TRICEPS_EXTENSION",
+    "label": "EZ-Bar Overhead Triceps Extension"
+  },
+  {
+    "key": "INCLINE_DIP",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Incline Dip"
+  },
+  {
+    "key": "INCLINE_EZ_BAR_LYING_TRICEPS_EXTENSION",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Incline EZ-Bar Lying Triceps Extension"
+  },
+  {
+    "key": "LYING_DUMBBELL_PULLOVER_TO_EXTENSION",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Lying Dumbbell Pull-over to Extension"
+  },
+  {
+    "key": "LYING_EZ_BAR_TRICEPS_EXTENSION",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Lying EZ-Bar Triceps Extension"
+  },
+  {
+    "key": "LYING_TRICEPS_EXTENSION_TO_CLOSE_GRIP_BENCH_PRESS",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Lying Triceps Extension to Close-grip Bench Press"
+  },
+  {
+    "key": "OVERHEAD_DUMBBELL_TRICEPS_EXTENSION",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Overhead Dumbbell Triceps Extension"
+  },
+  {
+    "key": "RECLINING_TRICEPS_PRESS",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Reclining Triceps Press"
+  },
+  {
+    "key": "REVERSE_GRIP_PRESSDOWN",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Reverse-grip Press-down"
+  },
+  {
+    "key": "REVERSE_GRIP_TRICEPS_PRESSDOWN",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Reverse-grip Triceps Press-down"
+  },
+  {
+    "key": "ROPE_PRESSDOWN",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Rope Press-down"
+  },
+  {
+    "key": "SEATED_BARBELL_OVERHEAD_TRICEPS_EXTENSION",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Seated Barbell Overhead Triceps Extension"
+  },
+  {
+    "key": "SEATED_DUMBBELL_OVERHEAD_TRICEPS_EXTENSION",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Seated Dumbbell Overhead Triceps Extension"
+  },
+  {
+    "key": "SEATED_EZ_BAR_OVERHEAD_TRICEPS_EXTENSION",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Seated EZ-Bar Overhead Triceps Extension"
+  },
+  {
+    "key": "SEATED_SINGLE_ARM_OVERHEAD_DUMBBELL_EXTENSION",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Seated Single-arm Overhead Dumbbell Extension"
+  },
+  {
+    "key": "SINGLE_ARM_DUMBBELL_OVERHEAD_TRICEPS_EXTENSION",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Single-arm Dumbbell Overhead Triceps Extension"
+  },
+  {
+    "key": "SINGLE_DUMBBELL_SEATED_OVERHEAD_TRICEPS_EXTENSION",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Single-dumbbell Seated Overhead Triceps Extension"
+  },
+  {
+    "key": "SINGLE_LEG_BENCH_DIP_AND_KICK",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Single-leg Bench Dip and Kick"
+  },
+  {
+    "key": "SINGLE_LEG_DIP",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Single-leg Dip"
+  },
+  {
+    "key": "STATIC_LYING_TRICEPS_EXTENSION",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Static Lying Triceps Extension"
+  },
+  {
+    "key": "SUSPENDED_DIP",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Suspended Dip"
+  },
+  {
+    "key": "SWISS_BALL_DUMBBELL_LYING_TRICEPS_EXTENSION",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Swiss Ball Dumbbell Lying Triceps Extension"
+  },
+  {
+    "key": "SWISS_BALL_EZ_BAR_LYING_TRICEPS_EXTENSION",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Swiss Ball EZ-Bar Lying Triceps Extension"
+  },
+  {
+    "key": "SWISS_BALL_EZ_BAR_OVERHEAD_TRICEPS_EXTENSION",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Swiss Ball EZ-Bar Overhead Triceps Extension"
+  },
+  {
+    "key": "TABLETOP_DIP",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Tabletop Dip"
+  },
+  {
+    "key": "TRICEPS_EXTENSION",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Triceps Extension"
+  },
+  {
+    "key": "TRICEPS_EXTENSION_ON_FLOOR",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Triceps Extension on Floor"
+  },
+  {
+    "key": "TRICEPS_PRESS",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Triceps Press"
+  },
+  {
+    "key": "TRICEPS_PRESSDOWN",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Triceps Press-down"
+  },
+  {
+    "key": "WEIGHTED_BENCH_DIP",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Weighted Bench Dip"
+  },
+  {
+    "key": "WEIGHTED_DIP",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Weighted Dip"
+  },
+  {
+    "key": "WEIGHTED_INCLINE_DIP",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Weighted Incline Dip"
+  },
+  {
+    "key": "WEIGHTED_SINGLE_LEG_BENCH_DIP_AND_KICK",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Weighted Single-leg Bench Dip and Kick"
+  },
+  {
+    "key": "WEIGHTED_SINGLE_LEG_DIP",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Weighted Single-leg Dip"
+  },
+  {
+    "key": "WEIGHTED_SUSPENDED_DIP",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Weighted Suspended Dip"
+  },
+  {
+    "key": "WEIGHTED_TABLETOP_DIP",
+    "category": "TRICEPS_EXTENSION",
+    "label": "Weighted Tabletop Dip"
+  },
+  {
+    "key": "ANKLE_CIRCLES",
+    "category": "WARM_UP",
+    "label": "Ankle Circles"
+  },
+  {
+    "key": "ANKLE_DORSIFLEXION_WITH_BAND",
+    "category": "WARM_UP",
+    "label": "Ankle Dorsiflexion with Band"
+  },
+  {
+    "key": "ANKLE_INTERNAL_ROTATION",
+    "category": "WARM_UP",
+    "label": "Ankle Internal Rotation"
+  },
+  {
+    "key": "ARM_CIRCLES",
+    "category": "WARM_UP",
+    "label": "Arm Circles"
+  },
+  {
+    "key": "BENT_OVER_REACH_TO_SKY",
+    "category": "WARM_UP",
+    "label": "Bent-over Reach to Sky"
+  },
+  {
+    "key": "BICEPS_STRETCH",
+    "category": "WARM_UP",
+    "label": "Biceps Stretch"
+  },
+  {
+    "key": "CAT_CAMEL",
+    "category": "WARM_UP",
+    "label": "Cat Camel"
+  },
+  {
+    "key": "ELBOW_TO_FOOT_LUNGE",
+    "category": "WARM_UP",
+    "label": "Elbow-to-Foot Lunge"
+  },
+  {
+    "key": "FORWARD_AND_BACKWARD_LEG_SWINGS",
+    "category": "WARM_UP",
+    "label": "Forward and Backward Leg Swings"
+  },
+  {
+    "key": "GLUTES_STRETCH",
+    "category": "WARM_UP",
+    "label": "Glutes Stretch"
+  },
+  {
+    "key": "GROINERS",
+    "category": "WARM_UP",
+    "label": "Groiners"
+  },
+  {
+    "key": "INVERTED_HAMSTRING_STRETCH",
+    "category": "WARM_UP",
+    "label": "Inverted Hamstring Stretch"
+  },
+  {
+    "key": "LATERAL_DUCK_UNDER",
+    "category": "WARM_UP",
+    "label": "Lateral Duck Under"
+  },
+  {
+    "key": "NECK_ROTATIONS",
+    "category": "WARM_UP",
+    "label": "Neck Rotations"
+  },
+  {
+    "key": "NECK_TILTS",
+    "category": "WARM_UP",
+    "label": "Neck Tilts"
+  },
+  {
+    "key": "OPPOSITE_ARM_AND_LEG_BALANCE",
+    "category": "WARM_UP",
+    "label": "Opposite Arm and Leg Balance"
+  },
+  {
+    "key": "QUADRUPED_ROCKING",
+    "category": "WARM_UP",
+    "label": "Quadruped Rocking"
+  },
+  {
+    "key": "REACH_ROLL_AND_LIFT",
+    "category": "WARM_UP",
+    "label": "Reach, Roll, and Lift"
+  },
+  {
+    "key": "SHOULDER_CIRCLES",
+    "category": "WARM_UP",
+    "label": "Shoulder Circles"
+  },
+  {
+    "key": "SIDE_TO_SIDE_LEG_SWINGS",
+    "category": "WARM_UP",
+    "label": "Side-to-Side Leg Swings"
+  },
+  {
+    "key": "SLEEPER_STRETCH",
+    "category": "WARM_UP",
+    "label": "Sleeper Stretch"
+  },
+  {
+    "key": "SLIDE_OUT",
+    "category": "WARM_UP",
+    "label": "Slide Out"
+  },
+  {
+    "key": "STANDING_HAMSTRING_STRETCH",
+    "category": "WARM_UP",
+    "label": "Standing Hamstring Stretch"
+  },
+  {
+    "key": "STRETCH_90_90",
+    "category": "WARM_UP",
+    "label": "90/90 Stretch"
+  },
+  {
+    "key": "STRETCH_ABS",
+    "category": "WARM_UP",
+    "label": "Abs Stretch"
+  },
+  {
+    "key": "STRETCH_BUTTERFLY",
+    "category": "WARM_UP",
+    "label": "Butterfly Stretch"
+  },
+  {
+    "key": "STRETCH_CALF",
+    "category": "WARM_UP",
+    "label": "Calf Stretch"
+  },
+  {
+    "key": "STRETCH_CAT_COW",
+    "category": "WARM_UP",
+    "label": "Cat Cow Stretch"
+  },
+  {
+    "key": "STRETCH_CHILDS_POSE",
+    "category": "WARM_UP",
+    "label": "Child's Pose Stretch"
+  },
+  {
+    "key": "STRETCH_COBRA",
+    "category": "WARM_UP",
+    "label": "Cobra Stretch"
+  },
+  {
+    "key": "STRETCH_FOREARMS",
+    "category": "WARM_UP",
+    "label": "Forearm Stretch"
+  },
+  {
+    "key": "STRETCH_FORWARD_GLUTES",
+    "category": "WARM_UP",
+    "label": "Forward Glutes Stretch"
+  },
+  {
+    "key": "STRETCH_FRONT_SPLIT",
+    "category": "WARM_UP",
+    "label": "Front Split Stretch"
+  },
+  {
+    "key": "STRETCH_HAMSTRING",
+    "category": "WARM_UP",
+    "label": "Hamstring Stretch"
+  },
+  {
+    "key": "STRETCH_HIP_FLEXOR_AND_QUAD",
+    "category": "WARM_UP",
+    "label": "Hip Flexor and Quad Stretch"
+  },
+  {
+    "key": "STRETCH_LAT",
+    "category": "WARM_UP",
+    "label": "Lat Stretch"
+  },
+  {
+    "key": "STRETCH_LEVATOR_SCAPULAE",
+    "category": "WARM_UP",
+    "label": "Levator Scapulae Stretch"
+  },
+  {
+    "key": "STRETCH_LUNGE_WITH_SPINAL_TWIST",
+    "category": "WARM_UP",
+    "label": "Lunge with Spinal Twist Stretch"
+  },
+  {
+    "key": "STRETCH_LUNGING_HIP_FLEXOR",
+    "category": "WARM_UP",
+    "label": "Lunging Hip Flexor Stretch"
+  },
+  {
+    "key": "STRETCH_LYING_ABDUCTION",
+    "category": "WARM_UP",
+    "label": "Stretch Lying Abduction"
+  },
+  {
+    "key": "STRETCH_LYING_IT_BAND",
+    "category": "WARM_UP",
+    "label": "Lying IT Band Stretch"
+  },
+  {
+    "key": "STRETCH_LYING_KNEE_TO_CHEST",
+    "category": "WARM_UP",
+    "label": "Lying Knee-to-Chest Stretch"
+  },
+  {
+    "key": "STRETCH_LYING_PIRIFORMIS",
+    "category": "WARM_UP",
+    "label": "Lying Piriformis Stretch"
+  },
+  {
+    "key": "STRETCH_LYING_SPINAL_TWIST",
+    "category": "WARM_UP",
+    "label": "Lying Spinal Twist Stretch"
+  },
+  {
+    "key": "STRETCH_NECK",
+    "category": "WARM_UP",
+    "label": "Neck Stretch"
+  },
+  {
+    "key": "STRETCH_OBLIQUES",
+    "category": "WARM_UP",
+    "label": "Obliques Stretch"
+  },
+  {
+    "key": "STRETCH_OVER_UNDER_SHOULDER",
+    "category": "WARM_UP",
+    "label": "Over-under Shoulder Stretch"
+  },
+  {
+    "key": "STRETCH_PECTORAL",
+    "category": "WARM_UP",
+    "label": "Pectoral Stretch"
+  },
+  {
+    "key": "STRETCH_PIGEON_POSE",
+    "category": "WARM_UP",
+    "label": "Pigeon Pose Stretch"
+  },
+  {
+    "key": "STRETCH_PIRIFORMIS",
+    "category": "WARM_UP",
+    "label": "Piriformis Stretch"
+  },
+  {
+    "key": "STRETCH_QUAD",
+    "category": "WARM_UP",
+    "label": "Quad Stretch"
+  },
+  {
+    "key": "STRETCH_SCORPION",
+    "category": "WARM_UP",
+    "label": "Scorpion Stretch"
+  },
+  {
+    "key": "STRETCH_SHOULDER",
+    "category": "WARM_UP",
+    "label": "Shoulder Stretch"
+  },
+  {
+    "key": "STRETCH_SIDE",
+    "category": "WARM_UP",
+    "label": "Side Stretch"
+  },
+  {
+    "key": "STRETCH_SIDE_LUNGE",
+    "category": "WARM_UP",
+    "label": "Side Lunge Stretch"
+  },
+  {
+    "key": "STRETCH_SIDE_SPLIT",
+    "category": "WARM_UP",
+    "label": "Side Split Stretch"
+  },
+  {
+    "key": "STRETCH_STANDING_IT_BAND",
+    "category": "WARM_UP",
+    "label": "Standing IT Band Stretch"
+  },
+  {
+    "key": "STRETCH_STRADDLE",
+    "category": "WARM_UP",
+    "label": "Straddle Stretch"
+  },
+  {
+    "key": "STRETCH_TRICEPS",
+    "category": "WARM_UP",
+    "label": "Triceps Stretch"
+  },
+  {
+    "key": "STRETCH_WALL_CHEST_AND_SHOULDER",
+    "category": "WARM_UP",
+    "label": "Wall Chest and Shoulder Stretch"
+  },
+  {
+    "key": "SWISS_BALL_HIP_CROSSOVER",
+    "category": "WARM_UP",
+    "label": "Swiss Ball Hip Crossover"
+  },
+  {
+    "key": "SWISS_BALL_REACH_ROLL_AND_LIFT",
+    "category": "WARM_UP",
+    "label": "Swiss Ball Reach, Roll, and Lift"
+  },
+  {
+    "key": "SWISS_BALL_WINDSHIELD_WIPERS",
+    "category": "WARM_UP",
+    "label": "Swiss Ball Windshield Wipers"
+  },
+  {
+    "key": "THORACIC_ROTATION",
+    "category": "WARM_UP",
+    "label": "Thoracic Rotation"
+  },
+  {
+    "key": "WALKING_HIGH_KICKS",
+    "category": "WARM_UP",
+    "label": "Walking High Kicks"
+  },
+  {
+    "key": "WALKING_HIGH_KNEES",
+    "category": "WARM_UP",
+    "label": "Walking High Knees"
+  },
+  {
+    "key": "WALKING_KNEE_HUGS",
+    "category": "WARM_UP",
+    "label": "Walking Knee Hugs"
+  },
+  {
+    "key": "WALKING_LEG_CRADLES",
+    "category": "WARM_UP",
+    "label": "Walking Leg Cradles"
+  },
+  {
+    "key": "WALKOUT",
+    "category": "WARM_UP",
+    "label": "Walkout"
+  },
+  {
+    "key": "WALKOUT_FROM_PUSH_UP_POSITION",
+    "category": "WARM_UP",
+    "label": "Walkout from Push-up Position"
+  },
+  {
+    "key": "WARM_UP",
+    "category": "WARM_UP",
+    "label": "Warm-up"
+  }
+]

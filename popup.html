@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Garmin Workout Wizard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div>
+      <h3>Garmin Workout Wizard</h3>
+      <p class="subtitle">Auth → Load → Prompt → Post</p>
+    </div>
+    <div class="status-controls">
+      <span id="statusBadge" class="badge badge-pending">Checking…</span>
+      <button id="clearSessionBtn" class="link-btn">Clear session</button>
+    </div>
+  </header>
+
+  <nav class="stepper">
+    <button class="step-btn active" data-step="auth">1. Auth</button>
+    <button class="step-btn" data-step="load">2. Load</button>
+    <button class="step-btn" data-step="goals">3. Goals &amp; Export</button>
+    <button class="step-btn" data-step="prompt">4. Recipe Studio</button>
+    <button class="step-btn" data-step="post">5. Post</button>
+    <button class="step-btn" data-step="import">6. Import AI Output</button>
+  </nav>
+
+  <section id="step-auth" class="step active">
+    <div class="panel">
+      <div class="panel-header">
+        <h4>Session status</h4>
+      </div>
+      <div class="panel-body auth-info">
+        <div class="row">
+          <span class="label">Status</span>
+          <span id="authStatus" class="value">Unknown</span>
+        </div>
+        <div class="row">
+          <span class="label">Garmin profile</span>
+          <span id="profileName" class="value">–</span>
+        </div>
+        <div class="row">
+          <span class="label">Last validated</span>
+          <span id="lastValidated" class="value">–</span>
+        </div>
+        <p id="authHint" class="hint">Open connect.garmin.com and interact with the page to capture a fresh session.</p>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-header">
+        <h4>Auth exports</h4>
+      </div>
+      <div class="panel-body">
+        <button id="showExportsBtn" class="secondary full-width">Show Auth Env Variables</button>
+        <pre id="exportsOutput" class="exports hidden"></pre>
+        <div class="export-actions hidden" id="exportActions">
+          <button id="copyExportsBtn" class="secondary">Copy</button>
+          <button id="hideExportsBtn" class="secondary">Hide</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="step-load" class="step hidden">
+    <div class="panel">
+      <div class="panel-header">
+        <h4>Recent workouts</h4>
+      </div>
+      <div class="panel-body">
+        <div class="actions compact">
+          <button id="refreshWorkoutsBtn" class="primary">Load last workouts</button>
+          <button id="refreshWorkoutListBtn" class="secondary">Refresh</button>
+        </div>
+        <p class="hint">Select a workout to view details and reuse it as an AI prompt.</p>
+        <ul id="workoutList" class="workout-list"></ul>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-header">
+        <h4>Workout details</h4>
+      </div>
+      <div class="panel-body">
+        <p class="hint">Use the buttons below to copy this workout or send it to the prompt step.</p>
+        <div class="actions compact">
+          <button id="copyWorkoutBtn" class="secondary">Copy JSON</button>
+          <button id="sendToPromptBtn" class="secondary">Send to Prompt</button>
+        </div>
+        <pre id="workoutOutput" class="code-block">Select a workout to load details.</pre>
+      </div>
+    </div>
+
+    <div class="panel collapsible">
+      <div class="panel-header">
+        <h4>Full data sync</h4>
+      </div>
+      <div class="panel-body">
+        <p class="hint">Need six months of Garmin health data? Run a background sync.</p>
+        <div class="range">
+          <label>
+            From
+            <input type="date" id="startDate" />
+          </label>
+          <label>
+            To
+            <input type="date" id="endDate" />
+          </label>
+        </div>
+        <div class="actions compact">
+          <button id="syncBtn" class="primary">Sync My Garmin Data</button>
+          <button id="cancelBtn" class="secondary hidden">Cancel</button>
+        </div>
+        <section id="progressSection" class="panel-sub hidden">
+          <p id="progressMessage" class="progress-message">Waiting to start…</p>
+          <div class="progress-bar">
+            <div id="progressFill" class="progress-fill"></div>
+          </div>
+        </section>
+        <section id="summarySection" class="panel-sub hidden">
+          <div id="summaryContent" class="summary-content"></div>
+          <button id="downloadBtn" class="secondary">Download JSON</button>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <section id="step-goals" class="step hidden">
+    <div class="panel">
+      <div class="panel-header">
+        <h4>Goals &amp; Export</h4>
+      </div>
+      <div class="panel-body">
+        <p class="hint">Capture the user’s intent and export a single AI job file that models can consume.</p>
+        <div class="form-row">
+          <label class="field-label" for="goalInput">Primary goal</label>
+          <textarea id="goalInput" rows="3" placeholder="e.g. Lose fat while maintaining muscle; improve readiness."></textarea>
+        </div>
+        <div class="form-row">
+          <label class="field-label" for="availabilityInput">Availability</label>
+          <input type="text" id="availabilityInput" placeholder="e.g. 4 days/week (2 pull, 2 push/legs)" />
+        </div>
+        <div class="form-row">
+          <label class="field-label" for="equipmentInput">Equipment (comma separated)</label>
+          <input type="text" id="equipmentInput" placeholder="cable station, dumbbells, barbell, bike trainer" />
+        </div>
+        <fieldset class="form-group">
+          <legend class="field-label">Preferences</legend>
+          <label><input type="checkbox" id="prefFasted" checked /> Fasted training</label>
+          <label><input type="checkbox" id="prefLowCarb" checked /> Low carb</label>
+          <label><input type="checkbox" id="prefWarmCool" checked /> Include warm-up &amp; cooldown</label>
+        </fieldset>
+        <fieldset class="form-group">
+          <legend class="field-label">Constraints</legend>
+          <label>
+            Session max minutes
+            <input type="number" id="constraintMinutes" min="10" max="180" value="55" />
+          </label>
+          <label><input type="checkbox" id="constraintNoImpact" /> No high impact</label>
+        </fieldset>
+        <div class="field-group">
+          <h5>User profile (optional)</h5>
+          <div class="profile-grid">
+            <label>
+              Sex
+              <select id="profileSex">
+                <option value="male">male</option>
+                <option value="female">female</option>
+                <option value="unspecified">unspecified</option>
+              </select>
+            </label>
+            <label>
+              Age
+              <input type="number" id="profileAge" min="10" max="99" value="35" />
+            </label>
+            <label>
+              Weight (kg)
+              <input type="number" id="profileWeight" min="30" max="200" value="117" />
+            </label>
+          </div>
+        </div>
+        <p class="hint">Models must return JSON-only with dsl and a fully rendered garminJson using nested objects (no flattened ids). Include subSportType:"GENERIC" and mirror sportType in each segment.</p>
+        <div class="actions compact">
+          <button id="exportBundleBtn" class="primary">Export Bundle (.zip)</button>
+          <button id="copyInlinePromptBtn" class="secondary">Copy Inline Prompt (lite)</button>
+        </div>
+        <p class="hint">Best results: use Export Bundle (.zip) and upload all files with prompt.txt to any AI. The model returns JSON-only that the extension can import and POST to Garmin.</p>
+        <div class="field-group inline-picker">
+          <label class="field-label" for="inlineCategorySelect">Inline prompt exercise categories</label>
+          <select id="inlineCategorySelect" multiple size="6"></select>
+          <p class="hint">Select categories to include in the inline catalog (leave empty for the default curated set).</p>
+        </div>
+        <div class="actions compact">
+          <button id="copyPromptBtn" class="secondary">Copy Model Prompt</button>
+          <button id="exportJobBtn" class="primary">Export AI Job (JSON)</button>
+        </div>
+        <div class="hint">Job files reference bundled docs by default. Enable inline docs if you need a single-file payload.</div>
+        <label class="inline-option"><input type="checkbox" id="inlineDocsCheckbox" /> Inline playbook &amp; exercise catalog</label>
+        <pre id="jobPreview" class="code-block hidden"></pre>
+      </div>
+    </div>
+  </section>
+
+  <section id="step-prompt" class="step hidden">
+    <div class="panel">
+      <div class="panel-header">
+        <h4>Recipe to Garmin JSON</h4>
+      </div>
+      <div class="panel-body">
+        <label class="field-label" for="recipeSelect">Choose a recipe</label>
+        <div class="inline-controls">
+          <select id="recipeSelect"></select>
+          <button id="loadRecipeBtn" class="secondary">Load recipe</button>
+        </div>
+        <textarea id="recipeTextarea" rows="8" placeholder="Paste or build your workout recipe here…"></textarea>
+        <div class="actions compact">
+          <button id="copyRecipeBtn" class="secondary">Copy recipe</button>
+          <button id="savePromptBtn" class="primary">Save prompt</button>
+          <button id="renderRecipeBtn" class="primary">Render Garmin JSON</button>
+        </div>
+        <div class="exercise-search">
+          <input id="exerciseSearch" type="search" placeholder="Search exercises…" list="exerciseOptions" />
+          <datalist id="exerciseOptions"></datalist>
+        </div>
+        <pre id="renderedOutput" class="code-block">Render a recipe to preview Garmin JSON.</pre>
+        <div class="actions compact">
+          <button id="validateRenderedBtn" class="secondary">Validate JSON</button>
+          <button id="copyRenderedBtn" class="secondary">Copy JSON</button>
+          <button id="sendRenderedToPostBtn" class="primary">Send to Post</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="step-import" class="step hidden">
+    <div class="panel">
+      <div class="panel-header">
+        <h4>Import AI Output</h4>
+      </div>
+      <div class="panel-body">
+        <p class="hint">Load <code>assistant_output.json</code> from your AI run, review the workouts, and push them to Garmin.</p>
+        <input type="file" id="importFileInput" accept="application/json" />
+        <div class="actions compact">
+          <button id="resetImportBtn" class="secondary">Reset</button>
+        </div>
+        <div id="importStatus" class="hint">Awaiting file...</div>
+        <div id="importedWorkoutsContainer" class="imported-workouts hidden"></div>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="panel-header">
+        <h4>Imported workout preview</h4>
+      </div>
+      <div class="panel-body">
+        <pre id="importedPreview" class="code-block">No workout selected.</pre>
+        <div class="actions compact">
+          <button id="sendImportedToPostBtn" class="primary">Send to Post</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="step-post" class="step hidden">
+    <div class="panel">
+      <div class="panel-header">
+        <h4>Submit workout</h4>
+      </div>
+      <div class="panel-body">
+        <textarea id="workoutTextarea" rows="12" placeholder='Paste workout JSON (must include "workoutName" and "workoutSegments")'></textarea>
+        <div class="form-row">
+          <label>
+            <input type="checkbox" id="versionWithDate" />
+            Append today&apos;s date to workout name
+          </label>
+        </div>
+        <div class="form-row">
+          <label for="workoutIdInput">Workout ID (for GET/PUT)</label>
+          <input type="text" id="workoutIdInput" placeholder="e.g. 123456789" />
+        </div>
+        <div class="form-row">
+          <span class="field-label">Preferred sport type</span>
+          <label class="inline-option">
+            <input type="radio" name="preferredSport" value="hiit" checked />
+            HIIT (default)
+          </label>
+          <label class="inline-option">
+            <input type="radio" name="preferredSport" value="strength_training" />
+            Strength Training
+          </label>
+        </div>
+        <div class="actions compact">
+          <button id="validateBtn" class="secondary">Validate JSON</button>
+          <button id="postWorkoutBtn" class="primary">POST New Workout</button>
+          <button id="updateWorkoutBtn" class="secondary">PUT Update</button>
+          <button id="fetchWorkoutBtn" class="secondary">GET Workout</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-header">
+        <h4>Submission result</h4>
+      </div>
+      <div class="panel-body">
+        <pre id="submissionOutput" class="code-block">No workouts submitted yet.</pre>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
