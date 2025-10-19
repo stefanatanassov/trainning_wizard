@@ -9,11 +9,13 @@ The extension stores everything exclusively in your local browser – nothing le
 - **Auth capture** – Session cookies, CSRF token, bearer token, and user agent are detected automatically while you browse connect.garmin.com.
 - **4-step wizard** – Auth → Load → Prompt → Post guides power users from token capture to publishing workouts with minimal context switching.
 - **Workout tooling** – Fetch recent workouts, view details, copy JSON, and push a selection straight into a prompt workspace.
-- **JSON guardrails** – Client-side validation ensures every submission includes `workoutName`, `sportType`, and `steps` before reaching Garmin.
+- **JSON guardrails** – Fast-gate validation catches flattened step fields/`valueSec` mistakes before Ajv schema checks, ensuring you only post nested Garmin-ready payloads.
 - **Versioning toggle** – Optionally append today’s date to `workoutName` during submission for quick version tracking.
 - **Persistent workspace** – `chrome.storage.local` retains the last fetched workout, last submitted workout, and the most recent prompt, plus an explicit “Clear session” control.
-- **Recipe composer** – Ship with bundled Garmin playbook + exercise catalog so you can render recipe DSL into valid Garmin JSON, validate it, and POST/PUT straight from the wizard.
+- **Recipe composer** – Ships with the Garmin playbook + exercise catalog so you can render recipe DSL into valid Garmin JSON, validate it, and POST/PUT straight from the wizard.
 - **AI job workflow** – Capture goals, export a single AI job file (plus docs), import the model’s assistant output, auto-normalise/validate, and publish workouts in a couple of clicks.
+- **Export bundle** – One-click “Export Bundle (.zip)” produces `prompt.txt`, playbook/catalog, a golden assistant output, and README so any model can respond with Garmin-ready JSON when you upload the ZIP.
+- **Inline prompt (lite)** – Copy a self-contained prompt that inlines a curated subset (or category-filtered set) of exercises and the minimal playbook for low-token chats.
 - **Resilient workout fetches** – Automatically falls back across Garmin’s `workout/all`, `workouts`, and user-profile endpoints to surface results even when one API path changes.
 - **Quick exports** – One-click env exports for CURL usage and background 6‑month data sync with rate limiting and resumable progress.
 
@@ -29,10 +31,13 @@ The extension stores everything exclusively in your local browser – nothing le
 
 1. **Auth** – Confirm the badge is green, optionally reveal shell exports, or clear session data.
 2. **Load** – Pull the latest workouts, inspect details, and send a favorite JSON payload to the prompt workspace. A background wellness sync is also available from this step.
-3. **Goals & Export** – Capture the user context, export an AI job bundle (JSON + docs), and copy the exact prompt the model must use.
+3. **Goals & Export** – Capture the user context, then either:
+   - click **Export Bundle (.zip)** to generate `prompt.txt`, playbook/catalog, a golden sample, and README for uploading directly to an AI chat, or
+   - use **Copy Inline Prompt (lite)** with optional category filters to inline a trimmed playbook/catalog subset when file uploads aren’t possible.
+   The historical **Copy Model Prompt / Export AI Job (JSON)** actions remain for single-job workflows.
 4. **Recipe Studio** – Render a recipe DSL to Garmin JSON, auto-normalise sport types/step order, validate, and edit before posting.
-5. **Post** – Validate again (with guardrails + schema), publish (POST) or update (PUT) workouts, and inspect the verification GET.
-6. **Import AI Output** – Drop the model’s `assistant_output.json`, auto-normalise, review, and push workouts without leaving the wizard.
+5. **Post** – Validate again (fast-gates + schema), publish (POST) or update (PUT) workouts, and inspect the verification GET.
+6. **Import AI Output** – Drop the model’s `assistant_output.json`, auto-normalise, review, and push workouts without leaving the wizard. Path-aware fast gates block flattened fields/`valueSec` issues before Ajv runs.
 
 ## Data & Security Notes
 
