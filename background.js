@@ -24,7 +24,7 @@ const WORKOUT_DETAIL_ENDPOINT = "https://connect.garmin.com/gc-api/workout-servi
 const WORKOUT_LIST_LIMIT = 20;
 const SPORT_TYPES = {
   hiit: { sportTypeId: 9, sportTypeKey: "hiit" },
-  strength_training: { sportTypeId: 17, sportTypeKey: "strength_training" }
+  strength_training: { sportTypeId: 5, sportTypeKey: "strength_training" }
 };
 
 const RANGE_DATASETS = [
@@ -689,14 +689,14 @@ const normalizeSportType = (sportType) => {
       copy.sportTypeKey = mapping.sportTypeKey;
     } else if (copy.sportTypeId === 9 && !copy.sportTypeKey) {
       copy.sportTypeKey = "hiit";
-    } else if (copy.sportTypeId === 17 && !copy.sportTypeKey) {
+    } else if (copy.sportTypeId === 5 && !copy.sportTypeKey) {
       copy.sportTypeKey = "strength_training";
     }
     if (!copy.sportTypeId && copy.sportTypeKey === "hiit") {
       copy.sportTypeId = 9;
     }
     if (!copy.sportTypeId && copy.sportTypeKey === "strength_training") {
-      copy.sportTypeId = 17;
+      copy.sportTypeId = 5;
     }
     return copy;
   }

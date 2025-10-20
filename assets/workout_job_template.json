@@ -17,7 +17,7 @@
       "Use only catalog exercises (key/category).",
       "Warmup/Cooldown require exercise.",
       "HR zone target needs zoneNumber.",
-      "Include sportTypeId + sportTypeKey at top level and per segment (default hiit id 9; optionally strength_training id 17).",
+      "Include sportTypeId + sportTypeKey at top level and per segment (default hiit id 9; optionally strength_training id 5).",
       "Garmin JSON must use nested stepType/endCondition/targetType objects (no flattened fields).",
       "DSL work steps must use {mode:time,value:<seconds>} or {mode:reps,value:<int>} (no valueSec).",
       "End conditions must be positive values."

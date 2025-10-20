@@ -26,7 +26,7 @@ const JOB_VERSION = "0.4.1";
 const STEP_ORDER = ["auth", "load", "goals", "prompt", "post", "import"];
 const SPORT_TYPES = {
   hiit: { sportTypeId: 9, sportTypeKey: "hiit" },
-  strength_training: { sportTypeId: 17, sportTypeKey: "strength_training" }
+  strength_training: { sportTypeId: 5, sportTypeKey: "strength_training" }
 };
 const DEFAULT_PROMPT_TEMPLATE = `You are a workout composer. Read the provided userContext JSON and the attached Garmin documents.
 Return JSON ONLY in the exact "assistant_output.json" format shown below. No prose, markdown, or comments.
@@ -42,7 +42,7 @@ GOAL
 Design up to 3 workouts that satisfy the user's goal, constraints, and preferences. Use the DSL defined in PLAYBOOK.dsl, then map each workout to Garmin JSON via PLAYBOOK.rendererRules. If you emit DSL only, still include both DSL and rendered Garmin JSON in the response.
 
 RULES
-0) Include BOTH sportTypeId and sportTypeKey at the top level AND inside every segment's sportType. Default: hiit (id 9). Use strength_training (id 17) only when clearly strength-focused.
+0) Include BOTH sportTypeId and sportTypeKey at the top level AND inside every segment's sportType. Default: hiit (id 9). Use strength_training (id 5) only when clearly strength-focused.
 1) Use catalog exercises only (key + category). Do not invent keys.
 2) Warm-up and Cool-down MUST exist and include a valid exercise (fallback: PLAYBOOK.dsl.defaults.benignExercise).
 3) stepType ids: warmup=1, cooldown=2, interval=3, rest=5, repeat=6.
@@ -1184,9 +1184,9 @@ const ensureSportType = (body, preferred = "hiit") => {
 
   const st = body.sportType;
   if (st.sportTypeId === 9 && !st.sportTypeKey) st.sportTypeKey = "hiit";
-  if (st.sportTypeId === 17 && !st.sportTypeKey) st.sportTypeKey = "strength_training";
+  if (st.sportTypeId === 5 && !st.sportTypeKey) st.sportTypeKey = "strength_training";
   if (!st.sportTypeId && st.sportTypeKey === "hiit") st.sportTypeId = 9;
-  if (!st.sportTypeId && st.sportTypeKey === "strength_training") st.sportTypeId = 17;
+  if (!st.sportTypeId && st.sportTypeKey === "strength_training") st.sportTypeId = 5;
 
   if (!st.sportTypeId || !st.sportTypeKey) {
     body.sportType = { ...pref };
